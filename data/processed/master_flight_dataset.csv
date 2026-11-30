@@ -1,633 +1,1528 @@
 hub_iata,airline_code,aircraft_type,board_type,dep_hour_local,is_peak_hour,is_international,wind_kt,gust_kt,temp_c,dewpoint_c,temp_dew_spread,has_precip,elevation_ft,runway_count,is_delayed
-JFK,EDV,CRJ9,Arrivals,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,EDV,CRJ9,Arrivals,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,EDV,CRJ9,Arrivals,11.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,JBU,A21N,Arrivals,9.0,0,0,17,28,16,9,7,0,13,2,1
-JFK,EDV,CRJ9,Arrivals,10.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,CMP,B39M,Arrivals,8.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,RPA,E75L,Arrivals,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,BAW,B772,Arrivals,10.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,VIV,A320,Arrivals,7.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,JBU,BCS3,Arrivals,11.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,DAL,A21N,Arrivals,6.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,DAL,B739,Arrivals,7.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,EDV,CRJ9,Arrivals,11.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,EDV,CRJ9,Arrivals,10.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,AAL,B38M,Arrivals,8.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,CAL,B77L,Arrivals,2.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,AVA,A20N,Arrivals,7.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,VIR,A339,Arrivals,9.0,0,0,17,28,16,9,7,0,13,2,1
-JFK,JBU,A321,Arrivals,10.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,OTHER,B407,Arrivals,12.0,0,1,17,28,16,9,7,0,13,2,0
-JFK,JBU,BCS3,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,RPA,E75S,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,AAL,B38M,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,KAL,A388,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,AAL,B738,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,JAL,A35K,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,AAL,B738,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,EDV,CRJ9,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,JBU,BCS3,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,AIC,B77W,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,JBU,BCS3,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,JBU,A21N,Departures,12.0,0,0,17,28,16,9,7,0,13,2,1
-JFK,DAL,A21N,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,JBU,A320,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,DAL,A333,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,AAL,A321,Departures,12.0,0,0,17,28,16,9,7,0,13,2,1
-JFK,AAL,B738,Departures,12.0,0,0,17,28,16,9,7,0,13,2,1
-JFK,JBU,A320,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,JBU,BCS3,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,SVA,B773,Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,LXJ,E550,En Route/Scheduled,11.0,0,1,17,28,16,9,7,0,13,2,1
-JFK,AAL,B772,En Route/Scheduled,11.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,DAL,B763,En Route/Scheduled,10.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,EDV,CRJ9,En Route/Scheduled,11.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,KAP,C402,En Route/Scheduled,11.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,CPA,B748,En Route/Scheduled,2.0,0,0,17,28,16,9,7,0,13,2,1
-JFK,DAL,B764,En Route/Scheduled,10.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,JBU,BCS3,En Route/Scheduled,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,AAL,A319,En Route/Scheduled,10.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,JBU,A321,En Route/Scheduled,11.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,RPA,E75S,En Route/Scheduled,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,DAL,A21N,En Route/Scheduled,11.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,DAL,A21N,En Route/Scheduled,11.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,DAL,B764,En Route/Scheduled,10.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,OTHER,G280,En Route/Scheduled,10.0,0,1,17,28,16,9,7,0,13,2,0
-JFK,AAL,B789,En Route/Scheduled,10.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,SWR,A333,En Route/Scheduled,10.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,BEL,A333,En Route/Scheduled,11.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,AFR,B77W,En Route/Scheduled,11.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,EDV,CRJ9,En Route/Scheduled,10.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,CSN,B77L,Scheduled Departures,11.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,MSR,A359,Scheduled Departures,12.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,KAP,P212,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,RPA,E75S,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,AIC,A359,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,KAP,P212,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,LXJ,E550,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,ASA,B39M,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,KAP,C402,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,JBU,A321,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,ANA,B77W,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,CXA,B789,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,EDV,CRJ9,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,DAL,A21N,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,1
-JFK,DAL,BCS1,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,JBU,BCS3,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,CPA,B748,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,KAP,C402,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,DAL,B739,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-JFK,THY,B77W,Scheduled Departures,13.0,0,0,17,28,16,9,7,0,13,2,0
-ORD,GJS,CRJ7,Arrivals,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,ENY,E170,Arrivals,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,CRJ7,Arrivals,10.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,QTR,B77L,Arrivals,10.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,ENY,E170,Arrivals,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,DAL,B738,Arrivals,7.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,B738,Arrivals,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,B38M,Arrivals,7.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,A321,Arrivals,6.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,JIA,CRJ7,Arrivals,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,RPA,E75L,Arrivals,8.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,RPA,E75S,Arrivals,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,B737,Arrivals,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,CRJ2,Arrivals,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,DAL,B739,Arrivals,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,ENY,E170,Arrivals,10.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,E75L,Arrivals,10.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,GJS,CRJ7,Arrivals,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,ENY,E170,Arrivals,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,A21N,Arrivals,6.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,B39M,Departures,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,GJS,CRJ7,Departures,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,A319,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,RPA,E75L,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,CRJ7,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,CRJ2,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,DAL,B738,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,CNS,PC12,Departures,11.0,0,1,8,8,4,-4,8,0,669,3,0
-ORD,ENY,E170,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,B738,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,B38M,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,RPA,E75L,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,B738,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,E75L,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,B738,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,CRJ7,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,E75L,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,A321,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,A21N,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,A319,Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,A21N,En Route/Scheduled,8.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,B739,En Route/Scheduled,7.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,A319,En Route/Scheduled,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,E75L,En Route/Scheduled,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,CRJ7,En Route/Scheduled,10.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,B738,En Route/Scheduled,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,E75L,En Route/Scheduled,10.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,JIA,CRJ7,En Route/Scheduled,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,ENY,E170,En Route/Scheduled,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,ENY,E170,En Route/Scheduled,9.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,ENY,E170,En Route/Scheduled,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,B39M,En Route/Scheduled,6.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,B738,En Route/Scheduled,7.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,B737,En Route/Scheduled,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,GTI,B744,En Route/Scheduled,4.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,CMP,B38M,En Route/Scheduled,8.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,A321,En Route/Scheduled,10.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,ENY,E170,En Route/Scheduled,10.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,B738,En Route/Scheduled,10.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,B39M,En Route/Scheduled,10.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,RPA,E75L,Scheduled Departures,10.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,CRJ2,Scheduled Departures,10.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,CCA,B77F,Scheduled Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,RPA,E75L,Scheduled Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,RPA,E75L,Scheduled Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,THY,B789,Scheduled Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,CRJ7,Scheduled Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,CRJ7,Scheduled Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,CRJ2,Scheduled Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,A319,Scheduled Departures,11.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,B738,Scheduled Departures,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,A319,Scheduled Departures,12.0,0,0,8,8,4,-4,8,0,669,3,1
-ORD,AAL,B738,Scheduled Departures,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,UAL,A319,Scheduled Departures,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,ENY,E170,Scheduled Departures,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,CRJ7,Scheduled Departures,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,ENY,E170,Scheduled Departures,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,ENY,E170,Scheduled Departures,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,AAL,B38M,Scheduled Departures,12.0,0,0,8,8,4,-4,8,0,669,3,0
-ORD,SKW,CRJ7,Scheduled Departures,12.0,0,0,8,8,4,-4,8,0,669,3,0
-DEN,SWA,B738,Arrivals,8.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,AAL,A21N,Arrivals,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SKW,CRJ2,Arrivals,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SKW,E75L,Arrivals,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B738,Arrivals,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,VOI,A21N,Arrivals,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B738,Arrivals,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SKW,CRJ7,Arrivals,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,VOI,A320,Arrivals,8.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B737,Arrivals,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B737,Arrivals,7.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,AAL,A320,Arrivals,8.0,0,0,7,7,12,-9,21,0,5434,4,1
-DEN,SWA,B38M,Arrivals,8.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,UAL,B738,Arrivals,7.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B738,Arrivals,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B738,Arrivals,9.0,0,0,7,7,12,-9,21,0,5434,4,1
-DEN,SKW,E75L,Arrivals,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SKW,E75L,Arrivals,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,UAL,B738,Arrivals,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,UAL,B739,Arrivals,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B737,Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B737,Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B38M,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,FFT,A21N,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,FFT,A321,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,FFT,A20N,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B737,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B38M,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B738,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,AAL,B738,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,DAL,A320,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B738,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B737,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,DAL,A321,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B38M,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,FFT,A21N,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B738,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B38M,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B738,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,UAL,B38M,Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,AAL,A319,En Route/Scheduled,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SKW,CRJ2,En Route/Scheduled,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,IJA,BE20,En Route/Scheduled,10.0,0,1,7,7,12,-9,21,0,5434,4,0
-DEN,ACA,BCS3,En Route/Scheduled,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,UAL,B738,En Route/Scheduled,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SKW,CRJ2,En Route/Scheduled,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B38M,En Route/Scheduled,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SKW,CRJ2,En Route/Scheduled,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,DAL,B739,En Route/Scheduled,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B38M,En Route/Scheduled,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B738,En Route/Scheduled,8.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SKW,CRJ2,En Route/Scheduled,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SKW,CRJ2,En Route/Scheduled,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SKW,CRJ2,En Route/Scheduled,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,UAL,A21N,En Route/Scheduled,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SKW,CRJ7,En Route/Scheduled,8.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,ATN,B763,En Route/Scheduled,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B38M,En Route/Scheduled,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,AAL,B738,En Route/Scheduled,9.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SKW,E75L,En Route/Scheduled,8.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,DAL,A320,Scheduled Departures,10.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SCX,B738,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,FFT,A20N,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B38M,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,UAL,A320,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B38M,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,FFT,A20N,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,UAL,B39M,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B38M,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B738,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B38M,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B737,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,DAL,A321,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,UAL,B39M,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SKW,E75L,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,UAL,A320,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B38M,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B738,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,SWA,B737,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-DEN,VTE,E135,Scheduled Departures,11.0,0,0,7,7,12,-9,21,0,5434,4,0
-ATL,DAL,B739,Arrivals,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B739,Arrivals,10.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,EDV,CRJ9,Arrivals,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A321,Arrivals,10.0,0,0,13,13,12,4,8,0,1027,1,1
-ATL,DAL,B752,Arrivals,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A321,Arrivals,10.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,GTI,B744,Arrivals,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A320,Arrivals,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,SWA,B738,Arrivals,10.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A321,Arrivals,10.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A321,Arrivals,10.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,SWA,B738,Arrivals,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,Arrivals,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A320,Arrivals,10.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B739,Arrivals,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,SLI,E190,Arrivals,8.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A21N,Arrivals,6.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B739,Arrivals,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B739,Arrivals,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,Arrivals,10.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B752,Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,SWA,B737,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A321,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,SWA,B738,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,SWA,B38M,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,1
-ATL,FFT,A21N,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,AAL,A319,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A321,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B752,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,RPA,E75L,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,KAL,B77W,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,EDV,CRJ9,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B739,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,SLI,E190,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B739,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,EDV,CRJ9,Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,En Route/Scheduled,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,En Route/Scheduled,10.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,En Route/Scheduled,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B752,En Route/Scheduled,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A321,En Route/Scheduled,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B739,En Route/Scheduled,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B739,En Route/Scheduled,10.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,En Route/Scheduled,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,EDV,CRJ9,En Route/Scheduled,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,SKW,E75L,En Route/Scheduled,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,EDV,CRJ9,En Route/Scheduled,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A21N,En Route/Scheduled,6.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,AAL,B38M,En Route/Scheduled,10.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B752,En Route/Scheduled,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B752,En Route/Scheduled,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,JIA,CRJ9,En Route/Scheduled,11.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,KLM,B78X,En Route/Scheduled,10.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A333,En Route/Scheduled,9.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B763,En Route/Scheduled,8.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A321,En Route/Scheduled,11.0,0,0,13,13,12,4,8,0,1027,1,1
-ATL,SGX,CRJ2,Scheduled Departures,12.0,0,1,13,13,12,4,8,0,1027,1,0
-ATL,FFT,A21N,Scheduled Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B739,Scheduled Departures,12.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B739,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A319,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,EDV,CRJ9,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B752,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B739,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,FFT,A21N,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,VOI,A20N,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A321,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,JBU,BCS3,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,FFT,A20N,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,A321,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,1
-ATL,FFT,A21N,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,FFT,A20N,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-ATL,DAL,B712,Scheduled Departures,13.0,0,0,13,13,12,4,8,0,1027,1,0
-LAX,DAL,A21N,Arrivals,7.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,SWA,B38M,Arrivals,8.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,ASA,B739,Arrivals,7.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,AAL,A21N,Arrivals,7.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,JAL,A35K,Arrivals,17.0,1,0,6,6,18,17,1,0,128,4,1
-LAX,ASA,B39M,Arrivals,8.0,0,0,6,6,18,17,1,0,128,4,1
-LAX,DAL,B738,Arrivals,7.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,DAL,B752,Arrivals,6.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,THT,B789,Arrivals,0.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,SKW,E75L,Arrivals,8.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,SKW,E75L,Arrivals,7.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,DAL,A21N,Arrivals,8.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,UAL,B738,Arrivals,8.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,SWA,B738,Arrivals,7.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,AAL,A21N,Arrivals,7.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,UAL,A21N,Arrivals,7.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,AAL,A321,Arrivals,7.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,ANA,B789,Arrivals,17.0,1,0,6,6,18,17,1,0,128,4,0
-LAX,ANZ,B77W,Arrivals,19.0,1,0,6,6,18,17,1,0,128,4,0
-LAX,JAL,B789,Arrivals,17.0,1,0,6,6,18,17,1,0,128,4,0
-LAX,DAL,A21N,Departures,10.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,JBU,A321,Departures,10.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,CKK,B777,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,UAL,B39M,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,TZP,B788,Departures,9.0,0,0,6,6,18,17,1,0,128,4,1
-LAX,DAL,B752,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,DAL,B738,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,ASA,B739,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,AAL,B738,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,SKW,E75L,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,DAL,B764,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,SWA,B38M,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,SWA,B738,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,LXJ,CL35,Departures,9.0,0,1,6,6,18,17,1,0,128,4,0
-LAX,SKW,E75L,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,AAL,B38M,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,LXJ,E55P,Departures,9.0,0,1,6,6,18,17,1,0,128,4,0
-LAX,SKW,E75L,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,OTHER,ASTR,Departures,9.0,0,1,6,6,18,17,1,0,128,4,0
-LAX,DAL,A319,Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,EJA,GL5T,En Route/Scheduled,8.0,0,1,6,6,18,17,1,0,128,4,0
-LAX,DAL,B763,En Route/Scheduled,8.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,UAL,B739,En Route/Scheduled,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,CAL,B77L,En Route/Scheduled,15.0,1,0,6,6,18,17,1,0,128,4,0
-LAX,DAL,B738,En Route/Scheduled,8.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,GTI,B748,En Route/Scheduled,8.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,AAL,B789,En Route/Scheduled,18.0,1,0,6,6,18,17,1,0,128,4,0
-LAX,AAL,A321,En Route/Scheduled,8.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,SWA,B38M,En Route/Scheduled,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,FFT,A21N,En Route/Scheduled,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,SKW,E75L,En Route/Scheduled,7.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,DAL,A21N,En Route/Scheduled,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,SKW,E75L,En Route/Scheduled,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,UAL,B39M,En Route/Scheduled,8.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,UAL,B772,En Route/Scheduled,7.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,DAL,B753,En Route/Scheduled,8.0,0,0,6,6,18,17,1,0,128,4,1
-LAX,ASA,B739,En Route/Scheduled,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,JBU,A321,En Route/Scheduled,7.0,0,0,6,6,18,17,1,0,128,4,1
-LAX,ASA,B39M,En Route/Scheduled,8.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,JSX,E145,Scheduled Departures,8.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,CPA,B748,Scheduled Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,CSN,B77L,Scheduled Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,QXE,E170,Scheduled Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,AAL,A320,Scheduled Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,QTR,B77L,Scheduled Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,SKW,E75L,Scheduled Departures,9.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,GTI,B763,Scheduled Departures,10.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,DAL,A319,Scheduled Departures,10.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,ASA,B38M,Scheduled Departures,10.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,AAL,A321,Scheduled Departures,10.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,AAL,B738,Scheduled Departures,10.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,LXJ,E55P,Scheduled Departures,10.0,0,1,6,6,18,17,1,0,128,4,0
-LAX,APZ,B789,Scheduled Departures,10.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,SKW,E75L,Scheduled Departures,10.0,0,0,6,6,18,17,1,0,128,4,1
-LAX,ASA,A21N,Scheduled Departures,10.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,SKW,E75L,Scheduled Departures,10.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,DAL,B739,Scheduled Departures,10.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,NCR,B77L,Scheduled Departures,10.0,0,0,6,6,18,17,1,0,128,4,0
-LAX,EJA,E55P,Scheduled Departures,10.0,0,1,6,6,18,17,1,0,128,4,0
-SFO,EJA,C700,Arrivals,8.0,0,1,14,14,14,13,1,0,13,2,0
-SFO,EJA,C68A,Arrivals,9.0,0,1,14,14,14,13,1,0,13,2,0
-SFO,UAL,B789,Arrivals,15.0,1,0,14,14,14,13,1,0,13,2,0
-SFO,SCX,B738,Arrivals,7.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,SWA,B38M,Arrivals,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,SKW,E75L,Arrivals,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,DAL,B752,Arrivals,8.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,AAL,A21N,Arrivals,8.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,SKW,E75L,Arrivals,8.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B789,Arrivals,7.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,SWA,B738,Arrivals,7.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,AAL,A321,Arrivals,6.0,0,0,14,14,14,13,1,0,13,2,1
-SFO,EJA,C68A,Arrivals,8.0,0,1,14,14,14,13,1,0,13,2,0
-SFO,UAL,B738,Arrivals,8.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,JAL,B789,Arrivals,18.0,1,0,14,14,14,13,1,0,13,2,0
-SFO,DAL,BCS1,Arrivals,8.0,0,0,14,14,14,13,1,0,13,2,1
-SFO,UAL,A21N,Arrivals,8.0,0,0,14,14,14,13,1,0,13,2,1
-SFO,UAL,B38M,Arrivals,7.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,OTHER,C750,Arrivals,8.0,0,1,14,14,14,13,1,0,13,2,0
-SFO,UAL,B39M,Arrivals,8.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,SKW,E75L,Departures,10.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,SKW,E170,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,ASA,B739,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B77W,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,EJM,C750,Departures,9.0,0,1,14,14,14,13,1,0,13,2,0
-SFO,SKW,E75L,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,DAL,B763,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B738,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,SWA,B38M,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,A21N,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,OTHER,UNKNOWN,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,AAL,B738,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,SKW,CRJ2,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,AMX,B39M,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B39M,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B772,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B738,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,ASA,B739,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,AAL,A321,Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,JBU,A21N,En Route/Scheduled,6.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B77W,En Route/Scheduled,18.0,1,0,14,14,14,13,1,0,13,2,1
-SFO,ASA,B39M,En Route/Scheduled,8.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,AAL,A321,En Route/Scheduled,6.0,0,0,14,14,14,13,1,0,13,2,1
-SFO,UAL,A319,En Route/Scheduled,8.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B39M,En Route/Scheduled,8.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B38M,En Route/Scheduled,8.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B38M,En Route/Scheduled,7.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,JBU,A321,En Route/Scheduled,6.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,JAL,B773,En Route/Scheduled,18.0,1,0,14,14,14,13,1,0,13,2,0
-SFO,DAL,BCS3,En Route/Scheduled,8.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B738,En Route/Scheduled,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,SKW,CRJ2,En Route/Scheduled,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,AAL,A321,En Route/Scheduled,8.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B77W,En Route/Scheduled,7.0,0,0,14,14,14,13,1,0,13,2,1
-SFO,SKW,E75L,En Route/Scheduled,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B738,En Route/Scheduled,8.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,DAL,B763,En Route/Scheduled,7.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,OTHER,C750,Scheduled Departures,9.0,0,1,14,14,14,13,1,0,13,2,0
-SFO,SIA,A359,Scheduled Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,ASA,B738,Scheduled Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,AAL,B38M,Scheduled Departures,9.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,EJA,C68A,Scheduled Departures,9.0,0,1,14,14,14,13,1,0,13,2,0
-SFO,VJA,CL30,Scheduled Departures,10.0,0,1,14,14,14,13,1,0,13,2,0
-SFO,FLE,B38M,Scheduled Departures,10.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,EJA,GLEX,Scheduled Departures,10.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,A320,Scheduled Departures,10.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,SKW,E75L,Scheduled Departures,10.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,ASA,B739,Scheduled Departures,10.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B39M,Scheduled Departures,10.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,ASA,B739,Scheduled Departures,10.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,SKW,CRJ2,Scheduled Departures,10.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,DAL,B738,Scheduled Departures,10.0,0,0,14,14,14,13,1,0,13,2,1
-SFO,SWA,B38M,Scheduled Departures,10.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,UAL,B738,Scheduled Departures,10.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,DAL,BCS1,Scheduled Departures,10.0,0,0,14,14,14,13,1,0,13,2,0
-SFO,CAL,B77L,Scheduled Departures,10.0,0,0,14,14,14,13,1,0,13,2,0
-EWR,RPA,E75L,Arrivals,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,GJS,CRJ7,Arrivals,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B78X,Arrivals,10.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B737,Arrivals,10.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B39M,Arrivals,6.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B739,Arrivals,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,GJS,CRJ7,Arrivals,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B39M,Arrivals,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,JBU,A320,Arrivals,10.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B739,Arrivals,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,AAL,B738,Arrivals,10.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,RPA,E75L,Arrivals,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B39M,Arrivals,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,LXJ,CL35,Arrivals,11.0,0,1,21,30,15,8,7,0,16,1,0
-EWR,UAL,B772,Arrivals,9.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,GJS,CRJ7,Arrivals,11.0,0,0,21,30,15,8,7,0,16,1,1
-EWR,UAL,B38M,Arrivals,10.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,RPA,E75L,Arrivals,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B38M,Arrivals,10.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,RPA,E75L,Arrivals,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B739,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,AAL,B738,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,POE,DH8D,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,AAL,B738,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,GJS,CRJ7,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,RPA,E75L,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B739,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,GJS,CRJ7,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B39M,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,RPA,E75L,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,DWI,B38M,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B39M,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,EJA,C700,Departures,12.0,0,1,21,30,15,8,7,0,16,1,0
-EWR,CNS,PC12,Departures,12.0,0,1,21,30,15,8,7,0,16,1,0
-EWR,UAL,B39M,Departures,12.0,0,0,21,30,15,8,7,0,16,1,1
-EWR,AAY,A320,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B739,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B752,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,GJS,CRJ7,Departures,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B764,En Route/Scheduled,10.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B39M,En Route/Scheduled,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,ACA,BCS3,En Route/Scheduled,8.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,RPA,E75L,En Route/Scheduled,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B739,En Route/Scheduled,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B39M,En Route/Scheduled,8.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B763,En Route/Scheduled,10.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B38M,En Route/Scheduled,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B39M,En Route/Scheduled,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,RPA,E75L,En Route/Scheduled,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B38M,En Route/Scheduled,8.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B78X,En Route/Scheduled,10.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,RPA,E75S,En Route/Scheduled,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B78X,En Route/Scheduled,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,RPA,E75L,En Route/Scheduled,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,GJS,CRJ7,En Route/Scheduled,12.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,A21N,En Route/Scheduled,10.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B764,En Route/Scheduled,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,DJT,A21N,En Route/Scheduled,10.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B739,En Route/Scheduled,11.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,DAL,B712,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,AAY,A319,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,MSR,A359,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,GJS,CRJ7,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,RPA,E75L,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B737,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,POE,DH8D,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,ELY,B789,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B739,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,1
-EWR,UAL,B39M,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B739,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B38M,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,GJS,CRJ7,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B39M,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,1
-EWR,UAL,B739,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,1
-EWR,UAL,B39M,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B739,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,B789,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-EWR,UAL,A319,Scheduled Departures,13.0,0,0,21,30,15,8,7,0,16,1,0
-BOS,JBU,BCS3,Arrivals,11.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,ENY,E170,Arrivals,9.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,KAP,C402,Arrivals,11.0,0,0,12,12,14,12,2,0,19,3,1
-BOS,AAL,A321,Arrivals,8.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,UAL,B39M,Arrivals,10.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,KAP,P212,Arrivals,11.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,RPA,E75S,Arrivals,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,RPA,E75S,Arrivals,11.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,CMP,B738,Arrivals,8.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JBU,A320,Arrivals,10.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,KAP,P212,Arrivals,11.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JBU,A321,Arrivals,10.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,DAL,A339,Arrivals,10.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JBU,BCS3,Arrivals,11.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,EJA,E55P,Arrivals,11.0,0,1,12,12,14,12,2,0,19,3,0
-BOS,JBU,A21N,Arrivals,9.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,RPA,E75S,Arrivals,11.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,RPA,E75S,Arrivals,10.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,DAL,A321,Arrivals,10.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JBU,BCS3,Arrivals,10.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,SGX,CRJ2,Departures,13.0,0,1,12,12,14,12,2,0,19,3,0
-BOS,RPA,E75L,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,AAL,A321,Departures,12.0,0,0,12,12,14,12,2,0,19,3,1
-BOS,DAL,BCS3,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,DAL,A321,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JBU,BCS3,Departures,12.0,0,0,12,12,14,12,2,0,19,3,1
-BOS,DAL,B752,Departures,12.0,0,0,12,12,14,12,2,0,19,3,1
-BOS,FFT,A21N,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,AAL,B738,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JBU,A320,Departures,12.0,0,0,12,12,14,12,2,0,19,3,1
-BOS,KAP,C402,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JBU,BCS3,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,AAL,B738,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JBU,A321,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,CNS,PC12,Departures,12.0,0,1,12,12,14,12,2,0,19,3,0
-BOS,RPA,E75S,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,UAL,B38M,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,AAY,A320,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,RPA,E75S,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JAL,B789,Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JBU,BCS3,En Route/Scheduled,10.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JBU,A321,En Route/Scheduled,10.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,TAI,A20N,En Route/Scheduled,7.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,RPA,E75S,En Route/Scheduled,11.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,AVA,A20N,En Route/Scheduled,7.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JBU,BCS3,En Route/Scheduled,11.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,DAL,A321,En Route/Scheduled,11.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,UAL,A21N,En Route/Scheduled,7.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JBU,BCS3,En Route/Scheduled,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,UAL,B39M,En Route/Scheduled,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,RPA,E75S,En Route/Scheduled,11.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,RPA,E75S,En Route/Scheduled,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,DAL,B738,En Route/Scheduled,10.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,BTQ,PC12,En Route/Scheduled,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,RPA,E75L,En Route/Scheduled,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,AAL,A321,En Route/Scheduled,10.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,POE,DH8D,En Route/Scheduled,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,KAP,C402,En Route/Scheduled,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,EJA,C700,En Route/Scheduled,12.0,0,1,12,12,14,12,2,0,19,3,0
-BOS,SWA,B38M,En Route/Scheduled,10.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,KAP,C402,Scheduled Departures,12.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,LXJ,E550,Scheduled Departures,13.0,0,1,12,12,14,12,2,0,19,3,0
-BOS,SWA,B38M,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,1
-BOS,RPA,E75S,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,AAL,A319,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,DAL,A321,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,1
-BOS,AAL,A319,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,SWA,B738,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,JBU,BCS3,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,KAP,C402,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,KAP,C402,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,RPA,E75S,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,KAP,UNKNOWN,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,RPA,E75S,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,DAL,B738,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,AAL,A21N,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,KAP,P212,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,KAP,C402,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
-BOS,KAP,P212,Scheduled Departures,13.0,0,0,12,12,14,12,2,0,19,3,0
+JFK,EDV,CRJ9,Arrivals,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,Arrivals,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,Arrivals,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,A21N,Arrivals,9.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,EDV,CRJ9,Arrivals,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,CMP,B39M,Arrivals,8.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,RPA,E75L,Arrivals,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,BAW,B772,Arrivals,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,VIV,A320,Arrivals,7.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,BCS3,Arrivals,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,A21N,Arrivals,6.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,B739,Arrivals,7.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,Arrivals,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,EDV,CRJ9,Arrivals,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AAL,B38M,Arrivals,8.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,CAL,B77L,Arrivals,2.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AVA,A20N,Arrivals,7.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,VIR,A339,Arrivals,9.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,JBU,A321,Arrivals,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,OTHER,B407,Arrivals,12.0,0,1,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,BCS3,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,RPA,E75S,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AAL,B38M,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,KAL,A388,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AAL,B738,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JAL,A35K,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AAL,B738,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,BCS3,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AIC,B77W,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,BCS3,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,A21N,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,DAL,A21N,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,A320,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,A333,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,AAL,A321,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,AAL,B738,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,JBU,A320,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,BCS3,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,SVA,B773,Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,LXJ,E550,En Route/Scheduled,11.0,0,1,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,AAL,B772,En Route/Scheduled,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,B763,En Route/Scheduled,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,En Route/Scheduled,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,KAP,C402,En Route/Scheduled,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,CPA,B748,En Route/Scheduled,2.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,DAL,B764,En Route/Scheduled,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,BCS3,En Route/Scheduled,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AAL,A319,En Route/Scheduled,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,A321,En Route/Scheduled,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,RPA,E75S,En Route/Scheduled,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,A21N,En Route/Scheduled,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,A21N,En Route/Scheduled,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,B764,En Route/Scheduled,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,OTHER,G280,En Route/Scheduled,10.0,0,1,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AAL,B789,En Route/Scheduled,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,SWR,A333,En Route/Scheduled,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,BEL,A333,En Route/Scheduled,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AFR,B77W,En Route/Scheduled,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,En Route/Scheduled,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,CSN,B77L,Scheduled Departures,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,MSR,A359,Scheduled Departures,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,KAP,P212,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,RPA,E75S,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AIC,A359,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,KAP,P212,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,LXJ,E550,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,ASA,B39M,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,KAP,C402,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,A321,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,ANA,B77W,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,CXA,B789,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,A21N,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,DAL,BCS1,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,BCS3,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,CPA,B748,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,KAP,C402,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,B739,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,THY,B77W,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+ORD,GJS,CRJ7,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,Arrivals,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,Arrivals,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,1
+ORD,QTR,B77L,Arrivals,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,1
+ORD,DAL,B738,Arrivals,7.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B738,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B38M,Arrivals,7.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,A321,Arrivals,6.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,JIA,CRJ7,Arrivals,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,RPA,E75L,Arrivals,8.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,RPA,E75S,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B737,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ2,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,DAL,B739,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,Arrivals,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,E75L,Arrivals,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,GJS,CRJ7,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,A21N,Arrivals,6.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B39M,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,GJS,CRJ7,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,A319,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,RPA,E75L,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ2,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,DAL,B738,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,CNS,PC12,Departures,11.0,0,1,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B738,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B38M,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,1
+ORD,RPA,E75L,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B738,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,E75L,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B738,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,E75L,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,A321,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,1
+ORD,UAL,A21N,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,A319,Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,A21N,En Route/Scheduled,8.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B739,En Route/Scheduled,7.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,A319,En Route/Scheduled,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,E75L,En Route/Scheduled,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,En Route/Scheduled,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B738,En Route/Scheduled,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,E75L,En Route/Scheduled,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,JIA,CRJ7,En Route/Scheduled,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,En Route/Scheduled,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,En Route/Scheduled,9.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,En Route/Scheduled,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B39M,En Route/Scheduled,6.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B738,En Route/Scheduled,7.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B737,En Route/Scheduled,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,GTI,B744,En Route/Scheduled,4.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,CMP,B38M,En Route/Scheduled,8.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,A321,En Route/Scheduled,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,En Route/Scheduled,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B738,En Route/Scheduled,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B39M,En Route/Scheduled,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,RPA,E75L,Scheduled Departures,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ2,Scheduled Departures,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,CCA,B77F,Scheduled Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,RPA,E75L,Scheduled Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,RPA,E75L,Scheduled Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,THY,B789,Scheduled Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,1
+ORD,SKW,CRJ7,Scheduled Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,Scheduled Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ2,Scheduled Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,A319,Scheduled Departures,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B738,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,A319,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B738,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,A319,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B38M,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+DEN,SWA,B738,Arrivals,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,AAL,A21N,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ2,Arrivals,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,Arrivals,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,Arrivals,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,VOI,A21N,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ7,Arrivals,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,VOI,A320,Arrivals,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B737,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B737,Arrivals,7.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,AAL,A320,Arrivals,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,1
+DEN,SWA,B38M,Arrivals,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B738,Arrivals,7.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B738,Arrivals,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B739,Arrivals,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B737,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B737,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,FFT,A21N,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,FFT,A321,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,FFT,A20N,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B737,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,AAL,B738,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,DAL,A320,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B737,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,DAL,A321,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,FFT,A21N,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B38M,Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,AAL,A319,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ2,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,IJA,BE20,En Route/Scheduled,10.0,0,1,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,ACA,BCS3,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B738,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ2,En Route/Scheduled,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ2,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,DAL,B739,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,En Route/Scheduled,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ2,En Route/Scheduled,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ2,En Route/Scheduled,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ2,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,A21N,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ7,En Route/Scheduled,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,ATN,B763,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,AAL,B738,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,En Route/Scheduled,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,DAL,A320,Scheduled Departures,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SCX,B738,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,FFT,A20N,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,A320,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,FFT,A20N,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B39M,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B737,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,DAL,A321,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B39M,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,A320,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B737,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,VTE,E135,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+ATL,DAL,B739,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Arrivals,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,Arrivals,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,1
+ATL,DAL,B752,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,Arrivals,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,GTI,B744,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A320,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SWA,B738,Arrivals,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,Arrivals,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,Arrivals,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SWA,B738,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,1
+ATL,DAL,A320,Arrivals,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SLI,E190,Arrivals,8.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A21N,Arrivals,6.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Arrivals,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Arrivals,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B752,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SWA,B737,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SWA,B738,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SWA,B38M,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,1
+ATL,FFT,A21N,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,AAL,A319,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B752,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,RPA,E75L,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,KAL,B77W,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SLI,E190,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,En Route/Scheduled,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,En Route/Scheduled,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B752,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,En Route/Scheduled,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,En Route/Scheduled,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,En Route/Scheduled,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SKW,E75L,En Route/Scheduled,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,En Route/Scheduled,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A21N,En Route/Scheduled,6.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,AAL,B38M,En Route/Scheduled,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B752,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B752,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,JIA,CRJ9,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,KLM,B78X,En Route/Scheduled,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A333,En Route/Scheduled,9.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B763,En Route/Scheduled,8.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SGX,CRJ2,Scheduled Departures,12.0,0,1,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,FFT,A21N,Scheduled Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Scheduled Departures,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A319,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B752,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,FFT,A21N,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,VOI,A20N,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,JBU,BCS3,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,FFT,A20N,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,1
+ATL,FFT,A21N,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,FFT,A20N,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+LAX,DAL,A21N,Arrivals,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SWA,B38M,Arrivals,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ASA,B739,Arrivals,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,A21N,Arrivals,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,JAL,A35K,Arrivals,17.0,1,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ASA,B39M,Arrivals,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,DAL,B738,Arrivals,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B752,Arrivals,6.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,THT,B789,Arrivals,0.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Arrivals,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Arrivals,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,A21N,Arrivals,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,UAL,B738,Arrivals,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SWA,B738,Arrivals,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,A21N,Arrivals,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,UAL,A21N,Arrivals,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,A321,Arrivals,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ANA,B789,Arrivals,17.0,1,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ANZ,B77W,Arrivals,19.0,1,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,JAL,B789,Arrivals,17.0,1,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,A21N,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,JBU,A321,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,CKK,B777,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,UAL,B39M,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,TZP,B788,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,DAL,B752,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B738,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ASA,B739,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,B738,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B764,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SWA,B38M,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SWA,B738,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,LXJ,CL35,Departures,9.0,0,1,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,B38M,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,LXJ,E55P,Departures,9.0,0,1,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,OTHER,ASTR,Departures,9.0,0,1,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,A319,Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,EJA,GL5T,En Route/Scheduled,8.0,0,1,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B763,En Route/Scheduled,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,UAL,B739,En Route/Scheduled,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,CAL,B77L,En Route/Scheduled,15.0,1,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B738,En Route/Scheduled,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,GTI,B748,En Route/Scheduled,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,B789,En Route/Scheduled,18.0,1,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,A321,En Route/Scheduled,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SWA,B38M,En Route/Scheduled,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,FFT,A21N,En Route/Scheduled,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,En Route/Scheduled,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,A21N,En Route/Scheduled,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,En Route/Scheduled,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,UAL,B39M,En Route/Scheduled,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,UAL,B772,En Route/Scheduled,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B753,En Route/Scheduled,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ASA,B739,En Route/Scheduled,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,JBU,A321,En Route/Scheduled,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ASA,B39M,En Route/Scheduled,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,JSX,E145,Scheduled Departures,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,CPA,B748,Scheduled Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,CSN,B77L,Scheduled Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,QXE,E170,Scheduled Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,A320,Scheduled Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,QTR,B77L,Scheduled Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Scheduled Departures,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,GTI,B763,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,A319,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ASA,B38M,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,A321,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,B738,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,LXJ,E55P,Scheduled Departures,10.0,0,1,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,APZ,B789,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,ASA,A21N,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B739,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,NCR,B77L,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,EJA,E55P,Scheduled Departures,10.0,0,1,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+SFO,EJA,C700,Arrivals,8.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,EJA,C68A,Arrivals,9.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B789,Arrivals,15.0,1,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SCX,B738,Arrivals,7.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,SWA,B38M,Arrivals,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,E75L,Arrivals,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,DAL,B752,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,AAL,A21N,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,E75L,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B789,Arrivals,7.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SWA,B738,Arrivals,7.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,AAL,A321,Arrivals,6.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,EJA,C68A,Arrivals,8.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B738,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,JAL,B789,Arrivals,18.0,1,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,DAL,BCS1,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,UAL,A21N,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,UAL,B38M,Arrivals,7.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,OTHER,C750,Arrivals,8.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B39M,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,SKW,E75L,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,E170,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,ASA,B739,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B77W,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,EJM,C750,Departures,9.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,E75L,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,DAL,B763,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B738,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SWA,B38M,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,A21N,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,OTHER,UNKNOWN,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,AAL,B738,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,CRJ2,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,AMX,B39M,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B39M,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B772,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B738,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,ASA,B739,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,AAL,A321,Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,JBU,A21N,En Route/Scheduled,6.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B77W,En Route/Scheduled,18.0,1,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,ASA,B39M,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,AAL,A321,En Route/Scheduled,6.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,UAL,A319,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B39M,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B38M,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B38M,En Route/Scheduled,7.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,JBU,A321,En Route/Scheduled,6.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,JAL,B773,En Route/Scheduled,18.0,1,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,DAL,BCS3,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B738,En Route/Scheduled,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,CRJ2,En Route/Scheduled,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,AAL,A321,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B77W,En Route/Scheduled,7.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,E75L,En Route/Scheduled,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B738,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,DAL,B763,En Route/Scheduled,7.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,OTHER,C750,Scheduled Departures,9.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SIA,A359,Scheduled Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,ASA,B738,Scheduled Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,AAL,B38M,Scheduled Departures,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,EJA,C68A,Scheduled Departures,9.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,VJA,CL30,Scheduled Departures,10.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,FLE,B38M,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,EJA,GLEX,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,A320,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,E75L,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,ASA,B739,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B39M,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,ASA,B739,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,CRJ2,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,DAL,B738,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SWA,B38M,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B738,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,DAL,BCS1,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,CAL,B77L,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+EWR,RPA,E75L,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,GJS,CRJ7,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B78X,Arrivals,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B737,Arrivals,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,Arrivals,6.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,GJS,CRJ7,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,JBU,A320,Arrivals,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,AAL,B738,Arrivals,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,LXJ,CL35,Arrivals,11.0,0,1,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B772,Arrivals,9.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,GJS,CRJ7,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,1
+EWR,UAL,B38M,Arrivals,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B38M,Arrivals,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,AAL,B738,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,POE,DH8D,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,AAL,B738,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,GJS,CRJ7,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,GJS,CRJ7,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,DWI,B38M,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,EJA,C700,Departures,12.0,0,1,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,CNS,PC12,Departures,12.0,0,1,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,1
+EWR,AAY,A320,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B752,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,1
+EWR,GJS,CRJ7,Departures,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B764,En Route/Scheduled,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,En Route/Scheduled,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,ACA,BCS3,En Route/Scheduled,8.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,En Route/Scheduled,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,En Route/Scheduled,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,En Route/Scheduled,8.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B763,En Route/Scheduled,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B38M,En Route/Scheduled,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,En Route/Scheduled,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,En Route/Scheduled,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B38M,En Route/Scheduled,8.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B78X,En Route/Scheduled,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75S,En Route/Scheduled,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B78X,En Route/Scheduled,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,En Route/Scheduled,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,GJS,CRJ7,En Route/Scheduled,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,A21N,En Route/Scheduled,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B764,En Route/Scheduled,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,DJT,A21N,En Route/Scheduled,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,En Route/Scheduled,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,DAL,B712,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,AAY,A319,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,1
+EWR,MSR,A359,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,GJS,CRJ7,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B737,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,POE,DH8D,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,ELY,B789,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,1
+EWR,UAL,B39M,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B38M,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,GJS,CRJ7,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,1
+EWR,UAL,B39M,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,1
+EWR,UAL,B39M,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B789,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,A319,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+BOS,JBU,BCS3,Arrivals,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,ENY,E170,Arrivals,9.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,C402,Arrivals,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,AAL,A321,Arrivals,8.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,UAL,B39M,Arrivals,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,P212,Arrivals,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Arrivals,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Arrivals,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,CMP,B738,Arrivals,8.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,A320,Arrivals,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,P212,Arrivals,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,A321,Arrivals,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DAL,A339,Arrivals,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,Arrivals,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,EJA,E55P,Arrivals,11.0,0,1,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,A21N,Arrivals,9.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Arrivals,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Arrivals,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DAL,A321,Arrivals,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,Arrivals,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,SGX,CRJ2,Departures,13.0,0,1,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75L,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,AAL,A321,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,DAL,BCS3,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,DAL,A321,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,JBU,BCS3,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,DAL,B752,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,FFT,A21N,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,AAL,B738,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,A320,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,KAP,C402,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,AAL,B738,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,JBU,A321,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,CNS,PC12,Departures,12.0,0,1,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,UAL,B38M,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,AAY,A320,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JAL,B789,Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,En Route/Scheduled,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,A321,En Route/Scheduled,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,TAI,A20N,En Route/Scheduled,7.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,En Route/Scheduled,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,AVA,A20N,En Route/Scheduled,7.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,En Route/Scheduled,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DAL,A321,En Route/Scheduled,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,UAL,A21N,En Route/Scheduled,7.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,En Route/Scheduled,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,UAL,B39M,En Route/Scheduled,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,En Route/Scheduled,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,En Route/Scheduled,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DAL,B738,En Route/Scheduled,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,BTQ,PC12,En Route/Scheduled,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75L,En Route/Scheduled,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,AAL,A321,En Route/Scheduled,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,POE,DH8D,En Route/Scheduled,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,C402,En Route/Scheduled,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,EJA,C700,En Route/Scheduled,12.0,0,1,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,SWA,B38M,En Route/Scheduled,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,C402,Scheduled Departures,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,LXJ,E550,Scheduled Departures,13.0,0,1,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,SWA,B38M,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,RPA,E75S,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,AAL,A319,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,DAL,A321,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,AAL,A319,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,SWA,B738,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,C402,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,C402,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,UNKNOWN,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DAL,B738,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,AAL,A21N,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,P212,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,C402,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,P212,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+JFK,SWR,A333,Arrivals,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,Arrivals,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,BEL,A333,Arrivals,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,RPA,E75S,Arrivals,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,B764,Arrivals,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,OTHER,G280,Arrivals,10.0,0,1,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AAL,B789,Arrivals,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,A21N,Arrivals,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,B764,Arrivals,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,A21N,Arrivals,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AAL,A319,Arrivals,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AFR,B77W,Arrivals,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,B764,Arrivals,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,A321,Arrivals,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,BCS3,Arrivals,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,B763,Arrivals,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,Arrivals,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,ANA,B77W,Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,OTHER,B407,Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,BCS3,Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,CXA,B789,Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,A21N,Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,ASA,B39M,Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AIC,A359,Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,A321,Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,KAP,P212,Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DLH,A359,En Route/Scheduled,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AAL,B772,En Route/Scheduled,10.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,En Route/Scheduled,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AAL,B38M,En Route/Scheduled,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,B739,En Route/Scheduled,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,En Route/Scheduled,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,En Route/Scheduled,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,A321,En Route/Scheduled,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,CNS,PC12,En Route/Scheduled,11.0,0,1,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,ELY,B789,En Route/Scheduled,9.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,RPA,E75S,En Route/Scheduled,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,En Route/Scheduled,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,AAL,B788,En Route/Scheduled,6.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,A320,En Route/Scheduled,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,RPA,E75S,En Route/Scheduled,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,B739,En Route/Scheduled,11.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,QTR,B77W,En Route/Scheduled,8.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,A21N,En Route/Scheduled,6.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,En Route/Scheduled,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,EDV,CRJ9,En Route/Scheduled,12.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,RPA,E75S,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,RPA,E75S,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,CPA,B748,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,RPA,E75L,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,LXJ,E550,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,KAP,C402,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,BCS1,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,MSR,A359,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,ELY,B789,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,B739,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,A319,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,A320,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,1
+JFK,KQA,B788,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,DAL,A21N,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,CPA,B77W,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+JFK,JBU,BCS3,Scheduled Departures,13.0,0,0,17.0,28.0,16.0,9.0,7.0,0.0,13,2,0
+ORD,CAO,B77L,Arrivals,4.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B737,Arrivals,7.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,EJA,CL60,Arrivals,12.0,0,1,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,A319,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,1
+ORD,RPA,E75S,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,A320,Arrivals,7.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,Arrivals,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,DAL,B738,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ2,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,Arrivals,9.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B763,Arrivals,9.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B738,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,E75L,Arrivals,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,GJS,CRJ7,Arrivals,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,A21N,Arrivals,6.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,Arrivals,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,E75L,Arrivals,8.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B39M,Arrivals,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,A321,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,1
+ORD,AAL,B738,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ2,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,FFT,A321,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,1
+ORD,AAL,A321,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,1
+ORD,DAL,B739,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B738,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,RPA,E75L,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B738,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ2,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B38M,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ2,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B738,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,RPA,E75L,Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B737,En Route/Scheduled,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,RPA,E75L,En Route/Scheduled,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,En Route/Scheduled,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B738,En Route/Scheduled,7.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B38M,En Route/Scheduled,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,A21N,En Route/Scheduled,7.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B738,En Route/Scheduled,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,E75L,En Route/Scheduled,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,En Route/Scheduled,13.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ2,En Route/Scheduled,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,JIA,CRJ7,En Route/Scheduled,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,GJS,CRJ7,En Route/Scheduled,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,CRJ7,En Route/Scheduled,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,En Route/Scheduled,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,A319,En Route/Scheduled,7.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,A21N,En Route/Scheduled,7.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ASA,B39M,En Route/Scheduled,7.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,En Route/Scheduled,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,A320,En Route/Scheduled,11.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,A319,En Route/Scheduled,10.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,VTE,CRJ2,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,VTE,E135,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,THY,B789,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,ENY,E170,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,POE,DH8D,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,E75L,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,VTE,CRJ2,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,A319,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,GJS,CRJ7,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,DAL,BCS1,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,RPA,E75L,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,UAL,B737,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ2,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ7,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,SKW,CRJ2,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,B738,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,GJS,CRJ7,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+ORD,AAL,A319,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,1
+ORD,UAL,B39M,Scheduled Departures,12.0,0,0,8.0,8.0,4.0,-4.0,8.0,0.0,669,3,0
+DEN,SWA,B738,Arrivals,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,DAL,A319,Arrivals,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,AMX,B38M,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,Arrivals,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,Arrivals,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B39M,Arrivals,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,1
+DEN,SWA,B737,Arrivals,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ7,Arrivals,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ2,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,1
+DEN,SKW,CRJ7,Arrivals,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,FFT,A21N,Arrivals,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,1
+DEN,SKW,CRJ2,Arrivals,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,A21N,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B737,Arrivals,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,ASA,B739,Arrivals,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ2,Arrivals,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,AAL,B738,Arrivals,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ2,Arrivals,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ2,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B738,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,1
+DEN,UAL,A21N,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,1
+DEN,DAL,A320,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,A319,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B739,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,VTE,E135,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B738,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,1
+DEN,UAL,B738,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B738,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B738,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,FFT,A321,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,A320,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,A319,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,A21N,Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,FFT,A21N,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B737,En Route/Scheduled,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,1
+DEN,UAL,B39M,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B38M,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B739,En Route/Scheduled,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ2,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B738,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B739,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B38M,En Route/Scheduled,8.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B752,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,DAL,A321,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,1
+DEN,UAL,B39M,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,FFT,A321,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,A21N,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,1
+DEN,SWA,B738,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B739,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B38M,En Route/Scheduled,9.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,En Route/Scheduled,10.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,ASA,B39M,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,CRJ2,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,1
+DEN,DAL,B738,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,LYM,SW4,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B738,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,A319,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B738,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B738,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B738,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,FFT,A20N,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SWA,B38M,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B738,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B38M,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,SKW,E75L,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B738,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,LYM,SW4,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+DEN,UAL,B39M,Scheduled Departures,11.0,0,0,7.0,7.0,12.0,-9.0,21.0,0.0,5434,4,0
+ATL,DAL,B712,Arrivals,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A319,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Arrivals,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B763,Arrivals,8.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,ATN,B763,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,KLM,B78X,Arrivals,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Arrivals,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Arrivals,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A333,Arrivals,9.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Arrivals,6.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,JZA,E75S,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B752,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A21N,Arrivals,6.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,JIA,CRJ9,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B752,Arrivals,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,AAL,B38M,Arrivals,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SKW,E75L,Arrivals,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,Arrivals,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Arrivals,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SWA,B737,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,FFT,A20N,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B738,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,FFT,A21N,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,JIA,CRJ9,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,FFT,A21N,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,UAL,A320,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,FFT,A20N,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,VOI,A20N,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,JBU,BCS3,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B752,Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SKW,E75L,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A333,En Route/Scheduled,7.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SKW,E75L,En Route/Scheduled,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,UAL,B737,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,En Route/Scheduled,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,En Route/Scheduled,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,En Route/Scheduled,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,En Route/Scheduled,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A339,En Route/Scheduled,9.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,CMP,B738,En Route/Scheduled,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,FFT,A321,En Route/Scheduled,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A319,En Route/Scheduled,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A332,En Route/Scheduled,10.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A21N,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,AAL,A319,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,AAL,B738,En Route/Scheduled,11.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,En Route/Scheduled,12.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A21N,En Route/Scheduled,7.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B752,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,FFT,A21N,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,1
+ATL,EDV,CRJ9,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,FFT,A20N,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A320,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,FFT,A20N,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,SWA,B738,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B712,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B752,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,EDV,CRJ9,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,A321,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+ATL,DAL,B739,Scheduled Departures,13.0,0,0,13.0,13.0,12.0,4.0,8.0,0.0,1027,1,0
+LAX,AAL,A21N,Arrivals,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,SIA,B77W,Arrivals,18.0,1,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ASA,B39M,Arrivals,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Arrivals,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,AAL,B789,Arrivals,18.0,1,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,UAL,B772,Arrivals,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ASA,B739,Arrivals,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,JBU,A321,Arrivals,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SWA,B38M,Arrivals,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B739,Arrivals,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,UAL,B39M,Arrivals,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Arrivals,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B753,Arrivals,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,UAL,B739,Arrivals,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,DAL,A21N,Arrivals,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B738,Arrivals,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B763,Arrivals,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,CAL,B77L,Arrivals,15.0,1,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,A321,Arrivals,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Arrivals,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,AAL,A321,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,A359,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,SKW,E75L,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,A21N,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,B38M,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AMX,B39M,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,UAL,B39M,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B738,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,JSX,E145,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,B789,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,SWA,B737,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B739,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,A319,Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,RGY,BE40,En Route/Scheduled,9.0,0,1,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,B738,En Route/Scheduled,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,VTE,E135,En Route/Scheduled,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,QXE,E75L,En Route/Scheduled,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,JBU,A321,En Route/Scheduled,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,A21N,En Route/Scheduled,7.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,B738,En Route/Scheduled,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,A21N,En Route/Scheduled,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,En Route/Scheduled,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B738,En Route/Scheduled,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,A21N,En Route/Scheduled,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,ASA,B738,En Route/Scheduled,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,CPA,B744,En Route/Scheduled,5.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,JAL,B789,En Route/Scheduled,18.0,1,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,A21N,En Route/Scheduled,9.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,E75L,En Route/Scheduled,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,THY,B789,En Route/Scheduled,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ASA,B38M,En Route/Scheduled,8.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SWA,B38M,En Route/Scheduled,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,GTI,B772,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,CPZ,B77L,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ASA,A332,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,A321,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,B738,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,DAL,A21N,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,A321,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,NCR,B77L,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,GTI,B763,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,LPE,B763,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SKW,CRJ7,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SIA,B744,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ASA,B739,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,ASA,B739,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,AAL,B38M,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,0
+LAX,SQC,B744,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+LAX,CKS,B77L,Scheduled Departures,10.0,0,0,7.0,7.0,18.0,17.0,1.0,0.0,128,4,1
+SFO,DAL,A21N,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,UAL,B738,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,E75L,Arrivals,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,AAL,A21N,Arrivals,7.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,DAL,BCS3,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,AAL,A321,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,DAL,B763,Arrivals,7.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B77W,Arrivals,7.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,E75L,Arrivals,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,JAL,B773,Arrivals,18.0,1,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,CRJ2,Arrivals,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B738,Arrivals,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,ASA,B39M,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,UAL,B38M,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B39M,Arrivals,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B38M,Arrivals,7.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,AAL,A321,Arrivals,6.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,JBU,A21N,Arrivals,6.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,JBU,A321,Arrivals,6.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B738,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B39M,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,ASA,B739,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,CRJ2,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SIA,A359,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,UAL,B39M,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,AAL,B38M,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,ASA,B738,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,A320,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,VJA,CL30,Departures,10.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SWA,B38M,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,EJA,GLEX,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,E75L,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,ASA,B739,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,FLE,B38M,Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,AAL,B738,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B39M,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B39M,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,VJA,GL5T,En Route/Scheduled,10.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,E75L,En Route/Scheduled,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,MXY,BCS3,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,LXJ,CL35,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,ASA,B38M,En Route/Scheduled,7.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,DAL,B739,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,E75L,En Route/Scheduled,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,A319,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,A321,En Route/Scheduled,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,UAL,B738,En Route/Scheduled,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,A319,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,E75L,En Route/Scheduled,9.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,UAL,B38M,En Route/Scheduled,7.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,UAL,A320,En Route/Scheduled,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B38M,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,SKW,E75L,En Route/Scheduled,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B772,En Route/Scheduled,18.0,1,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,EJA,C68A,Scheduled Departures,10.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,LXJ,E545,Scheduled Departures,10.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,OTHER,C750,Scheduled Departures,10.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,DAL,B738,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B738,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,JBU,A21N,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,A320,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B39M,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,A319,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,LXJ,GLF6,Scheduled Departures,10.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,EJA,GL7T,Scheduled Departures,10.0,0,1,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B39M,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B739,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,A320,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,SKW,E75L,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,DAL,A319,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+SFO,UAL,B772,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,1
+SFO,DAL,BCS1,Scheduled Departures,10.0,0,0,10.0,10.0,14.0,13.0,1.0,0.0,13,2,0
+EWR,UAL,B78X,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75S,Arrivals,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,Arrivals,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,GJS,CRJ7,Arrivals,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,A21N,Arrivals,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B78X,Arrivals,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,Arrivals,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B38M,Arrivals,8.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,Arrivals,8.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B763,Arrivals,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B764,Arrivals,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,ACA,BCS3,Arrivals,8.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,Arrivals,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,POE,DH8D,Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,1
+EWR,GJS,CRJ7,Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B38M,Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,ELY,B789,Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B737,Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,GJS,CRJ7,Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,1
+EWR,MSR,A359,Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,DAL,B712,Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,AAY,A319,Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,En Route/Scheduled,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,En Route/Scheduled,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,En Route/Scheduled,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,OTHER,C408,En Route/Scheduled,12.0,0,1,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B752,En Route/Scheduled,6.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,JBU,A21N,En Route/Scheduled,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B737,En Route/Scheduled,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,En Route/Scheduled,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,En Route/Scheduled,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,DAL,BCS1,En Route/Scheduled,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,En Route/Scheduled,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,SAS,A21N,En Route/Scheduled,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B77W,En Route/Scheduled,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,En Route/Scheduled,11.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,SAS,A21N,En Route/Scheduled,10.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,En Route/Scheduled,12.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,AAL,B738,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,A319,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B739,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,1
+EWR,DAL,A321,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E170,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,GJS,CRJ7,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E75L,Scheduled Departures,13.0,0,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,JBU,A320,Scheduled Departures,14.0,1,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B39M,Scheduled Departures,14.0,1,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,1
+EWR,GJS,CRJ7,Scheduled Departures,14.0,1,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,RPA,E170,Scheduled Departures,14.0,1,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,GJS,CRJ7,Scheduled Departures,14.0,1,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,GJS,CRJ7,Scheduled Departures,14.0,1,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+EWR,UAL,B38M,Scheduled Departures,14.0,1,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,1
+EWR,UAL,B752,Scheduled Departures,14.0,1,0,15.0,23.0,15.0,9.0,6.0,0.0,16,1,0
+BOS,POE,DH8D,Arrivals,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DAL,A321,Arrivals,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,AAL,A321,Arrivals,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,EJA,C700,Arrivals,12.0,0,1,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,SWA,B38M,Arrivals,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75L,Arrivals,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DAL,B738,Arrivals,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,C402,Arrivals,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,SWA,B38M,Arrivals,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,BTQ,PC12,Arrivals,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Arrivals,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Arrivals,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,Arrivals,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DAL,A321,Arrivals,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,Arrivals,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Arrivals,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,UAL,B39M,Arrivals,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,UAL,A21N,Arrivals,7.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,TAI,A20N,Arrivals,7.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,A321,Arrivals,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DAL,B738,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,C402,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DAL,A321,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,SWA,B738,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,AAL,A21N,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,LXJ,E550,Departures,13.0,0,1,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,C402,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,AAL,A319,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,AAL,A319,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,SWA,B38M,Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,KOW,CL30,En Route/Scheduled,12.0,0,1,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,A320,En Route/Scheduled,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,En Route/Scheduled,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,UAL,B738,En Route/Scheduled,10.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75L,En Route/Scheduled,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,ENY,E170,En Route/Scheduled,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DAL,A333,En Route/Scheduled,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,En Route/Scheduled,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JTL,CL60,En Route/Scheduled,13.0,0,1,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DAL,A321,En Route/Scheduled,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,En Route/Scheduled,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DAL,B739,En Route/Scheduled,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JZA,E75S,En Route/Scheduled,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,DLH,A343,En Route/Scheduled,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,En Route/Scheduled,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,C402,En Route/Scheduled,12.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,JBU,A321,En Route/Scheduled,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,En Route/Scheduled,11.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,UAE,B77W,En Route/Scheduled,9.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,P212,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,C402,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,C402,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,P212,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,A320,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,KAP,P212,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,KAP,P212,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,VJA,C56X,Scheduled Departures,13.0,0,1,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,UAL,B39M,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,AAL,B738,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,JBU,BCS3,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75S,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,KAP,C402,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,UAL,B38M,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,DAL,A321,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+BOS,KAP,P212,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,0
+BOS,RPA,E75L,Scheduled Departures,13.0,0,0,12.0,12.0,14.0,12.0,2.0,0.0,19,3,1
+DFW,AAL,A321,Arrivals,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ASA,B739,Arrivals,8.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,GTI,B744,Arrivals,3.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,JIA,CRJ9,Arrivals,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,UAL,A320,Arrivals,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A321,Arrivals,7.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,E170,Arrivals,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B738,Arrivals,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,FFT,A20N,Arrivals,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A320,Arrivals,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A320,Arrivals,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B738,Arrivals,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A319,Arrivals,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B738,Arrivals,8.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,E170,Arrivals,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,1
+DFW,AAL,B38M,Arrivals,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B738,Arrivals,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,SKW,CRJ7,Arrivals,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B738,Arrivals,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AVA,A20N,Arrivals,8.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,E170,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A321,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B738,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,DAL,BCS3,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,UAL,B737,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A321,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A319,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,E170,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,JIA,CRJ9,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B738,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,1
+DFW,FFT,A21N,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,SKW,CRJ7,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B738,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B38M,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A321,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,JZA,E75S,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B738,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B738,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A321,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A321,Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B38M,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A321,En Route/Scheduled,7.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,E170,En Route/Scheduled,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B738,En Route/Scheduled,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,DAL,A321,En Route/Scheduled,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,E170,En Route/Scheduled,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A321,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,E75L,En Route/Scheduled,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,DAL,A320,En Route/Scheduled,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,JIA,CRJ7,En Route/Scheduled,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,SKW,CRJ7,En Route/Scheduled,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A319,En Route/Scheduled,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A321,En Route/Scheduled,8.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,DAL,B738,En Route/Scheduled,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,1
+DFW,AAL,B738,En Route/Scheduled,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,FFT,A20N,En Route/Scheduled,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,SKW,CRJ7,En Route/Scheduled,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A319,En Route/Scheduled,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,CRJ7,En Route/Scheduled,11.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,VTE,CRJ2,En Route/Scheduled,10.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,OTHER,E55P,Scheduled Departures,12.0,0,1,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A319,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,DAL,A321,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,E170,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,E170,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,E170,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,LYM,E145,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,E170,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,JIA,CRJ9,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,E170,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,FFT,A20N,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,SKW,CRJ7,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B738,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,SKW,CRJ7,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,ENY,E170,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,JIA,CRJ9,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A321,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,B738,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+DFW,AAL,A321,Scheduled Departures,12.0,0,0,10.0,10.0,14.0,-2.0,16.0,0.0,607,7,0
+CLT,AAL,B738,Arrivals,10.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,B738,Arrivals,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,Arrivals,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,RPA,E75S,Arrivals,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,B738,Arrivals,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A319,Arrivals,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Arrivals,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,Arrivals,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Arrivals,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A320,Arrivals,10.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Arrivals,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Arrivals,10.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Arrivals,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,EJA,E55P,Arrivals,12.0,0,1,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Arrivals,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Arrivals,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Arrivals,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Arrivals,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A319,Arrivals,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,RPA,E75L,Arrivals,10.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A319,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A21N,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,EJA,E545,Departures,13.0,0,1,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ7,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,B738,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A321,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,B738,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A321,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,1
+CLT,ENY,E170,Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,B772,En Route/Scheduled,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,En Route/Scheduled,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,En Route/Scheduled,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,En Route/Scheduled,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,RPA,E75S,En Route/Scheduled,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,En Route/Scheduled,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A319,En Route/Scheduled,10.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,B738,En Route/Scheduled,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,En Route/Scheduled,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,En Route/Scheduled,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,B738,En Route/Scheduled,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,1
+CLT,JIA,CRJ7,En Route/Scheduled,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A321,En Route/Scheduled,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,En Route/Scheduled,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,B738,En Route/Scheduled,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,B738,En Route/Scheduled,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,En Route/Scheduled,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,B738,En Route/Scheduled,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A321,En Route/Scheduled,11.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A320,En Route/Scheduled,12.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,OTHER,HDJT,Scheduled Departures,13.0,0,1,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,PDT,E145,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,JIA,CRJ9,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A319,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,DAL,B712,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,RPA,E75S,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,B738,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,FFT,A21N,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,B738,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A320,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,RPA,E75L,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,A321,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+CLT,AAL,B738,Scheduled Departures,13.0,0,0,10.0,10.0,17.0,4.0,13.0,0.0,748,1,0
+SEA,SKW,E75L,Arrivals,9.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,QXE,E75L,Arrivals,9.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,DAL,BCS3,Arrivals,7.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,1
+SEA,QXE,E75L,Arrivals,9.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,SKW,E75L,Arrivals,9.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B739,Arrivals,8.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,DAL,A21N,Arrivals,7.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,1
+SEA,ASA,B39M,Arrivals,7.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,Arrivals,7.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,Arrivals,7.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B738,Arrivals,7.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,1
+SEA,QXE,E75L,Arrivals,9.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B739,Arrivals,5.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,JAL,B789,Arrivals,18.0,1,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B739,Arrivals,7.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B739,Arrivals,8.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,DAL,A21N,Arrivals,7.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,SWA,B38M,Arrivals,8.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,1
+SEA,SKW,E75L,Arrivals,9.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,1
+SEA,ASA,B739,Arrivals,8.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,SKW,E75L,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,DAL,B738,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,JZA,CRJ9,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,SKW,E75L,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,QXE,E75L,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,QXE,E75L,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,DAL,BCS3,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,CKK,B77L,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,DAL,BCS3,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B739,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B739,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,UAL,A320,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B737,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,SKW,E75L,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,DAL,B738,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,SKW,E75L,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,DAL,B739,Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,DAL,A21N,En Route/Scheduled,9.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,1
+SEA,ASA,B738,En Route/Scheduled,8.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,En Route/Scheduled,7.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,SKW,E75L,En Route/Scheduled,9.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B738,En Route/Scheduled,8.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,DAL,BCS3,En Route/Scheduled,8.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,UAL,B739,En Route/Scheduled,8.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,1
+SEA,DAL,BCS3,En Route/Scheduled,6.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,AAL,A21N,En Route/Scheduled,8.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,En Route/Scheduled,8.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,QXE,E75L,En Route/Scheduled,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ENY,E170,En Route/Scheduled,9.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B738,En Route/Scheduled,6.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B738,En Route/Scheduled,9.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,CAL,B77L,En Route/Scheduled,8.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,AAL,A321,En Route/Scheduled,9.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,QXE,E75L,En Route/Scheduled,9.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,SKW,E75L,En Route/Scheduled,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,QXE,E75L,En Route/Scheduled,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,SKW,E75L,En Route/Scheduled,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B739,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,FFT,A21N,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,1
+SEA,QXE,E75L,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,AAL,A21N,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,AAL,A321,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,DAL,BCS3,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B39M,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,CPA,A359,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B739,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,DAL,BCS3,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,1
+SEA,AAL,B738,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,SKW,E75L,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,DAL,B738,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+SEA,ASA,B739,Scheduled Departures,10.0,0,0,15.0,20.0,9.0,7.0,2.0,1.0,433,3,0
+MIA,AAL,B738,Arrivals,10.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B772,Arrivals,10.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,VOI,A321,Arrivals,9.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,A321,Arrivals,10.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AJT,B763,Arrivals,10.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B38M,Arrivals,6.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,ENY,E170,Arrivals,12.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,VIV,A20N,Arrivals,9.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,DAL,A321,Arrivals,8.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B738,Arrivals,11.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B738,Arrivals,10.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B738,Arrivals,12.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,A321,Arrivals,9.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B738,Arrivals,12.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,FFT,A20N,Arrivals,9.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B38M,Arrivals,10.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,TAI,A320,Arrivals,9.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,A321,Arrivals,11.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,ENY,E170,Arrivals,10.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,OTHER,CL35,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B38M,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AVA,A20N,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,ROU,A321,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B738,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,GTI,B744,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B738,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,ENY,E170,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,DAL,A321,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,ENY,E170,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,EJA,C700,Departures,13.0,0,1,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B38M,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,A319,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,CMP,B39M,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,A321,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,UAL,B739,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,ABX,B763,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,A319,Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,FFT,A20N,En Route/Scheduled,11.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B738,En Route/Scheduled,11.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,ENY,E170,En Route/Scheduled,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,ENY,E170,En Route/Scheduled,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,VJA,CL30,En Route/Scheduled,10.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,1
+MIA,EJM,C680,En Route/Scheduled,11.0,0,1,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,POE,E295,En Route/Scheduled,11.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,SWA,B737,En Route/Scheduled,10.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,A319,En Route/Scheduled,11.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,A319,En Route/Scheduled,14.0,1,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,A21N,En Route/Scheduled,11.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,CMP,B38M,En Route/Scheduled,11.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,LPE,A320,En Route/Scheduled,8.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,SWA,B737,En Route/Scheduled,10.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,DAL,B739,En Route/Scheduled,11.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,DAL,B738,En Route/Scheduled,11.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,UPS,B763,En Route/Scheduled,11.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,ENY,E170,En Route/Scheduled,10.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,ENY,E170,En Route/Scheduled,12.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,CSQ,SF34,Scheduled Departures,12.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AVA,A20N,Scheduled Departures,12.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AVA,A20N,Scheduled Departures,12.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,TPA,A332,Scheduled Departures,12.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,OTHER,CL35,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,BBQ,B734,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,SWA,B38M,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B738,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,COS,B738,Scheduled Departures,13.0,0,1,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,BBQ,B734,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,1
+MIA,LAE,B763,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,1
+MIA,DAL,B739,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B738,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AAL,B738,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,ACA,BCS3,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,AMX,B39M,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,1
+MIA,LCO,B763,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,GTI,B748,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0
+MIA,DWI,B38M,Scheduled Departures,13.0,0,0,12.0,23.0,29.0,24.0,5.0,0.0,8,1,0

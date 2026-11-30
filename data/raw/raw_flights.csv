@@ -631,3 +631,898 @@ scrape_date,obs_day_hour,hub_iata,hub_icao,board_type,ident,airline_code,aircraf
 2026-11-30,3018,BOS,KBOS,Scheduled Departures,KAP32,KAP,P212,Augusta State ( AUG ),01:17p EST,,01:57p EST,KAP32 | P212 | Augusta State ( AUG ) | 01:17p EST |  | 01:57p EST
 2026-11-30,3018,BOS,KBOS,Scheduled Departures,KAP5311,KAP,C402,Nantucket Meml ( ACK ),01:18p EST,,01:54p EST,KAP5311 | C402 | Nantucket Meml ( ACK ) | 01:18p EST |  | 01:54p EST
 2026-11-30,3018,BOS,KBOS,Scheduled Departures,KAP1003,KAP,P212,Augusta State ( AUG ),01:19p EST,,02:17p EST,KAP1003 | P212 | Augusta State ( AUG ) | 01:19p EST |  | 02:17p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,SWR16,SWR,A333,Zurich ( ZRH ),10:40a CET,,01:32p EST,SWR16 | A333 | Zurich ( ZRH ) | 10:40a CET |  | 01:32p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,EDV5029,EDV,CRJ9,Chicago O'Hare Intl ( ORD ),10:55a CST,,01:30p EST,EDV5029 | CRJ9 | Chicago O'Hare Intl ( ORD ) | 10:55a CST |  | 01:30p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,BEL501,BEL,A333,Brussels National ( BRU ),11:10a CET,,01:30p EST,BEL501 | A333 | Brussels National ( BRU ) | 11:10a CET |  | 01:30p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,RPA5811,RPA,E75S,Pittsburgh Intl ( PIT ),12:23p EST,,01:30p EST,RPA5811 | E75S | Pittsburgh Intl ( PIT ) | 12:23p EST |  | 01:30p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,DAL9969,DAL,B764,Minneapolis/St Paul Intl ( MSP ),10:24a CST,,01:29p EST,DAL9969 | B764 | Minneapolis/St Paul Intl ( MSP ) | 10:24a CST |  | 01:29p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,N223GA,OTHER,G280,Green Bay/Austin Straubel Intl ( KGRB ),10:53a CST,,01:26p EST,N223GA | G280 | Green Bay/Austin Straubel Intl ( KGRB ) | 10:53a CST |  | 01:26p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,AAL103,AAL,B789,Heathrow ( LHR ),10:45a GMT,,01:26p EST,AAL103 | B789 | Heathrow ( LHR ) | 10:45a GMT |  | 01:26p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,DAL2049,DAL,A21N,Orlando Intl ( MCO ),11:25a EST,,01:25p EST,DAL2049 | A21N | Orlando Intl ( MCO ) | 11:25a EST |  | 01:25p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,DAL2,DAL,B764,Heathrow ( LHR ),10:41a GMT,,01:25p EST,DAL2 | B764 | Heathrow ( LHR ) | 10:41a GMT |  | 01:25p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,DAL2380,DAL,A21N,Hartsfield-Jackson Intl ( ATL ),11:44a EST,,01:23p EST,DAL2380 | A21N | Hartsfield-Jackson Intl ( ATL ) | 11:44a EST |  | 01:23p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,AAL2147,AAL,A319,Chicago O'Hare Intl ( ORD ),10:41a CST,,01:22p EST,AAL2147 | A319 | Chicago O'Hare Intl ( ORD ) | 10:41a CST |  | 01:22p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,AFR4,AFR,B77W,Charles De Gaulle ( CDG ),11:23a CET,,01:20p EST,AFR4 | B77W | Charles De Gaulle ( CDG ) | 11:23a CET |  | 01:20p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,DAL169,DAL,B764,Josep Tarradellas Barcelona-El Prat ( BCN ),10:55a CET,,01:18p EST,DAL169 | B764 | Josep Tarradellas Barcelona-El Prat ( BCN ) | 10:55a CET |  | 01:18p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,JBU1584,JBU,A321,Orlando Intl ( MCO ),11:17a EST,,01:17p EST,JBU1584 | A321 | Orlando Intl ( MCO ) | 11:17a EST |  | 01:17p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,JBU586,JBU,BCS3,Raleigh-Durham Intl ( RDU ),12:05p EST,,01:13p EST,JBU586 | BCS3 | Raleigh-Durham Intl ( RDU ) | 12:05p EST |  | 01:13p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,DAL139,DAL,B763,Francisco Sa Carneiro ( OPO ),10:35a WET,,01:12p EST,DAL139 | B763 | Francisco Sa Carneiro ( OPO ) | 10:35a WET |  | 01:12p EST
+2026-11-30,3018,JFK,KJFK,Arrivals,EDV5096,EDV,CRJ9,Cincinnati/Northern Kentucky International Airport ( CVG ),11:37a EST,,01:12p EST,EDV5096 | CRJ9 | Cincinnati/Northern Kentucky International Airport ( CVG ) | 11:37a EST |  | 01:12p EST
+2026-11-30,3018,JFK,KJFK,Departures,ANA109,ANA,B77W,Tokyo Intl/Haneda ( HND ),01:27p EST,,05:22p JST,ANA109 | B77W | Tokyo Intl/Haneda ( HND ) | 01:27p EST |  | 05:22p JST
+2026-11-30,3018,JFK,KJFK,Departures,N38BL,OTHER,B407,,01:27p EST,,,N38BL | B407 |  | 01:27p EST |  | 
+2026-11-30,3018,JFK,KJFK,Departures,JBU521,JBU,BCS3,Lynden Pindling Intl ( NAS ),01:25p EST,,03:56p EST,JBU521 | BCS3 | Lynden Pindling Intl ( NAS ) | 01:25p EST |  | 03:56p EST
+2026-11-30,3018,JFK,KJFK,Departures,EDV5296,EDV,CRJ9,Buffalo Niagara Intl ( BUF ),01:23p EST,,02:08p EST,EDV5296 | CRJ9 | Buffalo Niagara Intl ( BUF ) | 01:23p EST |  | 02:08p EST
+2026-11-30,3018,JFK,KJFK,Departures,CXA850,CXA,B789,Narita Intl ( NRT ),01:22p EST,,05:00p JST,CXA850 | B789 | Narita Intl ( NRT ) | 01:22p EST |  | 05:00p JST
+2026-11-30,3018,JFK,KJFK,Departures,DAL1024,DAL,A21N,Orlando Intl ( MCO ),01:20p EST,,03:44p EST,DAL1024 | A21N | Orlando Intl ( MCO ) | 01:20p EST |  | 03:44p EST
+2026-11-30,3018,JFK,KJFK,Departures,ASA23,ASA,B39M,Seattle-Tacoma Intl ( SEA ),01:17p EST,,03:50p PST,ASA23 | B39M | Seattle-Tacoma Intl ( SEA ) | 01:17p EST |  | 03:50p PST
+2026-11-30,3018,JFK,KJFK,Departures,AIC102,AIC,A359,Indira Gandhi Intl ( DEL ),01:15p EST,,02:10p IST,AIC102 | A359 | Indira Gandhi Intl ( DEL ) | 01:15p EST |  | 02:10p IST
+2026-11-30,3018,JFK,KJFK,Departures,JBU479,JBU,A321,Sangster Intl ( MBJ ),01:14p EST,,04:38p EST,JBU479 | A321 | Sangster Intl ( MBJ ) | 01:14p EST |  | 04:38p EST
+2026-11-30,3018,JFK,KJFK,Departures,KAP801,KAP,P212,Adirondack Rgnl ( SLK ),01:03p EST,,02:54p EST,KAP801 | P212 | Adirondack Rgnl ( SLK ) | 01:03p EST |  | 02:54p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,DLH400,DLH,A359,Frankfurt/Main ( FRA ),11:17a CET,,01:31p EST,DLH400 | A359 | Frankfurt/Main ( FRA ) | 11:17a CET |  | 01:31p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,AAL199,AAL,B772,Malpensa ( MXP ),10:38a CET,,01:33p EST,AAL199 | B772 | Malpensa ( MXP ) | 10:38a CET |  | 01:33p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,EDV5315,EDV,CRJ9,Ithaca Tompkins Intl ( ITH ),12:59p EST,,01:34p EST,EDV5315 | CRJ9 | Ithaca Tompkins Intl ( ITH ) | 12:59p EST |  | 01:34p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,AAL1289,AAL,B38M,L. F. Wade Intl ( BDA ),12:38p AST,,01:34p EST,AAL1289 | B38M | L. F. Wade Intl ( BDA ) | 12:38p AST |  | 01:34p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,DAL1422,DAL,B739,Fort Lauderdale Intl ( FLL ),11:31a EST,,01:36p EST,DAL1422 | B739 | Fort Lauderdale Intl ( FLL ) | 11:31a EST |  | 01:36p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,EDV5228,EDV,CRJ9,Cleveland-Hopkins Intl ( CLE ),12:31p EST,,01:37p EST,EDV5228 | CRJ9 | Cleveland-Hopkins Intl ( CLE ) | 12:31p EST |  | 01:37p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,EDV5098,EDV,CRJ9,Lester B Pearson Intl ( YYZ ),12:45p EST,,01:38p EST,EDV5098 | CRJ9 | Lester B Pearson Intl ( YYZ ) | 12:45p EST |  | 01:38p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,JBU2584,JBU,A321,Orlando Intl ( MCO ),11:50a EST,,01:43p EST,JBU2584 | A321 | Orlando Intl ( MCO ) | 11:50a EST |  | 01:43p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,CNS128,CNS,PC12,Indianapolis Exec ( KTYQ ),11:22a EST,,01:43p EST,CNS128 | PC12 | Indianapolis Exec ( KTYQ ) | 11:22a EST |  | 01:43p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,ELY9,ELY,B789,Ben Gurion ( TLV ),09:17a IST,,01:45p EST,ELY9 | B789 | Ben Gurion ( TLV ) | 09:17a IST |  | 01:45p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,RPA5649,RPA,E75S,John Glenn Columbus Intl Airport ( CMH ),12:40p EST,,01:46p EST,RPA5649 | E75S | John Glenn Columbus Intl Airport ( CMH ) | 12:40p EST |  | 01:46p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,EDV5316,EDV,CRJ9,Richmond Intl ( RIC ),01:01p EST,,01:46p EST,EDV5316 | CRJ9 | Richmond Intl ( RIC ) | 01:01p EST |  | 01:46p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,AAL118,AAL,B788,Los Angeles Intl ( LAX ),06:38a PST,,01:48p EST,AAL118 | B788 | Los Angeles Intl ( LAX ) | 06:38a PST |  | 01:48p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,JBU801,JBU,A320,Buffalo Niagara Intl ( BUF ),01:02p EST,,01:51p EST,JBU801 | A320 | Buffalo Niagara Intl ( BUF ) | 01:02p EST |  | 01:51p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,RPA5618,RPA,E75S,Washington Dulles Intl ( IAD ),01:08p EST,,01:52p EST,RPA5618 | E75S | Washington Dulles Intl ( IAD ) | 01:08p EST |  | 01:52p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,DAL1999,DAL,B739,Miami Intl ( MIA ),11:48a EST,,01:53p EST,DAL1999 | B739 | Miami Intl ( MIA ) | 11:48a EST |  | 01:53p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,QTR701,QTR,B77W,Hamad Intl ( DOH ),08:32a +03,,01:55p EST,QTR701 | B77W | Hamad Intl ( DOH ) | 08:32a +03 |  | 01:55p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,JBU816,JBU,A21N,San Francisco Int'l ( SFO ),06:25a PST,,02:01p EST,JBU816 | A21N | San Francisco Int'l ( SFO ) | 06:25a PST |  | 02:01p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,EDV4932,EDV,CRJ9,Indianapolis Intl ( IND ),12:40p EST,,02:02p EST,EDV4932 | CRJ9 | Indianapolis Intl ( IND ) | 12:40p EST |  | 02:02p EST
+2026-11-30,3018,JFK,KJFK,En Route/Scheduled to JFK,EDV5015,EDV,CRJ9,Charleston Intl/AFB ( CHS ),12:47p EST,,02:02p EST,EDV5015 | CRJ9 | Charleston Intl/AFB ( CHS ) | 12:47p EST |  | 02:02p EST
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,RPA5804,RPA,E75S,Boston Logan Intl ( BOS ),01:29p EST,,02:08p EST,RPA5804 | E75S | Boston Logan Intl ( BOS ) | 01:29p EST |  | 02:08p EST
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,RPA102,RPA,E75S,Pittsburgh Intl ( PIT ),01:30p EST,,02:36p EST,RPA102 | E75S | Pittsburgh Intl ( PIT ) | 01:30p EST |  | 02:36p EST
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,CPA2087,CPA,B748,Hong Kong Intl ( HKG ),01:30p EST,,05:38p HKT,CPA2087 | B748 | Hong Kong Intl ( HKG ) | 01:30p EST |  | 05:38p HKT
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,RPA4350,RPA,E75L,Nashville Intl ( BNA ),01:30p EST,,02:34p CST,RPA4350 | E75L | Nashville Intl ( BNA ) | 01:30p EST |  | 02:34p CST
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,LXJ611,LXJ,E550,Rafael Hernandez ( BQN / TJBQ ),01:31p EST,,05:48p AST,LXJ611 | E550 | Rafael Hernandez ( BQN / TJBQ ) | 01:31p EST |  | 05:48p AST
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,KAP27,KAP,C402,Martha's Vineyard ( MVY ),01:31p EST,,02:28p EST,KAP27 | C402 | Martha's Vineyard ( MVY ) | 01:31p EST |  | 02:28p EST
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,DAL1799,DAL,BCS1,Raleigh-Durham Intl ( RDU ),01:31p EST,,02:51p EST,DAL1799 | BCS1 | Raleigh-Durham Intl ( RDU ) | 01:31p EST |  | 02:51p EST
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,MSR986,MSR,A359,Cairo Intl ( CAI ),01:32p EST,,05:49a EET,MSR986 | A359 | Cairo Intl ( CAI ) | 01:32p EST |  | 05:49a EET
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,ELY10,ELY,B789,Ben Gurion ( TLV ),01:40p EST,,06:05a IST,ELY10 | B789 | Ben Gurion ( TLV ) | 01:40p EST |  | 06:05a IST
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,DAL2003,DAL,B739,Miami Intl ( MIA ),01:41p EST,,04:23p EST,DAL2003 | B739 | Miami Intl ( MIA ) | 01:41p EST |  | 04:23p EST
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,DAL2751,DAL,A319,Detroit Metro Wayne Co ( DTW ),01:45p EST,,03:24p EST,DAL2751 | A319 | Detroit Metro Wayne Co ( DTW ) | 01:45p EST |  | 03:24p EST
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,JBU701,JBU,A320,Fort Lauderdale Intl ( FLL ),01:45p EST,,04:38p EST,JBU701 | A320 | Fort Lauderdale Intl ( FLL ) | 01:45p EST |  | 04:38p EST
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,KQA3,KQA,B788,Jomo Kenyatta Intl ( NBO ),01:46p EST,,11:15a EAT,KQA3 | B788 | Jomo Kenyatta Intl ( NBO ) | 01:46p EST |  | 11:15a EAT
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,DAL1643,DAL,A21N,Austin-Bergstrom Intl ( AUS ),01:49p EST,,04:41p CST,DAL1643 | A21N | Austin-Bergstrom Intl ( AUS ) | 01:49p EST |  | 04:41p CST
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,CPA831,CPA,B77W,Hong Kong Intl ( HKG ),01:50p EST,,06:17p HKT,CPA831 | B77W | Hong Kong Intl ( HKG ) | 01:50p EST |  | 06:17p HKT
+2026-11-30,3018,JFK,KJFK,Scheduled Departures,JBU281,JBU,BCS3,Houston Bush Int'ctl ( IAH ),01:51p EST,,04:17p CST,JBU281 | BCS3 | Houston Bush Int'ctl ( IAH ) | 01:51p EST |  | 04:17p CST
+2026-11-30,3018,ORD,KORD,Arrivals,CAO8443,CAO,B77L,Anchorage Intl ( ANC ),04:19a AKST,,12:32p CST,CAO8443 | B77L | Anchorage Intl ( ANC ) | 04:19a AKST |  | 12:32p CST
+2026-11-30,3018,ORD,KORD,Arrivals,UAL587,UAL,B737,John Wayne ( SNA ),07:05a PST,,12:32p CST,UAL587 | B737 | John Wayne ( SNA ) | 07:05a PST |  | 12:32p CST
+2026-11-30,3018,ORD,KORD,Arrivals,EJA250,EJA,CL60,Chicago Midway Intl ( KMDW ),12:16p CST,,12:31p CST,EJA250 | CL60 | Chicago Midway Intl ( KMDW ) | 12:16p CST |  | 12:31p CST
+2026-11-30,3018,ORD,KORD,Arrivals,AAL2612,AAL,A319,Reagan National ( DCA ),11:43a EST,,12:31p CST,AAL2612 | A319 | Reagan National ( DCA ) | 11:43a EST |  | 12:31p CST
+2026-11-30,3018,ORD,KORD,Arrivals,RPA4483,RPA,E75S,Baltimore/Washington Intl ( BWI ),11:46a EST,,12:30p CST,RPA4483 | E75S | Baltimore/Washington Intl ( BWI ) | 11:46a EST |  | 12:30p CST
+2026-11-30,3018,ORD,KORD,Arrivals,UAL2226,UAL,A320,Ontario Intl ( ONT ),07:06a PST,,12:30p CST,UAL2226 | A320 | Ontario Intl ( ONT ) | 07:06a PST |  | 12:30p CST
+2026-11-30,3018,ORD,KORD,Arrivals,SKW5810,SKW,CRJ7,Wichita Eisenhower ( ICT ),10:54a CST,,12:30p CST,SKW5810 | CRJ7 | Wichita Eisenhower ( ICT ) | 10:54a CST |  | 12:30p CST
+2026-11-30,3018,ORD,KORD,Arrivals,DAL2240,DAL,B738,LaGuardia ( LGA ),11:31a EST,,12:30p CST,DAL2240 | B738 | LaGuardia ( LGA ) | 11:31a EST |  | 12:30p CST
+2026-11-30,3018,ORD,KORD,Arrivals,SKW5754,SKW,CRJ2,Duluth Intl ( DLH ),11:19a CST,,12:29p CST,SKW5754 | CRJ2 | Duluth Intl ( DLH ) | 11:19a CST |  | 12:29p CST
+2026-11-30,3018,ORD,KORD,Arrivals,ENY4102,ENY,E170,Denver Intl ( DEN ),09:15a MST,,12:29p CST,ENY4102 | E170 | Denver Intl ( DEN ) | 09:15a MST |  | 12:29p CST
+2026-11-30,3018,ORD,KORD,Arrivals,UAL12,UAL,B763,Zurich ( ZRH ),09:54a CET,,12:28p CST,UAL12 | B763 | Zurich ( ZRH ) | 09:54a CET |  | 12:28p CST
+2026-11-30,3018,ORD,KORD,Arrivals,SKW4919,SKW,CRJ7,Milwaukee Mitchell Intl Airport ( MKE ),11:50a CST,,12:28p CST,SKW4919 | CRJ7 | Milwaukee Mitchell Intl Airport ( MKE ) | 11:50a CST |  | 12:28p CST
+2026-11-30,3018,ORD,KORD,Arrivals,UAL2635,UAL,B738,LaGuardia ( LGA ),11:29a EST,,12:27p CST,UAL2635 | B738 | LaGuardia ( LGA ) | 11:29a EST |  | 12:27p CST
+2026-11-30,3018,ORD,KORD,Arrivals,SKW5521,SKW,E75L,Cincinnati/Northern Kentucky International Airport ( CVG ),12:31p EST,,12:26p CST,SKW5521 | E75L | Cincinnati/Northern Kentucky International Airport ( CVG ) | 12:31p EST |  | 12:26p CST
+2026-11-30,3018,ORD,KORD,Arrivals,GJS4395,GJS,CRJ7,St Louis Lambert Intl ( STL ),11:36a CST,,12:26p CST,GJS4395 | CRJ7 | St Louis Lambert Intl ( STL ) | 11:36a CST |  | 12:26p CST
+2026-11-30,3018,ORD,KORD,Arrivals,UAL2091,UAL,A21N,San Francisco Int'l ( SFO ),06:43a PST,,12:26p CST,UAL2091 | A21N | San Francisco Int'l ( SFO ) | 06:43a PST |  | 12:26p CST
+2026-11-30,3018,ORD,KORD,Arrivals,ENY4132,ENY,E170,Huntsville Intl ( HSV ),10:42a CST,,12:26p CST,ENY4132 | E170 | Huntsville Intl ( HSV ) | 10:42a CST |  | 12:26p CST
+2026-11-30,3018,ORD,KORD,Arrivals,SKW4774,SKW,E75L,Tucson Intl ( TUS ),08:24a MST,,12:25p CST,SKW4774 | E75L | Tucson Intl ( TUS ) | 08:24a MST |  | 12:25p CST
+2026-11-30,3018,ORD,KORD,Arrivals,UAL2124,UAL,B39M,Houston Bush Int'ctl ( IAH ),10:06a CST,,12:25p CST,UAL2124 | B39M | Houston Bush Int'ctl ( IAH ) | 10:06a CST |  | 12:25p CST
+2026-11-30,3018,ORD,KORD,Departures,AAL3264,AAL,A321,Dallas-Fort Worth Intl ( DFW ),12:32p CST,,02:41p CST,AAL3264 | A321 | Dallas-Fort Worth Intl ( DFW ) | 12:32p CST |  | 02:41p CST
+2026-11-30,3018,ORD,KORD,Departures,AAL768,AAL,B738,LaGuardia ( LGA ),12:26p CST,,03:05p EST,AAL768 | B738 | LaGuardia ( LGA ) | 12:26p CST |  | 03:05p EST
+2026-11-30,3018,ORD,KORD,Departures,SKW5071,SKW,CRJ7,Barkley Rgnl ( PAH ),12:25p CST,,01:27p CST,SKW5071 | CRJ7 | Barkley Rgnl ( PAH ) | 12:25p CST |  | 01:27p CST
+2026-11-30,3018,ORD,KORD,Departures,SKW6103,SKW,CRJ2,Pittsburgh Intl ( PIT ),12:24p CST,,02:24p EST,SKW6103 | CRJ2 | Pittsburgh Intl ( PIT ) | 12:24p CST |  | 02:24p EST
+2026-11-30,3018,ORD,KORD,Departures,FFT1829,FFT,A321,Phoenix Sky Harbor Intl ( PHX ),12:23p CST,,02:43p MST,FFT1829 | A321 | Phoenix Sky Harbor Intl ( PHX ) | 12:23p CST |  | 02:43p MST
+2026-11-30,3018,ORD,KORD,Departures,AAL986,AAL,A321,San Francisco Int'l ( SFO ),12:21p CST,,02:55p PST,AAL986 | A321 | San Francisco Int'l ( SFO ) | 12:21p CST |  | 02:55p PST
+2026-11-30,3018,ORD,KORD,Departures,DAL1147,DAL,B739,Hartsfield-Jackson Intl ( ATL ),12:15p CST,,02:47p EST,DAL1147 | B739 | Hartsfield-Jackson Intl ( ATL ) | 12:15p CST |  | 02:47p EST
+2026-11-30,3018,ORD,KORD,Departures,AAL1260,AAL,B738,Boston Logan Intl ( BOS ),12:14p CST,,03:04p EST,AAL1260 | B738 | Boston Logan Intl ( BOS ) | 12:14p CST |  | 03:04p EST
+2026-11-30,3018,ORD,KORD,Departures,RPA3483,RPA,E75L,Rhode Island T. F. Green International Airport ( PVD ),12:13p CST,,03:24p EST,RPA3483 | E75L | Rhode Island T. F. Green International Airport ( PVD ) | 12:13p CST |  | 03:24p EST
+2026-11-30,3018,ORD,KORD,Departures,SKW5890,SKW,CRJ7,Charlottesville-Albemarle ( CHO ),12:13p CST,,02:33p EST,SKW5890 | CRJ7 | Charlottesville-Albemarle ( CHO ) | 12:13p CST |  | 02:33p EST
+2026-11-30,3018,ORD,KORD,Departures,UAL1332,UAL,B738,LaGuardia ( LGA ),12:12p CST,,02:46p EST,UAL1332 | B738 | LaGuardia ( LGA ) | 12:12p CST |  | 02:46p EST
+2026-11-30,3018,ORD,KORD,Departures,SKW5141,SKW,CRJ2,Purdue University ( LAF ),12:11p CST,,01:33p EST,SKW5141 | CRJ2 | Purdue University ( LAF ) | 12:11p CST |  | 01:33p EST
+2026-11-30,3018,ORD,KORD,Departures,AAL2212,AAL,B38M,John Wayne ( SNA ),12:10p CST,,02:20p PST,AAL2212 | B38M | John Wayne ( SNA ) | 12:10p CST |  | 02:20p PST
+2026-11-30,3018,ORD,KORD,Departures,SKW5002,SKW,CRJ7,The Eastern Iowa ( CID ),12:09p CST,,12:44p CST,SKW5002 | CRJ7 | The Eastern Iowa ( CID ) | 12:09p CST |  | 12:44p CST
+2026-11-30,3018,ORD,KORD,Departures,ENY3356,ENY,E170,Frederick W Smith Intl/Memphis ( MEM ),12:08p CST,,01:19p CST,ENY3356 | E170 | Frederick W Smith Intl/Memphis ( MEM ) | 12:08p CST |  | 01:19p CST
+2026-11-30,3018,ORD,KORD,Departures,SKW5122,SKW,CRJ2,Chippewa Valley Rgnl ( EAU ),12:08p CST,,01:04p CST,SKW5122 | CRJ2 | Chippewa Valley Rgnl ( EAU ) | 12:08p CST |  | 01:04p CST
+2026-11-30,3018,ORD,KORD,Departures,AAL2419,AAL,B738,Charleston Intl/AFB ( CHS ),12:07p CST,,02:48p EST,AAL2419 | B738 | Charleston Intl/AFB ( CHS ) | 12:07p CST |  | 02:48p EST
+2026-11-30,3018,ORD,KORD,Departures,ENY3436,ENY,E170,Frederick Douglass/Greater Rochester Intl ( ROC ),12:07p CST,,02:13p EST,ENY3436 | E170 | Frederick Douglass/Greater Rochester Intl ( ROC ) | 12:07p CST |  | 02:13p EST
+2026-11-30,3018,ORD,KORD,Departures,SKW4967,SKW,CRJ7,South Bend Intl ( SBN ),12:06p CST,,01:28p EST,SKW4967 | CRJ7 | South Bend Intl ( SBN ) | 12:06p CST |  | 01:28p EST
+2026-11-30,3018,ORD,KORD,Departures,RPA4384,RPA,E75L,Pensacola Intl ( PNS ),12:05p CST,,01:55p CST,RPA4384 | E75L | Pensacola Intl ( PNS ) | 12:05p CST |  | 01:55p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,UAL600,UAL,B737,Eppley Airfield ( OMA ),11:24a CST,,12:33p CST,UAL600 | B737 | Eppley Airfield ( OMA ) | 11:24a CST |  | 12:33p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,RPA3536,RPA,E75L,Detroit Metro Wayne Co ( DTW ),12:44p EST,,12:33p CST,RPA3536 | E75L | Detroit Metro Wayne Co ( DTW ) | 12:44p EST |  | 12:33p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,ENY4096,ENY,E170,Piedmont Triad Intl ( GSO ),12:03p EST,,12:33p CST,ENY4096 | E170 | Piedmont Triad Intl ( GSO ) | 12:03p EST |  | 12:33p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,UAL2306,UAL,B738,Portland Intl ( PDX ),07:10a PST,,12:33p CST,UAL2306 | B738 | Portland Intl ( PDX ) | 07:10a PST |  | 12:33p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,UAL913,UAL,B38M,Keflavik ( KEF ),12:14p GMT,,12:33p CST,UAL913 | B38M | Keflavik ( KEF ) | 12:14p GMT |  | 12:33p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,UAL2618,UAL,A21N,Seattle-Tacoma Intl ( SEA ),07:08a PST,,12:34p CST,UAL2618 | A21N | Seattle-Tacoma Intl ( SEA ) | 07:08a PST |  | 12:34p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,AAL1123,AAL,B738,LaGuardia ( LGA ),11:37a EST,,12:35p CST,AAL1123 | B738 | LaGuardia ( LGA ) | 11:37a EST |  | 12:35p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,SKW5761,SKW,E75L,Nashville Intl ( BNA ),11:23a CST,,12:35p CST,SKW5761 | E75L | Nashville Intl ( BNA ) | 11:23a CST |  | 12:35p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,SKW5998,SKW,CRJ7,South Bend Intl ( SBN ),01:12p EST,,12:35p CST,SKW5998 | CRJ7 | South Bend Intl ( SBN ) | 01:12p EST |  | 12:35p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,SKW4740,SKW,CRJ2,Milwaukee Mitchell Intl Airport ( MKE ),12:17p CST,,12:35p CST,SKW4740 | CRJ2 | Milwaukee Mitchell Intl Airport ( MKE ) | 12:17p CST |  | 12:35p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,JIA5441,JIA,CRJ7,Cleveland-Hopkins Intl ( CLE ),12:41p EST,,12:35p CST,JIA5441 | CRJ7 | Cleveland-Hopkins Intl ( CLE ) | 12:41p EST |  | 12:35p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,GJS4410,GJS,CRJ7,Clinton National ( LIT ),11:24a CST,,12:35p CST,GJS4410 | CRJ7 | Clinton National ( LIT ) | 11:24a CST |  | 12:35p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,ENY5408,ENY,CRJ7,McGhee Tyson ( TYS ),11:44a EST,,12:36p CST,ENY5408 | CRJ7 | McGhee Tyson ( TYS ) | 11:44a EST |  | 12:36p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,SKW5408,SKW,CRJ7,McGhee Tyson ( TYS ),11:44a EST,,12:36p CST,SKW5408 | CRJ7 | McGhee Tyson ( TYS ) | 11:44a EST |  | 12:36p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,UAL2017,UAL,A319,Palm Springs Intl ( PSP ),07:19a PST,,12:37p CST,UAL2017 | A319 | Palm Springs Intl ( PSP ) | 07:19a PST |  | 12:37p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,UAL2370,UAL,A21N,Sacramento Intl ( SMF ),07:10a PST,,12:38p CST,UAL2370 | A21N | Sacramento Intl ( SMF ) | 07:10a PST |  | 12:38p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,ASA324,ASA,B39M,Portland Intl ( PDX ),07:14a PST,,12:38p CST,ASA324 | B39M | Portland Intl ( PDX ) | 07:14a PST |  | 12:38p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,ENY4155,ENY,E170,Tulsa Intl ( TUL ),11:13a CST,,12:38p CST,ENY4155 | E170 | Tulsa Intl ( TUL ) | 11:13a CST |  | 12:38p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,UAL2437,UAL,A320,Kansas City Intl ( MCI ),11:43a CST,,12:38p CST,UAL2437 | A320 | Kansas City Intl ( MCI ) | 11:43a CST |  | 12:38p CST
+2026-11-30,3018,ORD,KORD,En Route/Scheduled to ORD,UAL2654,UAL,A319,Dallas-Fort Worth Intl ( DFW ),10:58a CST,,12:38p CST,UAL2654 | A319 | Dallas-Fort Worth Intl ( DFW ) | 10:58a CST |  | 12:38p CST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,VTE3046,VTE,CRJ2,Quincy Rgnl-Baldwin Fld ( UIN ),12:25p CST,,01:07p CST,VTE3046 | CRJ2 | Quincy Rgnl-Baldwin Fld ( UIN ) | 12:25p CST |  | 01:07p CST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,VTE8530,VTE,E135,Smyrna ( MQY ),12:30p CST,,01:27p CST,VTE8530 | E135 | Smyrna ( MQY ) | 12:30p CST |  | 01:27p CST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,THY186,THY,B789,Istanbul ( IST ),12:31p CST,,06:57a +03,THY186 | B789 | Istanbul ( IST ) | 12:31p CST |  | 06:57a +03
+2026-11-30,3018,ORD,KORD,Scheduled Departures,ENY3585,ENY,E170,Key West Intl ( EYW ),12:32p CST,,04:24p EST,ENY3585 | E170 | Key West Intl ( EYW ) | 12:32p CST |  | 04:24p EST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,POE2704,POE,DH8D,B Bishop Toronto City ( YTZ ),12:35p CST,,02:46p EST,POE2704 | DH8D | B Bishop Toronto City ( YTZ ) | 12:35p CST |  | 02:46p EST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,SKW5783,SKW,E75L,Nashville Intl ( BNA ),12:35p CST,,01:44p CST,SKW5783 | E75L | Nashville Intl ( BNA ) | 12:35p CST |  | 01:44p CST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,VTE3011,VTE,CRJ2,Southeast Iowa Rgnl ( BRL ),12:35p CST,,01:05p CST,VTE3011 | CRJ2 | Southeast Iowa Rgnl ( BRL ) | 12:35p CST |  | 01:05p CST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,UAL1634,UAL,A319,Savannah/Hilton Head Intl ( SAV ),12:37p CST,,03:21p EST,UAL1634 | A319 | Savannah/Hilton Head Intl ( SAV ) | 12:37p CST |  | 03:21p EST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,GJS4531,GJS,CRJ7,Northwest Arkansas Ntl ( XNA ),12:40p CST,,01:51p CST,GJS4531 | CRJ7 | Northwest Arkansas Ntl ( XNA ) | 12:40p CST |  | 01:51p CST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,DAL1567,DAL,BCS1,Minneapolis/St Paul Intl ( MSP ),12:41p CST,,01:39p CST,DAL1567 | BCS1 | Minneapolis/St Paul Intl ( MSP ) | 12:41p CST |  | 01:39p CST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,RPA3565,RPA,E75L,John Glenn Columbus Intl Airport ( CMH ),12:41p CST,,02:38p EST,RPA3565 | E75L | John Glenn Columbus Intl Airport ( CMH ) | 12:41p CST |  | 02:38p EST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,UAL752,UAL,B737,Reagan National ( DCA ),12:42p CST,,03:06p EST,UAL752 | B737 | Reagan National ( DCA ) | 12:42p CST |  | 03:06p EST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,SKW4753,SKW,CRJ2,General Downing - Peoria Intl ( PIA ),12:43p CST,,01:08p CST,SKW4753 | CRJ2 | General Downing - Peoria Intl ( PIA ) | 12:43p CST |  | 01:08p CST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,SKW5213,SKW,CRJ7,Lincoln ( LNK ),12:44p CST,,02:02p CST,SKW5213 | CRJ7 | Lincoln ( LNK ) | 12:44p CST |  | 02:02p CST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,SKW5692,SKW,CRJ2,Quad Cities Intl ( MLI ),12:45p CST,,01:12p CST,SKW5692 | CRJ2 | Quad Cities Intl ( MLI ) | 12:45p CST |  | 01:12p CST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,AAL1238,AAL,B738,Southwest Florida Intl ( RSW ),12:46p CST,,04:18p EST,AAL1238 | B738 | Southwest Florida Intl ( RSW ) | 12:46p CST |  | 04:18p EST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,GJS4568,GJS,CRJ7,State College Regional Airport ( UNV ),12:46p CST,,03:15p EST,GJS4568 | CRJ7 | State College Regional Airport ( UNV ) | 12:46p CST |  | 03:15p EST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,AAL643,AAL,A319,Minneapolis/St Paul Intl ( MSP ),12:48p CST,,02:00p CST,AAL643 | A319 | Minneapolis/St Paul Intl ( MSP ) | 12:48p CST |  | 02:00p CST
+2026-11-30,3018,ORD,KORD,Scheduled Departures,UAL2220,UAL,B39M,Boston Logan Intl ( BOS ),12:48p CST,,03:31p EST,UAL2220 | B39M | Boston Logan Intl ( BOS ) | 12:48p CST |  | 03:31p EST
+2026-11-30,3018,DEN,KDEN,Arrivals,SWA3508,SWA,B738,Kansas City Intl ( MCI ),11:10a CST,,11:33a MST,SWA3508 | B738 | Kansas City Intl ( MCI ) | 11:10a CST |  | 11:33a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,DAL2148,DAL,A319,Los Angeles Intl ( LAX ),08:44a PST,,11:32a MST,DAL2148 | A319 | Los Angeles Intl ( LAX ) | 08:44a PST |  | 11:32a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,AMX658,AMX,B38M,Benito Juarez Intl ( MEX ),09:21a CST,,11:32a MST,AMX658 | B38M | Benito Juarez Intl ( MEX ) | 09:21a CST |  | 11:32a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,SKW5454,SKW,E75L,Palm Springs Intl ( PSP ),08:38a PST,,11:31a MST,SKW5454 | E75L | Palm Springs Intl ( PSP ) | 08:38a PST |  | 11:31a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,SKW5520,SKW,E75L,McClellan-Palomar ( CRQ ),08:43a PST,,11:30a MST,SKW5520 | E75L | McClellan-Palomar ( CRQ ) | 08:43a PST |  | 11:30a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,SWA2185,SWA,B38M,Bradley Intl ( BDL ),09:23a EST,,11:29a MST,SWA2185 | B38M | Bradley Intl ( BDL ) | 09:23a EST |  | 11:29a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,UAL1663,UAL,B39M,Hartsfield-Jackson Intl ( ATL ),10:44a EST,,11:29a MST,UAL1663 | B39M | Hartsfield-Jackson Intl ( ATL ) | 10:44a EST |  | 11:29a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,SWA329,SWA,B737,El Paso Intl ( ELP ),10:01a MST,,11:28a MST,SWA329 | B737 | El Paso Intl ( ELP ) | 10:01a MST |  | 11:28a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,SKW4732,SKW,CRJ7,Santa Fe Regional ( SAF ),10:32a MST,,11:27a MST,SKW4732 | CRJ7 | Santa Fe Regional ( SAF ) | 10:32a MST |  | 11:27a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,SKW5115,SKW,CRJ2,Prescott Rgnl/Ernest a Love Fld ( PRC ),09:43a MST,,11:27a MST,SKW5115 | CRJ2 | Prescott Rgnl/Ernest a Love Fld ( PRC ) | 09:43a MST |  | 11:27a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,SKW6422,SKW,CRJ7,Los Angeles Intl ( LAX ),08:28a PST,,11:27a MST,SKW6422 | CRJ7 | Los Angeles Intl ( LAX ) | 08:28a PST |  | 11:27a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,FFT1323,FFT,A21N,Dallas-Fort Worth Intl ( DFW ),10:47a CST,,11:26a MST,FFT1323 | A21N | Dallas-Fort Worth Intl ( DFW ) | 10:47a CST |  | 11:26a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,SKW5322,SKW,CRJ2,Durango-La Plata County ( DRO ),10:40a MST,,11:26a MST,SKW5322 | CRJ2 | Durango-La Plata County ( DRO ) | 10:40a MST |  | 11:26a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,UAL1865,UAL,A21N,Washington Dulles Intl ( IAD ),09:52a EST,,11:25a MST,UAL1865 | A21N | Washington Dulles Intl ( IAD ) | 09:52a EST |  | 11:25a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,SWA212,SWA,B737,Oakland San Francisco Bay ( OAK ),08:29a PST,,11:25a MST,SWA212 | B737 | Oakland San Francisco Bay ( OAK ) | 08:29a PST |  | 11:25a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,SWA551,SWA,B38M,Nashville Intl ( BNA ),09:56a CST,,11:25a MST,SWA551 | B38M | Nashville Intl ( BNA ) | 09:56a CST |  | 11:25a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,ASA682,ASA,B739,Seattle-Tacoma Intl ( SEA ),08:14a PST,,11:24a MST,ASA682 | B739 | Seattle-Tacoma Intl ( SEA ) | 08:14a PST |  | 11:24a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,SKW5103,SKW,CRJ2,Pierre Rgnl ( PIR ),11:02a CST,,11:24a MST,SKW5103 | CRJ2 | Pierre Rgnl ( PIR ) | 11:02a CST |  | 11:24a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,AAL2767,AAL,B738,Miami Intl ( MIA ),09:36a EST,,11:23a MST,AAL2767 | B738 | Miami Intl ( MIA ) | 09:36a EST |  | 11:23a MST
+2026-11-30,3018,DEN,KDEN,Arrivals,SKW5109,SKW,CRJ2,Salina Rgnl ( SLN ),11:06a CST,,11:23a MST,SKW5109 | CRJ2 | Salina Rgnl ( SLN ) | 11:06a CST |  | 11:23a MST
+2026-11-30,3018,DEN,KDEN,Departures,SKW6069,SKW,CRJ2,Yellowstone Rgnl ( COD ),11:32a MST,,12:52p MST,SKW6069 | CRJ2 | Yellowstone Rgnl ( COD ) | 11:32a MST |  | 12:52p MST
+2026-11-30,3018,DEN,KDEN,Departures,UAL2154,UAL,B738,Hollywood Burbank Airport ( BUR ),11:32a MST,,12:47p PST,UAL2154 | B738 | Hollywood Burbank Airport ( BUR ) | 11:32a MST |  | 12:47p PST
+2026-11-30,3018,DEN,KDEN,Departures,UAL526,UAL,A21N,Harry Reid Intl ( LAS ),11:31a MST,,12:07p PST,UAL526 | A21N | Harry Reid Intl ( LAS ) | 11:31a MST |  | 12:07p PST
+2026-11-30,3018,DEN,KDEN,Departures,DAL2787,DAL,A320,Detroit Metro Wayne Co ( DTW ),11:31a MST,,03:44p EST,DAL2787 | A320 | Detroit Metro Wayne Co ( DTW ) | 11:31a MST |  | 03:44p EST
+2026-11-30,3018,DEN,KDEN,Departures,UAL447,UAL,A319,McGhee Tyson ( TYS ),11:31a MST,,03:45p EST,UAL447 | A319 | McGhee Tyson ( TYS ) | 11:31a MST |  | 03:45p EST
+2026-11-30,3018,DEN,KDEN,Departures,UAL2357,UAL,B739,Missoula Montana ( MSO ),11:30a MST,,01:11p MST,UAL2357 | B739 | Missoula Montana ( MSO ) | 11:30a MST |  | 01:11p MST
+2026-11-30,3018,DEN,KDEN,Departures,VTE3350,VTE,E135,Taos Rgnl ( SKX ),11:30a MST,,12:15p MST,VTE3350 | E135 | Taos Rgnl ( SKX ) | 11:30a MST |  | 12:15p MST
+2026-11-30,3018,DEN,KDEN,Departures,UAL671,UAL,B738,Santa Barbara Muni ( SBA ),11:29a MST,,12:50p PST,UAL671 | B738 | Santa Barbara Muni ( SBA ) | 11:29a MST |  | 12:50p PST
+2026-11-30,3018,DEN,KDEN,Departures,SWA1193,SWA,B38M,Gerald R Ford Intl ( GRR ),11:29a MST,,03:28p EST,SWA1193 | B38M | Gerald R Ford Intl ( GRR ) | 11:29a MST |  | 03:28p EST
+2026-11-30,3018,DEN,KDEN,Departures,SKW5438,SKW,E75L,Monterey Rgnl ( MRY ),11:28a MST,,12:52p PST,SKW5438 | E75L | Monterey Rgnl ( MRY ) | 11:28a MST |  | 12:52p PST
+2026-11-30,3018,DEN,KDEN,Departures,UAL323,UAL,B738,Glacier Park Intl ( GPI ),11:28a MST,,01:10p MST,UAL323 | B738 | Glacier Park Intl ( GPI ) | 11:28a MST |  | 01:10p MST
+2026-11-30,3018,DEN,KDEN,Departures,SKW5506,SKW,E75L,California Redwood Coast-Humboldt County ( ACV ),11:27a MST,,12:59p PST,SKW5506 | E75L | California Redwood Coast-Humboldt County ( ACV ) | 11:27a MST |  | 12:59p PST
+2026-11-30,3018,DEN,KDEN,Departures,UAL1029,UAL,B738,Edmonton Intl ( YEG ),11:26a MST,,02:43p CST,UAL1029 | B738 | Edmonton Intl ( YEG ) | 11:26a MST |  | 02:43p CST
+2026-11-30,3018,DEN,KDEN,Departures,SWA1691,SWA,B738,Orlando Intl ( MCO ),11:26a MST,,04:36p EST,SWA1691 | B738 | Orlando Intl ( MCO ) | 11:26a MST |  | 04:36p EST
+2026-11-30,3018,DEN,KDEN,Departures,UAL1217,UAL,B738,Durango-La Plata County ( DRO ),11:26a MST,,12:09p MST,UAL1217 | B738 | Durango-La Plata County ( DRO ) | 11:26a MST |  | 12:09p MST
+2026-11-30,3018,DEN,KDEN,Departures,FFT2346,FFT,A321,Indianapolis Intl ( IND ),11:25a MST,,03:21p EST,FFT2346 | A321 | Indianapolis Intl ( IND ) | 11:25a MST |  | 03:21p EST
+2026-11-30,3018,DEN,KDEN,Departures,UAL476,UAL,A320,Albuquerque Intl Sunport ( ABQ ),11:25a MST,,12:17p MST,UAL476 | A320 | Albuquerque Intl Sunport ( ABQ ) | 11:25a MST |  | 12:17p MST
+2026-11-30,3018,DEN,KDEN,Departures,UAL337,UAL,A319,Rogue Valley Intl ( MFR ),11:24a MST,,12:47p PST,UAL337 | A319 | Rogue Valley Intl ( MFR ) | 11:24a MST |  | 12:47p PST
+2026-11-30,3018,DEN,KDEN,Departures,SKW4680,SKW,E75L,Cherry Capital ( TVC ),11:24a MST,,03:56p EST,SKW4680 | E75L | Cherry Capital ( TVC ) | 11:24a MST |  | 03:56p EST
+2026-11-30,3018,DEN,KDEN,Departures,UAL2865,UAL,A21N,Chicago O'Hare Intl ( ORD ),11:23a MST,,02:14p CST,UAL2865 | A21N | Chicago O'Hare Intl ( ORD ) | 11:23a MST |  | 02:14p CST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,FFT1748,FFT,A21N,Phoenix Sky Harbor Intl ( PHX ),10:11a MST,,11:33a MST,FFT1748 | A21N | Phoenix Sky Harbor Intl ( PHX ) | 10:11a MST |  | 11:33a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,SWA1290,SWA,B737,Colorado Sprgs Muni ( COS ),11:14a MST,,11:34a MST,SWA1290 | B737 | Colorado Sprgs Muni ( COS ) | 11:14a MST |  | 11:34a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,SWA1785,SWA,B38M,Orlando Intl ( MCO ),10:01a EST,,11:34a MST,SWA1785 | B38M | Orlando Intl ( MCO ) | 10:01a EST |  | 11:34a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,UAL2348,UAL,B39M,Boston Logan Intl ( BOS ),09:25a EST,,11:35a MST,UAL2348 | B39M | Boston Logan Intl ( BOS ) | 09:25a EST |  | 11:35a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,UAL1610,UAL,B38M,Tampa Intl ( TPA ),10:10a EST,,11:36a MST,UAL1610 | B38M | Tampa Intl ( TPA ) | 10:10a EST |  | 11:36a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,UAL1306,UAL,B739,Sacramento Intl ( SMF ),08:48a PST,,11:36a MST,UAL1306 | B739 | Sacramento Intl ( SMF ) | 08:48a PST |  | 11:36a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,SKW5885,SKW,CRJ2,Rapid City Rgnl ( RAP ),10:46a MST,,11:36a MST,SKW5885 | CRJ2 | Rapid City Rgnl ( RAP ) | 10:46a MST |  | 11:36a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,UAL204,UAL,B738,Fort Lauderdale Intl ( FLL ),09:45a EST,,11:37a MST,UAL204 | B738 | Fort Lauderdale Intl ( FLL ) | 09:45a EST |  | 11:37a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,UAL2246,UAL,B739,Cleveland-Hopkins Intl ( CLE ),10:45a EST,,11:37a MST,UAL2246 | B739 | Cleveland-Hopkins Intl ( CLE ) | 10:45a EST |  | 11:37a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,UAL489,UAL,B38M,John Wayne ( SNA ),08:53a PST,,11:38a MST,UAL489 | B38M | John Wayne ( SNA ) | 08:53a PST |  | 11:38a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,UAL2455,UAL,B752,Newark Liberty Intl ( EWR ),09:48a EST,,11:38a MST,UAL2455 | B752 | Newark Liberty Intl ( EWR ) | 09:48a EST |  | 11:38a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,DAL2128,DAL,A321,Hartsfield-Jackson Intl ( ATL ),10:51a EST,,11:39a MST,DAL2128 | A321 | Hartsfield-Jackson Intl ( ATL ) | 10:51a EST |  | 11:39a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,UAL631,UAL,B39M,Louis Armstrong New Orleans International Airport ( MSY ),10:15a CST,,11:40a MST,UAL631 | B39M | Louis Armstrong New Orleans International Airport ( MSY ) | 10:15a CST |  | 11:40a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,FFT4968,FFT,A321,Harry Reid Intl ( LAS ),09:17a PST,,11:40a MST,FFT4968 | A321 | Harry Reid Intl ( LAS ) | 09:17a PST |  | 11:40a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,UAL716,UAL,A21N,LaGuardia ( LGA ),09:47a EST,,11:41a MST,UAL716 | A21N | LaGuardia ( LGA ) | 09:47a EST |  | 11:41a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,SWA362,SWA,B738,Harry Reid Intl ( LAS ),09:24a PST,,11:41a MST,SWA362 | B738 | Harry Reid Intl ( LAS ) | 09:24a PST |  | 11:41a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,SWA4396,SWA,B738,Milwaukee Mitchell Intl Airport ( MKE ),10:34a CST,,11:42a MST,SWA4396 | B738 | Milwaukee Mitchell Intl Airport ( MKE ) | 10:34a CST |  | 11:42a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,UAL1912,UAL,B739,Los Angeles Intl ( LAX ),09:02a PST,,11:42a MST,UAL1912 | B739 | Los Angeles Intl ( LAX ) | 09:02a PST |  | 11:42a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,UAL784,UAL,B38M,Benito Juarez Intl ( MEX ),09:40a CST,,11:43a MST,UAL784 | B38M | Benito Juarez Intl ( MEX ) | 09:40a CST |  | 11:43a MST
+2026-11-30,3018,DEN,KDEN,En Route/Scheduled to DEN,SKW5834,SKW,E75L,Albuquerque Intl Sunport ( ABQ ),10:45a MST,,11:44a MST,SKW5834 | E75L | Albuquerque Intl Sunport ( ABQ ) | 10:45a MST |  | 11:44a MST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,ASA1342,ASA,B39M,San Diego Intl ( SAN ),11:24a MST,,12:32p PST,ASA1342 | B39M | San Diego Intl ( SAN ) | 11:24a MST |  | 12:32p PST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,SKW5192,SKW,CRJ2,Fresno Yosemite Intl ( FAT ),11:29a MST,,12:17p PST,SKW5192 | CRJ2 | Fresno Yosemite Intl ( FAT ) | 11:29a MST |  | 12:17p PST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,SWA1827,SWA,B38M,John Wayne ( SNA ),11:31a MST,,12:46p PST,SWA1827 | B38M | John Wayne ( SNA ) | 11:31a MST |  | 12:46p PST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,DAL751,DAL,B738,LaGuardia ( LGA ),11:34a MST,,04:51p EST,DAL751 | B738 | LaGuardia ( LGA ) | 11:34a MST |  | 04:51p EST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,LYM3106,LYM,SW4,Cortez Muni ( CEZ ),11:35a MST,,01:15p MST,LYM3106 | SW4 | Cortez Muni ( CEZ ) | 11:35a MST |  | 01:15p MST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,SWA1755,SWA,B738,Phoenix Sky Harbor Intl ( PHX ),11:35a MST,,01:04p MST,SWA1755 | B738 | Phoenix Sky Harbor Intl ( PHX ) | 11:35a MST |  | 01:04p MST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,SKW5388,SKW,E75L,Helena Rgnl ( HLN ),11:36a MST,,12:57p MST,SKW5388 | E75L | Helena Rgnl ( HLN ) | 11:36a MST |  | 12:57p MST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,UAL2360,UAL,A319,San Luis Obispo County Rgnl ( SBP ),11:36a MST,,12:53p PST,UAL2360 | A319 | San Luis Obispo County Rgnl ( SBP ) | 11:36a MST |  | 12:53p PST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,UAL452,UAL,B738,Los Cabos Intl ( SJD ),11:37a MST,,02:07p MST,UAL452 | B738 | Los Cabos Intl ( SJD ) | 11:37a MST |  | 02:07p MST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,UAL2742,UAL,B738,The Eastern Iowa ( CID ),11:37a MST,,02:05p CST,UAL2742 | B738 | The Eastern Iowa ( CID ) | 11:37a MST |  | 02:05p CST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,UAL644,UAL,B738,Portland Intl ( PDX ),11:39a MST,,12:59p PST,UAL644 | B738 | Portland Intl ( PDX ) | 11:39a MST |  | 12:59p PST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,FFT688,FFT,A20N,Reagan National ( DCA ),11:40a MST,,04:29p EST,FFT688 | A20N | Reagan National ( DCA ) | 11:40a MST |  | 04:29p EST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,SWA131,SWA,B38M,Cancun Intl ( CUN ),11:40a MST,,05:11p EST,SWA131 | B38M | Cancun Intl ( CUN ) | 11:40a MST |  | 05:11p EST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,SKW5507,SKW,E75L,McClellan-Palomar ( CRQ ),11:41a MST,,12:35p PST,SKW5507 | E75L | McClellan-Palomar ( CRQ ) | 11:41a MST |  | 12:35p PST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,UAL2789,UAL,B738,Frederick W Smith Intl/Memphis ( MEM ),11:41a MST,,02:34p CST,UAL2789 | B738 | Frederick W Smith Intl/Memphis ( MEM ) | 11:41a MST |  | 02:34p CST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,UAL1378,UAL,B38M,Eagle County ( EGE ),11:42a MST,,12:07p MST,UAL1378 | B38M | Eagle County ( EGE ) | 11:42a MST |  | 12:07p MST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,SKW4668,SKW,E75L,Meadows Fld ( BFL ),11:42a MST,,12:37p PST,SKW4668 | E75L | Meadows Fld ( BFL ) | 11:42a MST |  | 12:37p PST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,UAL2045,UAL,B738,Yampa Valley ( HDN ),11:42a MST,,12:15p MST,UAL2045 | B738 | Yampa Valley ( HDN ) | 11:42a MST |  | 12:15p MST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,LYM4210,LYM,SW4,Alliance Muni ( AIA ),11:42a MST,,12:20p MST,LYM4210 | SW4 | Alliance Muni ( AIA ) | 11:42a MST |  | 12:20p MST
+2026-11-30,3018,DEN,KDEN,Scheduled Departures,UAL2082,UAL,B39M,Roberts Fld/Redmond Muni ( RDM ),11:42a MST,,12:53p PST,UAL2082 | B39M | Roberts Fld/Redmond Muni ( RDM ) | 11:42a MST |  | 12:53p PST
+2026-11-30,3018,ATL,KATL,Arrivals,DAL3052,DAL,B712,Piedmont Triad Intl ( GSO ),12:38p EST,,01:32p EST,DAL3052 | B712 | Piedmont Triad Intl ( GSO ) | 12:38p EST |  | 01:32p EST
+2026-11-30,3018,ATL,KATL,Arrivals,DAL1281,DAL,A319,Key West Intl ( EYW ),11:57a EST,,01:31p EST,DAL1281 | A319 | Key West Intl ( EYW ) | 11:57a EST |  | 01:31p EST
+2026-11-30,3018,ATL,KATL,Arrivals,DAL1811,DAL,B712,Charlottesville-Albemarle ( CHO ),12:17p EST,,01:30p EST,DAL1811 | B712 | Charlottesville-Albemarle ( CHO ) | 12:17p EST |  | 01:30p EST
+2026-11-30,3018,ATL,KATL,Arrivals,DAL897,DAL,B763,Salt Lake City Intl ( SLC ),08:18a MST,,01:30p EST,DAL897 | B763 | Salt Lake City Intl ( SLC ) | 08:18a MST |  | 01:30p EST
+2026-11-30,3018,ATL,KATL,Arrivals,ATN3444,ATN,B763,Baltimore/Washington Intl ( BWI ),11:55a EST,,01:29p EST,ATN3444 | B763 | Baltimore/Washington Intl ( BWI ) | 11:55a EST |  | 01:29p EST
+2026-11-30,3018,ATL,KATL,Arrivals,KLM623,KLM,B78X,Schiphol ( AMS ),10:16a CET,,01:29p EST,KLM623 | B78X | Schiphol ( AMS ) | 10:16a CET |  | 01:29p EST
+2026-11-30,3018,ATL,KATL,Arrivals,DAL1046,DAL,B739,Minneapolis/St Paul Intl ( MSP ),10:27a CST,,01:28p EST,DAL1046 | B739 | Minneapolis/St Paul Intl ( MSP ) | 10:27a CST |  | 01:28p EST
+2026-11-30,3018,ATL,KATL,Arrivals,DAL3054,DAL,B739,Savannah/Hilton Head Intl ( SAV ),12:49p EST,,01:27p EST,DAL3054 | B739 | Savannah/Hilton Head Intl ( SAV ) | 12:49p EST |  | 01:27p EST
+2026-11-30,3018,ATL,KATL,Arrivals,DAL83,DAL,A333,Charles De Gaulle ( CDG ),09:39a CET,,01:26p EST,DAL83 | A333 | Charles De Gaulle ( CDG ) | 09:39a CET |  | 01:26p EST
+2026-11-30,3018,ATL,KATL,Arrivals,DAL569,DAL,B739,Seattle-Tacoma Intl ( SEA ),06:12a PST,,01:25p EST,DAL569 | B739 | Seattle-Tacoma Intl ( SEA ) | 06:12a PST |  | 01:25p EST
+2026-11-30,3018,ATL,KATL,Arrivals,DAL993,DAL,A321,LaGuardia ( LGA ),11:13a EST,,01:24p EST,DAL993 | A321 | LaGuardia ( LGA ) | 11:13a EST |  | 01:24p EST
+2026-11-30,3018,ATL,KATL,Arrivals,JZA8501,JZA,E75S,Lester B Pearson Intl ( YYZ ),11:30a EST,,01:23p EST,JZA8501 | E75S | Lester B Pearson Intl ( YYZ ) | 11:30a EST |  | 01:23p EST
+2026-11-30,3018,ATL,KATL,Arrivals,DAL3188,DAL,B752,Miami Intl ( MIA ),11:56a EST,,01:21p EST,DAL3188 | B752 | Miami Intl ( MIA ) | 11:56a EST |  | 01:21p EST
+2026-11-30,3018,ATL,KATL,Arrivals,DAL570,DAL,A21N,San Francisco Int'l ( SFO ),06:24a PST,,01:21p EST,DAL570 | A21N | San Francisco Int'l ( SFO ) | 06:24a PST |  | 01:21p EST
+2026-11-30,3018,ATL,KATL,Arrivals,JIA5456,JIA,CRJ9,Philadelphia Intl ( PHL ),11:31a EST,,01:20p EST,JIA5456 | CRJ9 | Philadelphia Intl ( PHL ) | 11:31a EST |  | 01:20p EST
+2026-11-30,3018,ATL,KATL,Arrivals,DAL1424,DAL,B752,Louis Armstrong New Orleans International Airport ( MSY ),11:18a CST,,01:19p EST,DAL1424 | B752 | Louis Armstrong New Orleans International Airport ( MSY ) | 11:18a CST |  | 01:19p EST
+2026-11-30,3018,ATL,KATL,Arrivals,AAL2578,AAL,B38M,Dallas-Fort Worth Intl ( DFW ),10:39a CST,,01:18p EST,AAL2578 | B38M | Dallas-Fort Worth Intl ( DFW ) | 10:39a CST |  | 01:18p EST
+2026-11-30,3018,ATL,KATL,Arrivals,SKW3760,SKW,E75L,Albert J Ellis ( OAJ ),12:04p EST,,01:17p EST,SKW3760 | E75L | Albert J Ellis ( OAJ ) | 12:04p EST |  | 01:17p EST
+2026-11-30,3018,ATL,KATL,Arrivals,EDV4951,EDV,CRJ9,Tallahassee Intl ( TLH ),12:28p EST,,01:14p EST,EDV4951 | CRJ9 | Tallahassee Intl ( TLH ) | 12:28p EST |  | 01:14p EST
+2026-11-30,3018,ATL,KATL,Arrivals,DAL1743,DAL,B739,McGhee Tyson ( TYS ),12:40p EST,,01:14p EST,DAL1743 | B739 | McGhee Tyson ( TYS ) | 12:40p EST |  | 01:14p EST
+2026-11-30,3018,ATL,KATL,Departures,SWA2169,SWA,B737,Baltimore/Washington Intl ( BWI ),01:33p EST,,03:00p EST,SWA2169 | B737 | Baltimore/Washington Intl ( BWI ) | 01:33p EST |  | 03:00p EST
+2026-11-30,3018,ATL,KATL,Departures,DAL3195,DAL,B712,Muhammad Ali Intl ( SDF ),01:32p EST,,02:25p EST,DAL3195 | B712 | Muhammad Ali Intl ( SDF ) | 01:32p EST |  | 02:25p EST
+2026-11-30,3018,ATL,KATL,Departures,FFT3014,FFT,A20N,Fort Lauderdale Intl ( FLL ),01:32p EST,,02:51p EST,FFT3014 | A20N | Fort Lauderdale Intl ( FLL ) | 01:32p EST |  | 02:51p EST
+2026-11-30,3018,ATL,KATL,Departures,DAL1246,DAL,B738,Milwaukee Mitchell Intl Airport ( MKE ),01:31p EST,,02:00p CST,DAL1246 | B738 | Milwaukee Mitchell Intl Airport ( MKE ) | 01:31p EST |  | 02:00p CST
+2026-11-30,3018,ATL,KATL,Departures,EDV5418,EDV,CRJ9,Roanoke Rgnl ( ROA ),01:29p EST,,02:15p EST,EDV5418 | CRJ9 | Roanoke Rgnl ( ROA ) | 01:29p EST |  | 02:15p EST
+2026-11-30,3018,ATL,KATL,Departures,FFT1441,FFT,A21N,Chicago O'Hare Intl ( ORD ),01:29p EST,,02:02p CST,FFT1441 | A21N | Chicago O'Hare Intl ( ORD ) | 01:29p EST |  | 02:02p CST
+2026-11-30,3018,ATL,KATL,Departures,JIA5293,JIA,CRJ9,Charlotte/Douglas Intl ( CLT ),01:27p EST,,02:06p EST,JIA5293 | CRJ9 | Charlotte/Douglas Intl ( CLT ) | 01:27p EST |  | 02:06p EST
+2026-11-30,3018,ATL,KATL,Departures,DAL724,DAL,B712,McGhee Tyson ( TYS ),01:27p EST,,01:57p EST,DAL724 | B712 | McGhee Tyson ( TYS ) | 01:27p EST |  | 01:57p EST
+2026-11-30,3018,ATL,KATL,Departures,FFT2272,FFT,A21N,Miami Intl ( MIA ),01:26p EST,,02:56p EST,FFT2272 | A21N | Miami Intl ( MIA ) | 01:26p EST |  | 02:56p EST
+2026-11-30,3018,ATL,KATL,Departures,DAL3159,DAL,B712,Nashville Intl ( BNA ),01:25p EST,,01:06p CST,DAL3159 | B712 | Nashville Intl ( BNA ) | 01:25p EST |  | 01:06p CST
+2026-11-30,3018,ATL,KATL,Departures,UAL745,UAL,A320,Chicago O'Hare Intl ( ORD ),01:24p EST,,01:55p CST,UAL745 | A320 | Chicago O'Hare Intl ( ORD ) | 01:24p EST |  | 01:55p CST
+2026-11-30,3018,ATL,KATL,Departures,FFT4410,FFT,A20N,Washington Dulles Intl ( IAD ),01:23p EST,,02:49p EST,FFT4410 | A20N | Washington Dulles Intl ( IAD ) | 01:23p EST |  | 02:49p EST
+2026-11-30,3018,ATL,KATL,Departures,VOI1937,VOI,A20N,Miguel Hidalgo Y Costilla Intl ( GDL ),01:23p EST,,04:06p CST,VOI1937 | A20N | Miguel Hidalgo Y Costilla Intl ( GDL ) | 01:23p EST |  | 04:06p CST
+2026-11-30,3018,ATL,KATL,Departures,DAL1946,DAL,B739,Luis Munoz Marin Intl ( SJU ),01:21p EST,,05:31p AST,DAL1946 | B739 | Luis Munoz Marin Intl ( SJU ) | 01:21p EST |  | 05:31p AST
+2026-11-30,3018,ATL,KATL,Departures,DAL1549,DAL,B712,Tallahassee Intl ( TLH ),01:18p EST,,01:57p EST,DAL1549 | B712 | Tallahassee Intl ( TLH ) | 01:18p EST |  | 01:57p EST
+2026-11-30,3018,ATL,KATL,Departures,JBU896,JBU,BCS3,Boston Logan Intl ( BOS ),01:15p EST,,03:15p EST,JBU896 | BCS3 | Boston Logan Intl ( BOS ) | 01:15p EST |  | 03:15p EST
+2026-11-30,3018,ATL,KATL,Departures,DAL2867,DAL,B739,Nashville Intl ( BNA ),01:14p EST,,12:49p CST,DAL2867 | B739 | Nashville Intl ( BNA ) | 01:14p EST |  | 12:49p CST
+2026-11-30,3018,ATL,KATL,Departures,DAL2770,DAL,A321,Orlando Intl ( MCO ),01:14p EST,,02:13p EST,DAL2770 | A321 | Orlando Intl ( MCO ) | 01:14p EST |  | 02:13p EST
+2026-11-30,3018,ATL,KATL,Departures,DAL2763,DAL,B712,James M Cox Dayton Intl ( DAY ),01:13p EST,,02:13p EST,DAL2763 | B712 | James M Cox Dayton Intl ( DAY ) | 01:13p EST |  | 02:13p EST
+2026-11-30,3018,ATL,KATL,Departures,DAL549,DAL,B752,Harry Reid Intl ( LAS ),01:09p EST,,02:08p PST,DAL549 | B752 | Harry Reid Intl ( LAS ) | 01:09p EST |  | 02:08p PST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,SKW4117,SKW,E75L,Shreveport Rgnl ( SHV ),11:17a CST,,01:33p EST,SKW4117 | E75L | Shreveport Rgnl ( SHV ) | 11:17a CST |  | 01:33p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,DAL677,DAL,A333,Harry Reid Intl ( LAS ),07:22a PST,,01:34p EST,DAL677 | A333 | Harry Reid Intl ( LAS ) | 07:22a PST |  | 01:34p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,SKW4097,SKW,E75L,South Bend Intl ( SBN ),12:07p EST,,01:34p EST,SKW4097 | E75L | South Bend Intl ( SBN ) | 12:07p EST |  | 01:34p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,UAL2684,UAL,B737,Chicago O'Hare Intl ( ORD ),11:06a CST,,01:35p EST,UAL2684 | B737 | Chicago O'Hare Intl ( ORD ) | 11:06a CST |  | 01:35p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,DAL801,DAL,B739,Baltimore/Washington Intl ( BWI ),12:08p EST,,01:35p EST,DAL801 | B739 | Baltimore/Washington Intl ( BWI ) | 12:08p EST |  | 01:35p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,EDV4686,EDV,CRJ9,Brunswick Golden Isles ( BQK ),12:53p EST,,01:35p EST,EDV4686 | CRJ9 | Brunswick Golden Isles ( BQK ) | 12:53p EST |  | 01:35p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,DAL1587,DAL,A321,Tampa Intl ( TPA ),12:35p EST,,01:36p EST,DAL1587 | A321 | Tampa Intl ( TPA ) | 12:35p EST |  | 01:36p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,DAL2397,DAL,B739,Newark Liberty Intl ( EWR ),11:52a EST,,01:42p EST,DAL2397 | B739 | Newark Liberty Intl ( EWR ) | 11:52a EST |  | 01:42p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,DAL1437,DAL,B739,Charleston Intl/AFB ( CHS ),12:59p EST,,01:42p EST,DAL1437 | B739 | Charleston Intl/AFB ( CHS ) | 12:59p EST |  | 01:42p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,DAL33,DAL,A339,Heathrow ( LHR ),09:14a GMT,,01:44p EST,DAL33 | A339 | Heathrow ( LHR ) | 09:14a GMT |  | 01:44p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,CMP880,CMP,B738,Tocumen Intl ( PTY ),10:18a EST,,01:46p EST,CMP880 | B738 | Tocumen Intl ( PTY ) | 10:18a EST |  | 01:46p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,FFT3975,FFT,A321,Orlando Intl ( MCO ),12:43p EST,,01:47p EST,FFT3975 | A321 | Orlando Intl ( MCO ) | 12:43p EST |  | 01:47p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,DAL3096,DAL,A319,Blue Grass ( LEX ),12:56p EST,,01:49p EST,DAL3096 | A319 | Blue Grass ( LEX ) | 12:56p EST |  | 01:49p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,DAL177,DAL,A332,Dublin Intl ( DUB ),10:09a GMT,,01:49p EST,DAL177 | A332 | Dublin Intl ( DUB ) | 10:09a GMT |  | 01:49p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,DAL2342,DAL,A21N,John F Kennedy Intl ( JFK ),11:51a EST,,01:50p EST,DAL2342 | A21N | John F Kennedy Intl ( JFK ) | 11:51a EST |  | 01:50p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,EDV4644,EDV,CRJ9,Quad Cities Intl ( MLI ),11:17a CST,,01:50p EST,EDV4644 | CRJ9 | Quad Cities Intl ( MLI ) | 11:17a CST |  | 01:50p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,AAL2036,AAL,A319,Chicago O'Hare Intl ( ORD ),11:23a CST,,01:51p EST,AAL2036 | A319 | Chicago O'Hare Intl ( ORD ) | 11:23a CST |  | 01:51p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,AAL3275,AAL,B738,Dallas-Fort Worth Intl ( DFW ),11:16a CST,,01:51p EST,AAL3275 | B738 | Dallas-Fort Worth Intl ( DFW ) | 11:16a CST |  | 01:51p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,EDV4927,EDV,CRJ9,Golden Triangle Rgnl ( GTR ),12:08p CST,,01:51p EST,EDV4927 | CRJ9 | Golden Triangle Rgnl ( GTR ) | 12:08p CST |  | 01:51p EST
+2026-11-30,3018,ATL,KATL,En Route/Scheduled to ATL,DAL515,DAL,A21N,Los Angeles Intl ( LAX ),07:09a PST,,01:52p EST,DAL515 | A21N | Los Angeles Intl ( LAX ) | 07:09a PST |  | 01:52p EST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,DAL3152,DAL,B739,Richmond Intl ( RIC ),01:29p EST,,02:32p EST,DAL3152 | B739 | Richmond Intl ( RIC ) | 01:29p EST |  | 02:32p EST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,DAL366,DAL,B752,Phoenix Sky Harbor Intl ( PHX ),01:30p EST,,03:11p MST,DAL366 | B752 | Phoenix Sky Harbor Intl ( PHX ) | 01:30p EST |  | 03:11p MST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,FFT1670,FFT,A21N,Raleigh-Durham Intl ( RDU ),01:32p EST,,02:29p EST,FFT1670 | A21N | Raleigh-Durham Intl ( RDU ) | 01:32p EST |  | 02:29p EST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,DAL895,DAL,A321,Los Angeles Intl ( LAX ),01:33p EST,,03:05p PST,DAL895 | A321 | Los Angeles Intl ( LAX ) | 01:33p EST |  | 03:05p PST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,EDV4679,EDV,CRJ9,Lovell Fld ( CHA ),01:34p EST,,02:03p EST,EDV4679 | CRJ9 | Lovell Fld ( CHA ) | 01:34p EST |  | 02:03p EST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,FFT3054,FFT,A20N,Tampa Intl ( TPA ),01:34p EST,,02:47p EST,FFT3054 | A20N | Tampa Intl ( TPA ) | 01:34p EST |  | 02:47p EST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,DAL1947,DAL,B739,Lynden Pindling Intl ( NAS ),01:36p EST,,03:18p EST,DAL1947 | B739 | Lynden Pindling Intl ( NAS ) | 01:36p EST |  | 03:18p EST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,EDV5157,EDV,CRJ9,Monroe Rgnl ( MLU ),01:37p EST,,01:45p CST,EDV5157 | CRJ9 | Monroe Rgnl ( MLU ) | 01:37p EST |  | 01:45p CST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,DAL360,DAL,A320,Reagan National ( DCA ),01:37p EST,,02:48p EST,DAL360 | A320 | Reagan National ( DCA ) | 01:37p EST |  | 02:48p EST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,FFT3442,FFT,A20N,Miami Intl ( MIA ),01:41p EST,,03:21p EST,FFT3442 | A20N | Miami Intl ( MIA ) | 01:41p EST |  | 03:21p EST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,SWA920,SWA,B738,Indianapolis Intl ( IND ),01:42p EST,,02:45p EST,SWA920 | B738 | Indianapolis Intl ( IND ) | 01:42p EST |  | 02:45p EST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,DAL1443,DAL,B739,Kansas City Intl ( MCI ),01:44p EST,,02:29p CST,DAL1443 | B739 | Kansas City Intl ( MCI ) | 01:44p EST |  | 02:29p CST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,DAL1173,DAL,B712,Blue Grass ( LEX ),01:45p EST,,02:30p EST,DAL1173 | B712 | Blue Grass ( LEX ) | 01:45p EST |  | 02:30p EST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,EDV5466,EDV,CRJ9,Fayetteville Rgnl ( FAY ),01:46p EST,,02:34p EST,EDV5466 | CRJ9 | Fayetteville Rgnl ( FAY ) | 01:46p EST |  | 02:34p EST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,DAL838,DAL,A321,President Donald J Trump Intl ( DJT ),01:47p EST,,03:14p EST,DAL838 | A321 | President Donald J Trump Intl ( DJT ) | 01:47p EST |  | 03:14p EST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,DAL1413,DAL,B752,Fort Lauderdale Intl ( FLL ),01:48p EST,,03:14p EST,DAL1413 | B752 | Fort Lauderdale Intl ( FLL ) | 01:48p EST |  | 03:14p EST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,EDV4953,EDV,CRJ9,Golden Triangle Rgnl ( GTR ),01:50p EST,,01:37p CST,EDV4953 | CRJ9 | Golden Triangle Rgnl ( GTR ) | 01:50p EST |  | 01:37p CST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,DAL530,DAL,A321,Denver Intl ( DEN ),01:50p EST,,02:35p MST,DAL530 | A321 | Denver Intl ( DEN ) | 01:50p EST |  | 02:35p MST
+2026-11-30,3018,ATL,KATL,Scheduled Departures,DAL3134,DAL,B739,Indianapolis Intl ( IND ),01:50p EST,,02:51p EST,DAL3134 | B739 | Indianapolis Intl ( IND ) | 01:50p EST |  | 02:51p EST
+2026-11-30,3018,LAX,KLAX,Arrivals,AAL1663,AAL,A21N,Miami Intl ( MIA ),08:12a EST,,10:31a PST,AAL1663 | A21N | Miami Intl ( MIA ) | 08:12a EST |  | 10:31a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,SIA12,SIA,B77W,Narita Intl ( NRT ),06:37p JST,,10:29a PST,SIA12 | B77W | Narita Intl ( NRT ) | 06:37p JST |  | 10:29a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,ASA1412,ASA,B39M,Portland Intl ( PDX ),08:32a PST,,10:28a PST,ASA1412 | B39M | Portland Intl ( PDX ) | 08:32a PST |  | 10:28a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,SKW6420,SKW,E75L,Seattle-Tacoma Intl ( SEA ),07:52a PST,,10:28a PST,SKW6420 | E75L | Seattle-Tacoma Intl ( SEA ) | 07:52a PST |  | 10:28a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,AAL26,AAL,B789,Tokyo Intl/Haneda ( HND ),06:29p JST,,10:28a PST,AAL26 | B789 | Tokyo Intl/Haneda ( HND ) | 06:29p JST |  | 10:28a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,UAL2445,UAL,B772,Newark Liberty Intl ( EWR ),07:54a EST,,10:27a PST,UAL2445 | B772 | Newark Liberty Intl ( EWR ) | 07:54a EST |  | 10:27a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,ASA1813,ASA,B739,San Francisco Int'l ( SFO ),09:33a PST,,10:26a PST,ASA1813 | B739 | San Francisco Int'l ( SFO ) | 09:33a PST |  | 10:26a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,JBU523,JBU,A321,John F Kennedy Intl ( JFK ),07:35a EST,,10:25a PST,JBU523 | A321 | John F Kennedy Intl ( JFK ) | 07:35a EST |  | 10:25a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,SWA4743,SWA,B38M,Oakland San Francisco Bay ( OAK ),09:18a PST,,10:25a PST,SWA4743 | B38M | Oakland San Francisco Bay ( OAK ) | 09:18a PST |  | 10:25a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,DAL891,DAL,B739,Nashville Intl ( BNA ),07:25a CST,,10:24a PST,DAL891 | B739 | Nashville Intl ( BNA ) | 07:25a CST |  | 10:24a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,UAL325,UAL,B39M,Orlando Intl ( MCO ),08:17a EST,,10:22a PST,UAL325 | B39M | Orlando Intl ( MCO ) | 08:17a EST |  | 10:22a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,SKW6462,SKW,E75L,OKC Will Rogers Intl ( OKC ),09:14a CST,,10:22a PST,SKW6462 | E75L | OKC Will Rogers Intl ( OKC ) | 09:14a CST |  | 10:22a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,DAL523,DAL,B753,Detroit Metro Wayne Co ( DTW ),08:47a EST,,10:21a PST,DAL523 | B753 | Detroit Metro Wayne Co ( DTW ) | 08:47a EST |  | 10:21a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,UAL1457,UAL,B739,San Francisco Int'l ( SFO ),09:13a PST,,10:21a PST,UAL1457 | B739 | San Francisco Int'l ( SFO ) | 09:13a PST |  | 10:21a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,DAL1095,DAL,A21N,Salt Lake City Intl ( SLC ),09:38a MST,,10:20a PST,DAL1095 | A21N | Salt Lake City Intl ( SLC ) | 09:38a MST |  | 10:20a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,DAL1556,DAL,B738,Chicago O'Hare Intl ( ORD ),08:07a CST,,10:17a PST,DAL1556 | B738 | Chicago O'Hare Intl ( ORD ) | 08:07a CST |  | 10:17a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,DAL898,DAL,B763,Hartsfield-Jackson Intl ( ATL ),08:41a EST,,10:17a PST,DAL898 | B763 | Hartsfield-Jackson Intl ( ATL ) | 08:41a EST |  | 10:17a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,CAL5154,CAL,B77L,Taoyuan Intl ( TPE ),03:28p CST,,10:15a PST,CAL5154 | B77L | Taoyuan Intl ( TPE ) | 03:28p CST |  | 10:15a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,AAL2100,AAL,A321,Charlotte/Douglas Intl ( CLT ),08:12a EST,,10:15a PST,AAL2100 | A321 | Charlotte/Douglas Intl ( CLT ) | 08:12a EST |  | 10:15a PST
+2026-11-30,3018,LAX,KLAX,Arrivals,SKW4106,SKW,E75L,Reno/Tahoe Intl ( RNO ),08:14a PST,,10:14a PST,SKW4106 | E75L | Reno/Tahoe Intl ( RNO ) | 08:14a PST |  | 10:14a PST
+2026-11-30,3018,LAX,KLAX,Departures,AAL1800,AAL,A321,Chicago O'Hare Intl ( ORD ),10:33a PST,,04:09p CST,AAL1800 | A321 | Chicago O'Hare Intl ( ORD ) | 10:33a PST |  | 04:09p CST
+2026-11-30,3018,LAX,KLAX,Departures,DAL7,DAL,A359,Tokyo Intl/Haneda ( HND ),10:32a PST,,03:17p JST,DAL7 | A359 | Tokyo Intl/Haneda ( HND ) | 10:32a PST |  | 03:17p JST
+2026-11-30,3018,LAX,KLAX,Departures,SKW5750,SKW,E75L,Aspen-Pitkin County ( ASE ),10:31a PST,,01:23p MST,SKW5750 | E75L | Aspen-Pitkin County ( ASE ) | 10:31a PST |  | 01:23p MST
+2026-11-30,3018,LAX,KLAX,Departures,SKW5629,SKW,E75L,Monterey Rgnl ( MRY ),10:30a PST,,11:28a PST,SKW5629 | E75L | Monterey Rgnl ( MRY ) | 10:30a PST |  | 11:28a PST
+2026-11-30,3018,LAX,KLAX,Departures,DAL528,DAL,A21N,Hartsfield-Jackson Intl ( ATL ),10:29a PST,,05:12p EST,DAL528 | A21N | Hartsfield-Jackson Intl ( ATL ) | 10:29a PST |  | 05:12p EST
+2026-11-30,3018,LAX,KLAX,Departures,AAL650,AAL,B38M,Cleveland-Hopkins Intl ( CLE ),10:28a PST,,05:25p EST,AAL650 | B38M | Cleveland-Hopkins Intl ( CLE ) | 10:28a PST |  | 05:25p EST
+2026-11-30,3018,LAX,KLAX,Departures,SKW4099,SKW,E75L,Reno/Tahoe Intl ( RNO ),10:28a PST,,11:27a PST,SKW4099 | E75L | Reno/Tahoe Intl ( RNO ) | 10:28a PST |  | 11:27a PST
+2026-11-30,3018,LAX,KLAX,Departures,SKW6348,SKW,E75L,Northwest Arkansas Ntl ( XNA ),10:27a PST,,03:11p CST,SKW6348 | E75L | Northwest Arkansas Ntl ( XNA ) | 10:27a PST |  | 03:11p CST
+2026-11-30,3018,LAX,KLAX,Departures,SKW6476,SKW,E75L,Seattle-Tacoma Intl ( SEA ),10:27a PST,,12:41p PST,SKW6476 | E75L | Seattle-Tacoma Intl ( SEA ) | 10:27a PST |  | 12:41p PST
+2026-11-30,3018,LAX,KLAX,Departures,AMX785,AMX,B39M,Miguel Hidalgo Y Costilla Intl ( GDL ),10:26a PST,,02:57p CST,AMX785 | B39M | Miguel Hidalgo Y Costilla Intl ( GDL ) | 10:26a PST |  | 02:57p CST
+2026-11-30,3018,LAX,KLAX,Departures,SKW5681,SKW,E75L,California Redwood Coast-Humboldt County ( ACV ),10:25a PST,,11:45a PST,SKW5681 | E75L | California Redwood Coast-Humboldt County ( ACV ) | 10:25a PST |  | 11:45a PST
+2026-11-30,3018,LAX,KLAX,Departures,UAL277,UAL,B39M,Houston Bush Int'ctl ( IAH ),10:23a PST,,03:00p CST,UAL277 | B39M | Houston Bush Int'ctl ( IAH ) | 10:23a PST |  | 03:00p CST
+2026-11-30,3018,LAX,KLAX,Departures,DAL986,DAL,B738,Austin-Bergstrom Intl ( AUS ),10:22a PST,,02:43p CST,DAL986 | B738 | Austin-Bergstrom Intl ( AUS ) | 10:22a PST |  | 02:43p CST
+2026-11-30,3018,LAX,KLAX,Departures,SKW3766,SKW,E75L,Tucson Intl ( TUS ),10:21a PST,,12:26p MST,SKW3766 | E75L | Tucson Intl ( TUS ) | 10:21a PST |  | 12:26p MST
+2026-11-30,3018,LAX,KLAX,Departures,JSX9403,JSX,E145,John Wayne ( SNA ),10:20a PST,,10:39a PST,JSX9403 | E145 | John Wayne ( SNA ) | 10:20a PST |  | 10:39a PST
+2026-11-30,3018,LAX,KLAX,Departures,AAL27,AAL,B789,Tokyo Intl/Haneda ( HND ),10:18a PST,,03:15p JST,AAL27 | B789 | Tokyo Intl/Haneda ( HND ) | 10:18a PST |  | 03:15p JST
+2026-11-30,3018,LAX,KLAX,Departures,SWA4385,SWA,B737,Harry Reid Intl ( LAS ),10:17a PST,,11:06a PST,SWA4385 | B737 | Harry Reid Intl ( LAS ) | 10:17a PST |  | 11:06a PST
+2026-11-30,3018,LAX,KLAX,Departures,DAL689,DAL,B739,Raleigh-Durham Intl ( RDU ),10:16a PST,,05:22p EST,DAL689 | B739 | Raleigh-Durham Intl ( RDU ) | 10:16a PST |  | 05:22p EST
+2026-11-30,3018,LAX,KLAX,Departures,SKW3716,SKW,E75L,San Diego Intl ( SAN ),10:15a PST,,10:38a PST,SKW3716 | E75L | San Diego Intl ( SAN ) | 10:15a PST |  | 10:38a PST
+2026-11-30,3018,LAX,KLAX,Departures,DAL2766,DAL,A319,Portland Intl ( PDX ),10:14a PST,,12:08p PST,DAL2766 | A319 | Portland Intl ( PDX ) | 10:14a PST |  | 12:08p PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,RGY872,RGY,BE40,Oakland San Francisco Bay ( KOAK ),09:37a PST,,10:32a PST,RGY872 | BE40 | Oakland San Francisco Bay ( KOAK ) | 09:37a PST |  | 10:32a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,AAL2124,AAL,B738,Chicago O'Hare Intl ( ORD ),08:35a CST,,10:35a PST,AAL2124 | B738 | Chicago O'Hare Intl ( ORD ) | 08:35a CST |  | 10:35a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,VTE3601,VTE,E135,Merced Municipal ( MCE ),09:50a PST,,10:35a PST,VTE3601 | E135 | Merced Municipal ( MCE ) | 09:50a PST |  | 10:35a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,QXE2278,QXE,E75L,Snohomish County ( PAE ),08:23a PST,,10:36a PST,QXE2278 | E75L | Snohomish County ( PAE ) | 08:23a PST |  | 10:36a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,JBU287,JBU,A321,Boston Logan Intl ( BOS ),07:28a EST,,10:37a PST,JBU287 | A321 | Boston Logan Intl ( BOS ) | 07:28a EST |  | 10:37a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,AAL33,AAL,A21N,John F Kennedy Intl ( JFK ),07:52a EST,,10:40a PST,AAL33 | A21N | John F Kennedy Intl ( JFK ) | 07:52a EST |  | 10:40a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,AAL9784,AAL,B738,Indianapolis Intl ( IND ),09:29a EST,,10:42a PST,AAL9784 | B738 | Indianapolis Intl ( IND ) | 09:29a EST |  | 10:42a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,DAL538,DAL,A21N,Tampa Intl ( TPA ),08:54a EST,,10:45a PST,DAL538 | A21N | Tampa Intl ( TPA ) | 08:54a EST |  | 10:45a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,SKW3822,SKW,E75L,Sacramento Intl ( SMF ),09:48a PST,,10:45a PST,SKW3822 | E75L | Sacramento Intl ( SMF ) | 09:48a PST |  | 10:45a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,DAL2253,DAL,B738,Harry Reid Intl ( LAS ),10:06a PST,,10:47a PST,DAL2253 | B738 | Harry Reid Intl ( LAS ) | 10:06a PST |  | 10:47a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,AAL1996,AAL,A21N,Dallas-Fort Worth Intl ( DFW ),09:51a CST,,10:48a PST,AAL1996 | A21N | Dallas-Fort Worth Intl ( DFW ) | 09:51a CST |  | 10:48a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,ASA1306,ASA,B738,Seattle-Tacoma Intl ( SEA ),08:41a PST,,10:48a PST,ASA1306 | B738 | Seattle-Tacoma Intl ( SEA ) | 08:41a PST |  | 10:48a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,CPA2096,CPA,B744,Anchorage Intl ( ANC ),05:27a AKST,,10:49a PST,CPA2096 | B744 | Anchorage Intl ( ANC ) | 05:27a AKST |  | 10:49a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,JAL60,JAL,B789,Kansai Intl ( KIX ),06:27p JST,,10:51a PST,JAL60 | B789 | Kansai Intl ( KIX ) | 06:27p JST |  | 10:51a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,DAL827,DAL,A21N,Hartsfield-Jackson Intl ( ATL ),09:29a EST,,10:53a PST,DAL827 | A21N | Hartsfield-Jackson Intl ( ATL ) | 09:29a EST |  | 10:53a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,SKW6321,SKW,E75L,San Francisco Int'l ( SFO ),10:01a PST,,10:53a PST,SKW6321 | E75L | San Francisco Int'l ( SFO ) | 10:01a PST |  | 10:53a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,THY179,THY,B789,Istanbul ( IST ),08:38a +03,,10:53a PST,THY179 | B789 | Istanbul ( IST ) | 08:38a +03 |  | 10:53a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,ASA1355,ASA,B38M,La Aurora Intl ( GUA ),08:09a CST,,10:53a PST,ASA1355 | B38M | La Aurora Intl ( GUA ) | 08:09a CST |  | 10:53a PST
+2026-11-30,3018,LAX,KLAX,En Route/Scheduled to LAX,SWA1600,SWA,B38M,Phoenix Sky Harbor Intl ( PHX ),10:59a MST,,10:55a PST,SWA1600 | B38M | Phoenix Sky Harbor Intl ( PHX ) | 10:59a MST |  | 10:55a PST
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,GTI3024,GTI,B772,Changi ( SIN ),10:20a PST,,06:15p +08,GTI3024 | B772 | Changi ( SIN ) | 10:20a PST |  | 06:15p +08
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,CPZ3024,CPZ,B77L,Changi ( SIN / WSSS ),10:20a PST,,09:48p +08,CPZ3024 | B77L | Changi ( SIN / WSSS ) | 10:20a PST |  | 09:48p +08
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,ASA803,ASA,A332,Daniel K Inouye Intl ( HNL ),10:25a PST,,02:17p HST,ASA803 | A332 | Daniel K Inouye Intl ( HNL ) | 10:25a PST |  | 02:17p HST
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,AAL2502,AAL,A321,Miami Intl ( MIA ),10:29a PST,,06:27p EST,AAL2502 | A321 | Miami Intl ( MIA ) | 10:29a PST |  | 06:27p EST
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,DAL2272,DAL,B738,San Francisco Int'l ( SFO ),10:29a PST,,11:26a PST,DAL2272 | B738 | San Francisco Int'l ( SFO ) | 10:29a PST |  | 11:26a PST
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,DAL811,DAL,A21N,Miami Intl ( MIA ),10:29a PST,,05:55p EST,DAL811 | A21N | Miami Intl ( MIA ) | 10:29a PST |  | 05:55p EST
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,AAL1284,AAL,A321,Dallas-Fort Worth Intl ( DFW ),10:30a PST,,03:06p CST,AAL1284 | A321 | Dallas-Fort Worth Intl ( DFW ) | 10:30a PST |  | 03:06p CST
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,NCR643,NCR,B77L,Anchorage Intl ( ANC ),10:30a PST,,02:16p AKST,NCR643 | B77L | Anchorage Intl ( ANC ) | 10:30a PST |  | 02:16p AKST
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,GTI8115,GTI,B763,Dover Air Force Base ( DOV ),10:30a PST,,05:48p EST,GTI8115 | B763 | Dover Air Force Base ( DOV ) | 10:30a PST |  | 05:48p EST
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,LPE2479,LPE,B763,Jorge Chavez Intl ( LIM ),10:32a PST,,09:42p -05,LPE2479 | B763 | Jorge Chavez Intl ( LIM ) | 10:32a PST |  | 09:42p -05
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,SKW6336,SKW,CRJ7,Tulsa Intl ( TUL ),10:32a PST,,02:56p CST,SKW6336 | CRJ7 | Tulsa Intl ( TUL ) | 10:32a PST |  | 02:56p CST
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,SIA7339,SIA,B744,Brussels National ( BRU ),10:35a PST,,05:15a CET,SIA7339 | B744 | Brussels National ( BRU ) | 10:35a PST |  | 05:15a CET
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,ASA388,ASA,B739,Daniel Oduber Quiros Intl ( LIR ),10:35a PST,,05:17p CST,ASA388 | B739 | Daniel Oduber Quiros Intl ( LIR ) | 10:35a PST |  | 05:17p CST
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,ASA1357,ASA,B739,Portland Intl ( PDX ),10:35a PST,,12:36p PST,ASA1357 | B739 | Portland Intl ( PDX ) | 10:35a PST |  | 12:36p PST
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,AAL1024,AAL,B38M,Orlando Intl ( MCO ),10:35a PST,,05:48p EST,AAL1024 | B38M | Orlando Intl ( MCO ) | 10:35a PST |  | 05:48p EST
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,SQC7339,SQC,B744,Brussels National ( BRU / EBBR ),10:35a PST,,05:22a CET,SQC7339 | B744 | Brussels National ( BRU / EBBR ) | 10:35a PST |  | 05:22a CET
+2026-11-30,3018,LAX,KLAX,Scheduled Departures,CKS202,CKS,B77L,Narita Intl ( NRT ),10:40a PST,,03:17p JST,CKS202 | B77L | Narita Intl ( NRT ) | 10:40a PST |  | 03:17p JST
+2026-11-30,3018,SFO,KSFO,Arrivals,DAL693,DAL,A21N,Hartsfield-Jackson Intl ( ATL ),08:21a EST,,10:33a PST,DAL693 | A21N | Hartsfield-Jackson Intl ( ATL ) | 08:21a EST |  | 10:33a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,UAL1973,UAL,B738,Louis Armstrong New Orleans International Airport ( MSY ),08:01a CST,,10:32a PST,UAL1973 | B738 | Louis Armstrong New Orleans International Airport ( MSY ) | 08:01a CST |  | 10:32a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,SKW4639,SKW,E75L,Gowen Field ( BOI ),09:49a MST,,10:32a PST,SKW4639 | E75L | Gowen Field ( BOI ) | 09:49a MST |  | 10:32a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,AAL3263,AAL,A21N,Miami Intl ( MIA ),07:28a EST,,10:30a PST,AAL3263 | A21N | Miami Intl ( MIA ) | 07:28a EST |  | 10:30a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,DAL3034,DAL,BCS3,Seattle-Tacoma Intl ( SEA ),08:33a PST,,10:30a PST,DAL3034 | BCS3 | Seattle-Tacoma Intl ( SEA ) | 08:33a PST |  | 10:30a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,AAL1849,AAL,A321,Dallas-Fort Worth Intl ( DFW ),08:44a CST,,10:27a PST,AAL1849 | A321 | Dallas-Fort Worth Intl ( DFW ) | 08:44a CST |  | 10:27a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,DAL668,DAL,B763,John F Kennedy Intl ( JFK ),07:22a EST,,10:27a PST,DAL668 | B763 | John F Kennedy Intl ( JFK ) | 07:22a EST |  | 10:27a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,UAL1180,UAL,B77W,Newark Liberty Intl ( EWR ),07:40a EST,,10:24a PST,UAL1180 | B77W | Newark Liberty Intl ( EWR ) | 07:40a EST |  | 10:24a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,SKW6052,SKW,E75L,Palm Springs Intl ( PSP ),09:01a PST,,10:23a PST,SKW6052 | E75L | Palm Springs Intl ( PSP ) | 09:01a PST |  | 10:23a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,JAL2,JAL,B773,Tokyo Intl/Haneda ( HND ),06:31p JST,,10:21a PST,JAL2 | B773 | Tokyo Intl/Haneda ( HND ) | 06:31p JST |  | 10:21a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,SKW5417,SKW,CRJ2,Fresno Yosemite Intl ( FAT ),09:38a PST,,10:20a PST,SKW5417 | CRJ2 | Fresno Yosemite Intl ( FAT ) | 09:38a PST |  | 10:20a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,UAL488,UAL,B738,Hollywood Burbank Airport ( BUR ),09:16a PST,,10:18a PST,UAL488 | B738 | Hollywood Burbank Airport ( BUR ) | 09:16a PST |  | 10:18a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,ASA526,ASA,B39M,Portland Intl ( PDX ),08:24a PST,,10:17a PST,ASA526 | B39M | Portland Intl ( PDX ) | 08:24a PST |  | 10:17a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,UAL702,UAL,B38M,Roberts Fld/Redmond Muni ( RDM ),08:58a PST,,10:15a PST,UAL702 | B38M | Roberts Fld/Redmond Muni ( RDM ) | 08:58a PST |  | 10:15a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,UAL499,UAL,B39M,Seattle-Tacoma Intl ( SEA ),08:20a PST,,10:14a PST,UAL499 | B39M | Seattle-Tacoma Intl ( SEA ) | 08:20a PST |  | 10:14a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,UAL2820,UAL,B38M,Pittsburgh Intl ( PIT ),07:53a EST,,10:13a PST,UAL2820 | B38M | Pittsburgh Intl ( PIT ) | 07:53a EST |  | 10:13a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,AAL76,AAL,A321,John F Kennedy Intl ( JFK ),06:40a EST,,10:12a PST,AAL76 | A321 | John F Kennedy Intl ( JFK ) | 06:40a EST |  | 10:12a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,JBU1515,JBU,A21N,John F Kennedy Intl ( JFK ),06:52a EST,,10:12a PST,JBU1515 | A21N | John F Kennedy Intl ( JFK ) | 06:52a EST |  | 10:12a PST
+2026-11-30,3018,SFO,KSFO,Arrivals,JBU1633,JBU,A321,Boston Logan Intl ( BOS ),06:45a EST,,10:10a PST,JBU1633 | A321 | Boston Logan Intl ( BOS ) | 06:45a EST |  | 10:10a PST
+2026-11-30,3018,SFO,KSFO,Departures,UAL2421,UAL,B738,Vancouver Intl ( YVR ),10:30a PST,,01:19p MST,UAL2421 | B738 | Vancouver Intl ( YVR ) | 10:30a PST |  | 01:19p MST
+2026-11-30,3018,SFO,KSFO,Departures,UAL1063,UAL,B39M,Los Angeles Intl ( LAX ),10:28a PST,,11:25a PST,UAL1063 | B39M | Los Angeles Intl ( LAX ) | 10:28a PST |  | 11:25a PST
+2026-11-30,3018,SFO,KSFO,Departures,ASA68,ASA,B739,Seattle-Tacoma Intl ( SEA ),10:22a PST,,11:53a PST,ASA68 | B739 | Seattle-Tacoma Intl ( SEA ) | 10:22a PST |  | 11:53a PST
+2026-11-30,3018,SFO,KSFO,Departures,SKW5368,SKW,CRJ2,Redding Rgnl ( RDD ),10:19a PST,,10:58a PST,SKW5368 | CRJ2 | Redding Rgnl ( RDD ) | 10:19a PST |  | 10:58a PST
+2026-11-30,3018,SFO,KSFO,Departures,SIA31,SIA,A359,Changi ( SIN ),10:18a PST,,06:33p +08,SIA31 | A359 | Changi ( SIN ) | 10:18a PST |  | 06:33p +08
+2026-11-30,3018,SFO,KSFO,Departures,UAL2664,UAL,B39M,Baltimore/Washington Intl ( BWI ),10:16a PST,,05:50p EST,UAL2664 | B39M | Baltimore/Washington Intl ( BWI ) | 10:16a PST |  | 05:50p EST
+2026-11-30,3018,SFO,KSFO,Departures,AAL3050,AAL,B38M,Miami Intl ( MIA ),10:13a PST,,05:57p EST,AAL3050 | B38M | Miami Intl ( MIA ) | 10:13a PST |  | 05:57p EST
+2026-11-30,3018,SFO,KSFO,Departures,ASA8,ASA,B738,Reagan National ( DCA ),10:12a PST,,05:35p EST,ASA8 | B738 | Reagan National ( DCA ) | 10:12a PST |  | 05:35p EST
+2026-11-30,3018,SFO,KSFO,Departures,UAL354,UAL,A320,Indianapolis Intl ( IND ),10:11a PST,,04:58p EST,UAL354 | A320 | Indianapolis Intl ( IND ) | 10:11a PST |  | 04:58p EST
+2026-11-30,3018,SFO,KSFO,Departures,VJA308,VJA,CL30,Santa Barbara Muni ( KSBA ),10:09a PST,,10:55a PST,VJA308 | CL30 | Santa Barbara Muni ( KSBA ) | 10:09a PST |  | 10:55a PST
+2026-11-30,3018,SFO,KSFO,Departures,SWA2495,SWA,B38M,Los Angeles Intl ( LAX ),10:08a PST,,11:15a PST,SWA2495 | B38M | Los Angeles Intl ( LAX ) | 10:08a PST |  | 11:15a PST
+2026-11-30,3018,SFO,KSFO,Departures,EJA148,EJA,GLEX,Narita Intl ( NRT / RJAA ),10:07a PST,,01:43p JST,EJA148 | GLEX | Narita Intl ( NRT / RJAA ) | 10:07a PST |  | 01:43p JST
+2026-11-30,3018,SFO,KSFO,Departures,SKW5214,SKW,E75L,Tri-Cities ( PSC ),10:05a PST,,11:37a PST,SKW5214 | E75L | Tri-Cities ( PSC ) | 10:05a PST |  | 11:37a PST
+2026-11-30,3018,SFO,KSFO,Departures,ASA1450,ASA,B739,San Diego Intl ( SAN ),10:04a PST,,11:06a PST,ASA1450 | B739 | San Diego Intl ( SAN ) | 10:04a PST |  | 11:06a PST
+2026-11-30,3018,SFO,KSFO,Departures,FLE1847,FLE,B38M,Vancouver Intl ( YVR ),10:02a PST,,12:48p MST,FLE1847 | B38M | Vancouver Intl ( YVR ) | 10:02a PST |  | 12:48p MST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,AAL584,AAL,B738,Chicago O'Hare Intl ( ORD ),08:05a CST,,10:35a PST,AAL584 | B738 | Chicago O'Hare Intl ( ORD ) | 08:05a CST |  | 10:35a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,UAL2744,UAL,B39M,Houston Bush Int'ctl ( IAH ),08:40a CST,,10:35a PST,UAL2744 | B39M | Houston Bush Int'ctl ( IAH ) | 08:40a CST |  | 10:35a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,UAL1116,UAL,B39M,Chicago O'Hare Intl ( ORD ),08:07a CST,,10:38a PST,UAL1116 | B39M | Chicago O'Hare Intl ( ORD ) | 08:07a CST |  | 10:38a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,VJA506,VJA,GL5T,Oakland San Francisco Bay ( KOAK ),10:20a PST,,10:39a PST,VJA506 | GL5T | Oakland San Francisco Bay ( KOAK ) | 10:20a PST |  | 10:39a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,SKW3025,SKW,E75L,Gowen Field ( BOI ),10:13a MST,,10:40a PST,SKW3025 | E75L | Gowen Field ( BOI ) | 10:13a MST |  | 10:40a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,MXY228,MXY,BCS3,Muhammad Ali Intl ( SDF ),08:46a EST,,10:41a PST,MXY228 | BCS3 | Muhammad Ali Intl ( SDF ) | 08:46a EST |  | 10:41a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,LXJ506,LXJ,CL35,Los Cabos Intl ( SJD / MMSD ),08:35a MST,,10:42a PST,LXJ506 | CL35 | Los Cabos Intl ( SJD / MMSD ) | 08:35a MST |  | 10:42a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,ASA1473,ASA,B38M,Orlando Intl ( MCO ),07:50a EST,,10:43a PST,ASA1473 | B38M | Orlando Intl ( MCO ) | 07:50a EST |  | 10:43a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,DAL361,DAL,B739,Detroit Metro Wayne Co ( DTW ),08:44a EST,,10:43a PST,DAL361 | B739 | Detroit Metro Wayne Co ( DTW ) | 08:44a EST |  | 10:43a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,SKW4715,SKW,E75L,Santa Barbara Muni ( SBA ),09:44a PST,,10:43a PST,SKW4715 | E75L | Santa Barbara Muni ( SBA ) | 09:44a PST |  | 10:43a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,UAL1257,UAL,A319,St Louis Lambert Intl ( STL ),08:35a CST,,10:48a PST,UAL1257 | A319 | St Louis Lambert Intl ( STL ) | 08:35a CST |  | 10:48a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,UAL3871,UAL,A321,Denver Intl ( DEN ),09:13a MST,,10:48a PST,UAL3871 | A321 | Denver Intl ( DEN ) | 09:13a MST |  | 10:48a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,UAL755,UAL,B738,Reno/Tahoe Intl ( RNO ),10:00a PST,,10:53a PST,UAL755 | B738 | Reno/Tahoe Intl ( RNO ) | 10:00a PST |  | 10:53a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,UAL626,UAL,A319,Nashville Intl ( BNA ),08:17a CST,,10:55a PST,UAL626 | A319 | Nashville Intl ( BNA ) | 08:17a CST |  | 10:55a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,SKW5479,SKW,E75L,John Wayne ( SNA ),09:52a PST,,10:57a PST,SKW5479 | E75L | John Wayne ( SNA ) | 09:52a PST |  | 10:57a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,UAL369,UAL,B38M,Reagan National ( DCA ),07:56a EST,,10:59a PST,UAL369 | B38M | Reagan National ( DCA ) | 07:56a EST |  | 10:59a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,UAL432,UAL,A320,Ontario Intl ( ONT ),10:02a PST,,11:02a PST,UAL432 | A320 | Ontario Intl ( ONT ) | 10:02a PST |  | 11:02a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,UAL230,UAL,B38M,Baltimore/Washington Intl ( BWI ),08:12a EST,,11:03a PST,UAL230 | B38M | Baltimore/Washington Intl ( BWI ) | 08:12a EST |  | 11:03a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,SKW6316,SKW,E75L,Los Angeles Intl ( LAX ),10:06a PST,,11:03a PST,SKW6316 | E75L | Los Angeles Intl ( LAX ) | 10:06a PST |  | 11:03a PST
+2026-11-30,3018,SFO,KSFO,En Route/Scheduled to SFO,UAL892,UAL,B772,Incheon Intl ( ICN ),06:10p KST,,11:03a PST,UAL892 | B772 | Incheon Intl ( ICN ) | 06:10p KST |  | 11:03a PST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,EJA552,EJA,C68A,Napa County ( KAPC ),10:29a PST,,10:41a PST,EJA552 | C68A | Napa County ( KAPC ) | 10:29a PST |  | 10:41a PST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,LXJ323,LXJ,E545,John Wayne ( KSNA ),10:33a PST,,11:24a PST,LXJ323 | E545 | John Wayne ( KSNA ) | 10:33a PST |  | 11:24a PST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,N910DP,OTHER,C750,Opa-locka Executive ( KOPF ),10:33a PST,,05:55p EST,N910DP | C750 | Opa-locka Executive ( KOPF ) | 10:33a PST |  | 05:55p EST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,DAL1421,DAL,B738,Los Angeles Intl ( LAX ),10:34a PST,,11:30a PST,DAL1421 | B738 | Los Angeles Intl ( LAX ) | 10:34a PST |  | 11:30a PST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,UAL2274,UAL,B738,Minneapolis/St Paul Intl ( MSP ),10:34a PST,,03:39p CST,UAL2274 | B738 | Minneapolis/St Paul Intl ( MSP ) | 10:34a PST |  | 03:39p CST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,JBU416,JBU,A21N,John F Kennedy Intl ( JFK ),10:35a PST,,06:23p EST,JBU416 | A21N | John F Kennedy Intl ( JFK ) | 10:35a PST |  | 06:23p EST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,UAL2340,UAL,A320,Seattle-Tacoma Intl ( SEA ),10:36a PST,,12:12p PST,UAL2340 | A320 | Seattle-Tacoma Intl ( SEA ) | 10:36a PST |  | 12:12p PST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,UAL702,UAL,B39M,Hartsfield-Jackson Intl ( ATL ),10:37a PST,,05:32p EST,UAL702 | B39M | Hartsfield-Jackson Intl ( ATL ) | 10:37a PST |  | 05:32p EST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,UAL2624,UAL,A319,Portland Intl ( PDX ),10:39a PST,,12:00p PST,UAL2624 | A319 | Portland Intl ( PDX ) | 10:39a PST |  | 12:00p PST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,LXJ650,LXJ,GLF6,Sun Valley/Friedman Meml ( KSUN ),10:40a PST,,12:45p MST,LXJ650 | GLF6 | Sun Valley/Friedman Meml ( KSUN ) | 10:40a PST |  | 12:45p MST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,EJA185,EJA,GL7T,Harry Reid Intl ( KLAS ),10:40a PST,,11:46a PST,EJA185 | GL7T | Harry Reid Intl ( KLAS ) | 10:40a PST |  | 11:46a PST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,UAL2842,UAL,B39M,Dallas-Fort Worth Intl ( DFW ),10:42a PST,,03:33p CST,UAL2842 | B39M | Dallas-Fort Worth Intl ( DFW ) | 10:42a PST |  | 03:33p CST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,UAL2322,UAL,B739,Rogue Valley Intl ( MFR ),10:42a PST,,11:36a PST,UAL2322 | B739 | Rogue Valley Intl ( MFR ) | 10:42a PST |  | 11:36a PST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,UAL2449,UAL,A320,Roberts Fld/Redmond Muni ( RDM ),10:43a PST,,11:49a PST,UAL2449 | A320 | Roberts Fld/Redmond Muni ( RDM ) | 10:43a PST |  | 11:49a PST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,SKW5286,SKW,E75L,Redding Rgnl ( RDD ),10:44a PST,,11:23a PST,SKW5286 | E75L | Redding Rgnl ( RDD ) | 10:44a PST |  | 11:23a PST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,DAL381,DAL,A319,Austin-Bergstrom Intl ( AUS ),10:45a PST,,03:43p CST,DAL381 | A319 | Austin-Bergstrom Intl ( AUS ) | 10:45a PST |  | 03:43p CST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,UAL875,UAL,B772,Tokyo Intl/Haneda ( HND ),10:47a PST,,02:38p JST,UAL875 | B772 | Tokyo Intl/Haneda ( HND ) | 10:47a PST |  | 02:38p JST
+2026-11-30,3018,SFO,KSFO,Scheduled Departures,DAL920,DAL,BCS1,Salt Lake City Intl ( SLC ),10:47a PST,,01:03p MST,DAL920 | BCS1 | Salt Lake City Intl ( SLC ) | 10:47a PST |  | 01:03p MST
+2026-11-30,3018,EWR,KEWR,Arrivals,UAL995,UAL,B78X,Brussels National ( BRU ),11:37a CET,,01:31p EST,UAL995 | B78X | Brussels National ( BRU ) | 11:37a CET |  | 01:31p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,RPA5829,RPA,E75S,Boston Logan Intl ( BOS ),12:24p EST,,01:31p EST,RPA5829 | E75S | Boston Logan Intl ( BOS ) | 12:24p EST |  | 01:31p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,UAL794,UAL,B739,Savannah/Hilton Head Intl ( SAV ),11:39a EST,,01:30p EST,UAL794 | B739 | Savannah/Hilton Head Intl ( SAV ) | 11:39a EST |  | 01:30p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,RPA3631,RPA,E75L,Greenville/Spartanburg Intl ( GSP ),12:01p EST,,01:29p EST,RPA3631 | E75L | Greenville/Spartanburg Intl ( GSP ) | 12:01p EST |  | 01:29p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,GJS4514,GJS,CRJ7,Wilmington Intl ( ILM ),12:06p EST,,01:29p EST,GJS4514 | CRJ7 | Wilmington Intl ( ILM ) | 12:06p EST |  | 01:29p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,UAL1856,UAL,A21N,Chicago O'Hare Intl ( ORD ),10:57a CST,,01:27p EST,UAL1856 | A21N | Chicago O'Hare Intl ( ORD ) | 10:57a CST |  | 01:27p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,UAL65,UAL,B78X,Humberto Delgado ( LIS ),10:47a WET,,01:25p EST,UAL65 | B78X | Humberto Delgado ( LIS ) | 10:47a WET |  | 01:25p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,UAL2858,UAL,B39M,Tampa Intl ( TPA ),11:17a EST,,01:24p EST,UAL2858 | B39M | Tampa Intl ( TPA ) | 11:17a EST |  | 01:24p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,RPA3480,RPA,E75L,John Glenn Columbus Intl Airport ( CMH ),12:01p EST,,01:22p EST,RPA3480 | E75L | John Glenn Columbus Intl Airport ( CMH ) | 12:01p EST |  | 01:22p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,UAL1064,UAL,B38M,Benito Juarez Intl ( MEX ),08:31a CST,,01:21p EST,UAL1064 | B38M | Benito Juarez Intl ( MEX ) | 08:31a CST |  | 01:21p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,UAL2640,UAL,B39M,Denver Intl ( DEN ),08:09a MST,,01:18p EST,UAL2640 | B39M | Denver Intl ( DEN ) | 08:09a MST |  | 01:18p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,UAL905,UAL,B763,Heathrow ( LHR ),10:12a GMT,,01:15p EST,UAL905 | B763 | Heathrow ( LHR ) | 10:12a GMT |  | 01:15p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,UAL963,UAL,B764,Brandenburg ( BER ),10:14a CET,,01:13p EST,UAL963 | B764 | Brandenburg ( BER ) | 10:14a CET |  | 01:13p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,RPA3449,RPA,E75L,Muhammad Ali Intl ( SDF ),11:29a EST,,01:13p EST,RPA3449 | E75L | Muhammad Ali Intl ( SDF ) | 11:29a EST |  | 01:13p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,ACA584,ACA,BCS3,YYC Calgary Int'l ( YYC ),08:07a CST,,01:11p EST,ACA584 | BCS3 | YYC Calgary Int'l ( YYC ) | 08:07a CST |  | 01:11p EST
+2026-11-30,3018,EWR,KEWR,Arrivals,UAL1227,UAL,B39M,Orlando Intl ( MCO ),11:00a EST,,01:08p EST,UAL1227 | B39M | Orlando Intl ( MCO ) | 11:00a EST |  | 01:08p EST
+2026-11-30,3018,EWR,KEWR,Departures,POE2128,POE,DH8D,B Bishop Toronto City ( YTZ ),01:31p EST,,02:31p EST,POE2128 | DH8D | B Bishop Toronto City ( YTZ ) | 01:31p EST |  | 02:31p EST
+2026-11-30,3018,EWR,KEWR,Departures,GJS4408,GJS,CRJ7,Cincinnati/Northern Kentucky International Airport ( CVG ),01:29p EST,,02:53p EST,GJS4408 | CRJ7 | Cincinnati/Northern Kentucky International Airport ( CVG ) | 01:29p EST |  | 02:53p EST
+2026-11-30,3018,EWR,KEWR,Departures,UAL1511,UAL,B38M,Miami Intl ( MIA ),01:28p EST,,04:08p EST,UAL1511 | B38M | Miami Intl ( MIA ) | 01:28p EST |  | 04:08p EST
+2026-11-30,3018,EWR,KEWR,Departures,ELY28,ELY,B789,Ben Gurion ( TLV ),01:26p EST,,05:53a IST,ELY28 | B789 | Ben Gurion ( TLV ) | 01:26p EST |  | 05:53a IST
+2026-11-30,3018,EWR,KEWR,Departures,UAL2330,UAL,B39M,Dallas-Fort Worth Intl ( DFW ),01:24p EST,,03:47p CST,UAL2330 | B39M | Dallas-Fort Worth Intl ( DFW ) | 01:24p EST |  | 03:47p CST
+2026-11-30,3018,EWR,KEWR,Departures,UAL1307,UAL,B737,Hartsfield-Jackson Intl ( ATL ),01:22p EST,,03:15p EST,UAL1307 | B737 | Hartsfield-Jackson Intl ( ATL ) | 01:22p EST |  | 03:15p EST
+2026-11-30,3018,EWR,KEWR,Departures,GJS4499,GJS,CRJ7,Reagan National ( DCA ),01:19p EST,,02:07p EST,GJS4499 | CRJ7 | Reagan National ( DCA ) | 01:19p EST |  | 02:07p EST
+2026-11-30,3018,EWR,KEWR,Departures,UAL2396,UAL,B739,Orlando Intl ( MCO ),01:18p EST,,03:48p EST,UAL2396 | B739 | Orlando Intl ( MCO ) | 01:18p EST |  | 03:48p EST
+2026-11-30,3018,EWR,KEWR,Departures,MSR988,MSR,A359,Cairo Intl ( CAI ),01:16p EST,,06:05a EET,MSR988 | A359 | Cairo Intl ( CAI ) | 01:16p EST |  | 06:05a EET
+2026-11-30,3018,EWR,KEWR,Departures,DAL2577,DAL,B712,Detroit Metro Wayne Co ( DTW ),01:09p EST,,02:31p EST,DAL2577 | B712 | Detroit Metro Wayne Co ( DTW ) | 01:09p EST |  | 02:31p EST
+2026-11-30,3018,EWR,KEWR,Departures,RPA3451,RPA,E75L,Eppley Airfield ( OMA ),01:08p EST,,03:00p CST,RPA3451 | E75L | Eppley Airfield ( OMA ) | 01:08p EST |  | 03:00p CST
+2026-11-30,3018,EWR,KEWR,Departures,AAY3104,AAY,A319,Eglin AFB/Destin-Ft Walton Beach ( VPS ),01:06p EST,,02:41p CST,AAY3104 | A319 | Eglin AFB/Destin-Ft Walton Beach ( VPS ) | 01:06p EST |  | 02:41p CST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,UAL2402,UAL,B39M,Houston Bush Int'ctl ( IAH ),10:00a CST,,01:36p EST,UAL2402 | B39M | Houston Bush Int'ctl ( IAH ) | 10:00a CST |  | 01:36p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,RPA3684,RPA,E75L,Cincinnati/Northern Kentucky International Airport ( CVG ),12:17p EST,,01:38p EST,RPA3684 | E75L | Cincinnati/Northern Kentucky International Airport ( CVG ) | 12:17p EST |  | 01:38p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,UAL2823,UAL,B39M,Washington Dulles Intl ( IAD ),12:52p EST,,01:39p EST,UAL2823 | B39M | Washington Dulles Intl ( IAD ) | 12:52p EST |  | 01:39p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,N714FX,OTHER,C408,Washington Dulles Intl ( KIAD ),12:39p EST,,01:39p EST,N714FX | C408 | Washington Dulles Intl ( KIAD ) | 12:39p EST |  | 01:39p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,UAL1939,UAL,B752,Los Angeles Intl ( LAX ),06:07a PST,,01:40p EST,UAL1939 | B752 | Los Angeles Intl ( LAX ) | 06:07a PST |  | 01:40p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,JBU506,JBU,A21N,Fort Lauderdale Intl ( FLL ),11:27a EST,,01:44p EST,JBU506 | A21N | Fort Lauderdale Intl ( FLL ) | 11:27a EST |  | 01:44p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,UAL2659,UAL,B737,Minneapolis/St Paul Intl ( MSP ),10:46a CST,,01:44p EST,UAL2659 | B737 | Minneapolis/St Paul Intl ( MSP ) | 10:46a CST |  | 01:44p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,UAL2612,UAL,B39M,Sarasota/Bradenton Intl ( SRQ ),11:40a EST,,01:45p EST,UAL2612 | B39M | Sarasota/Bradenton Intl ( SRQ ) | 11:40a EST |  | 01:45p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,RPA3533,RPA,E75L,Indianapolis Intl ( IND ),12:14p EST,,01:46p EST,RPA3533 | E75L | Indianapolis Intl ( IND ) | 12:14p EST |  | 01:46p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,DAL2895,DAL,BCS1,Minneapolis/St Paul Intl ( MSP ),10:53a CST,,01:49p EST,DAL2895 | BCS1 | Minneapolis/St Paul Intl ( MSP ) | 10:53a CST |  | 01:49p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,RPA3616,RPA,E75L,Milwaukee Mitchell Intl Airport ( MKE ),11:15a CST,,01:51p EST,RPA3616 | E75L | Milwaukee Mitchell Intl Airport ( MKE ) | 11:15a CST |  | 01:51p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,SAS907,SAS,A21N,Gardermoen ( OSL ),11:26a CET,,01:51p EST,SAS907 | A21N | Gardermoen ( OSL ) | 11:26a CET |  | 01:51p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,UAL41,UAL,B77W,Fiumicino ( FCO ),10:53a CET,,01:52p EST,UAL41 | B77W | Fiumicino ( FCO ) | 10:53a CET |  | 01:52p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,UAL210,UAL,B39M,Fort Lauderdale Intl ( FLL ),11:35a EST,,01:53p EST,UAL210 | B39M | Fort Lauderdale Intl ( FLL ) | 11:35a EST |  | 01:53p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,SAS903,SAS,A21N,Arlanda ( ARN ),10:56a CET,,01:54p EST,SAS903 | A21N | Arlanda ( ARN ) | 10:56a CET |  | 01:54p EST
+2026-11-30,3018,EWR,KEWR,En Route/Scheduled to EWR,RPA3440,RPA,E75L,Charlotte/Douglas Intl ( CLT ),12:37p EST,,01:54p EST,RPA3440 | E75L | Charlotte/Douglas Intl ( CLT ) | 12:37p EST |  | 01:54p EST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,UAL1832,UAL,B739,Southwest Florida Intl ( RSW ),01:35p EST,,04:24p EST,UAL1832 | B739 | Southwest Florida Intl ( RSW ) | 01:35p EST |  | 04:24p EST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,AAL3204,AAL,B738,Charlotte/Douglas Intl ( CLT ),01:36p EST,,03:13p EST,AAL3204 | B738 | Charlotte/Douglas Intl ( CLT ) | 01:36p EST |  | 03:13p EST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,UAL2053,UAL,B739,Chicago O'Hare Intl ( ORD ),01:40p EST,,02:39p CST,UAL2053 | B739 | Chicago O'Hare Intl ( ORD ) | 01:40p EST |  | 02:39p CST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,UAL1797,UAL,B39M,President Donald J Trump Intl ( DJT ),01:40p EST,,04:12p EST,UAL1797 | B39M | President Donald J Trump Intl ( DJT ) | 01:40p EST |  | 04:12p EST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,UAL1155,UAL,A319,Austin-Bergstrom Intl ( AUS ),01:44p EST,,04:27p CST,UAL1155 | A319 | Austin-Bergstrom Intl ( AUS ) | 01:44p EST |  | 04:27p CST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,UAL2120,UAL,B739,Denver Intl ( DEN ),01:44p EST,,03:37p MST,UAL2120 | B739 | Denver Intl ( DEN ) | 01:44p EST |  | 03:37p MST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,DAL2401,DAL,A321,Hartsfield-Jackson Intl ( ATL ),01:45p EST,,03:52p EST,DAL2401 | A321 | Hartsfield-Jackson Intl ( ATL ) | 01:45p EST |  | 03:52p EST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,UAL2840,UAL,B39M,Chicago O'Hare Intl ( ORD ),01:45p EST,,02:45p CST,UAL2840 | B39M | Chicago O'Hare Intl ( ORD ) | 01:45p EST |  | 02:45p CST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,RPA3473,RPA,E170,John Glenn Columbus Intl Airport ( CMH ),01:52p EST,,03:01p EST,RPA3473 | E170 | John Glenn Columbus Intl Airport ( CMH ) | 01:52p EST |  | 03:01p EST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,GJS4186,GJS,CRJ7,McGhee Tyson ( TYS ),01:55p EST,,03:20p EST,GJS4186 | CRJ7 | McGhee Tyson ( TYS ) | 01:55p EST |  | 03:20p EST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,RPA3650,RPA,E75L,Frederick W Smith Intl/Memphis ( MEM ),01:59p EST,,03:24p CST,RPA3650 | E75L | Frederick W Smith Intl/Memphis ( MEM ) | 01:59p EST |  | 03:24p CST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,JBU543,JBU,A320,President Donald J Trump Intl ( DJT ),02:05p EST,,04:46p EST,JBU543 | A320 | President Donald J Trump Intl ( DJT ) | 02:05p EST |  | 04:46p EST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,UAL2776,UAL,B39M,Tampa Intl ( TPA ),02:07p EST,,04:40p EST,UAL2776 | B39M | Tampa Intl ( TPA ) | 02:07p EST |  | 04:40p EST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,GJS4433,GJS,CRJ7,Reagan National ( DCA ),02:10p EST,,02:55p EST,GJS4433 | CRJ7 | Reagan National ( DCA ) | 02:10p EST |  | 02:55p EST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,RPA3508,RPA,E170,Nashville Intl ( BNA ),02:18p EST,,03:09p CST,RPA3508 | E170 | Nashville Intl ( BNA ) | 02:18p EST |  | 03:09p CST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,GJS4472,GJS,CRJ7,Pittsburgh Intl ( PIT ),02:19p EST,,03:15p EST,GJS4472 | CRJ7 | Pittsburgh Intl ( PIT ) | 02:19p EST |  | 03:15p EST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,GJS4450,GJS,CRJ7,Asheville Rgnl ( AVL ),02:20p EST,,04:01p EST,GJS4450 | CRJ7 | Asheville Rgnl ( AVL ) | 02:20p EST |  | 04:01p EST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,UAL1144,UAL,B38M,Minneapolis/St Paul Intl ( MSP ),02:21p EST,,03:53p CST,UAL1144 | B38M | Minneapolis/St Paul Intl ( MSP ) | 02:21p EST |  | 03:53p CST
+2026-11-30,3018,EWR,KEWR,Scheduled Departures,UAL2191,UAL,B752,Los Angeles Intl ( LAX ),02:21p EST,,04:52p PST,UAL2191 | B752 | Los Angeles Intl ( LAX ) | 02:21p EST |  | 04:52p PST
+2026-11-30,3018,BOS,KBOS,Arrivals,POE2941,POE,DH8D,B Bishop Toronto City ( YTZ ),12:19p EST,,01:32p EST,POE2941 | DH8D | B Bishop Toronto City ( YTZ ) | 12:19p EST |  | 01:32p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,DAL2655,DAL,A321,Minneapolis/St Paul Intl ( MSP ),10:22a CST,,01:32p EST,DAL2655 | A321 | Minneapolis/St Paul Intl ( MSP ) | 10:22a CST |  | 01:32p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,AAL1225,AAL,A321,Miami Intl ( MIA ),10:54a EST,,01:30p EST,AAL1225 | A321 | Miami Intl ( MIA ) | 10:54a EST |  | 01:30p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,EJA800,EJA,C700,Morristown Muni ( KMMU ),12:48p EST,,01:30p EST,EJA800 | C700 | Morristown Muni ( KMMU ) | 12:48p EST |  | 01:30p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,SWA4918,SWA,B38M,St Louis Lambert Intl ( STL ),10:26a CST,,01:29p EST,SWA4918 | B38M | St Louis Lambert Intl ( STL ) | 10:26a CST |  | 01:29p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,RPA4473,RPA,E75L,Buffalo Niagara Intl ( BUF ),12:26p EST,,01:29p EST,RPA4473 | E75L | Buffalo Niagara Intl ( BUF ) | 12:26p EST |  | 01:29p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,DAL2155,DAL,B738,Southwest Florida Intl ( RSW ),10:57a EST,,01:28p EST,DAL2155 | B738 | Southwest Florida Intl ( RSW ) | 10:57a EST |  | 01:28p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,KAP6175,KAP,C402,New Bedford Rgnl ( EWB ),12:59p EST,,01:27p EST,KAP6175 | C402 | New Bedford Rgnl ( EWB ) | 12:59p EST |  | 01:27p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,SWA4457,SWA,B38M,Nashville Intl ( BNA ),10:31a CST,,01:27p EST,SWA4457 | B38M | Nashville Intl ( BNA ) | 10:31a CST |  | 01:27p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,BTQ863,BTQ,PC12,Massena Intl ( MSS ),12:21p EST,,01:26p EST,BTQ863 | PC12 | Massena Intl ( MSS ) | 12:21p EST |  | 01:26p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,RPA5628,RPA,E75S,Indianapolis Intl ( IND ),11:40a EST,,01:26p EST,RPA5628 | E75S | Indianapolis Intl ( IND ) | 11:40a EST |  | 01:26p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,RPA5805,RPA,E75S,Philadelphia Intl ( PHL ),12:27p EST,,01:23p EST,RPA5805 | E75S | Philadelphia Intl ( PHL ) | 12:27p EST |  | 01:23p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,JBU418,JBU,BCS3,John F Kennedy Intl ( JFK ),12:41p EST,,01:22p EST,JBU418 | BCS3 | John F Kennedy Intl ( JFK ) | 12:41p EST |  | 01:22p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,DAL862,DAL,A321,Hartsfield-Jackson Intl ( ATL ),11:19a EST,,01:22p EST,DAL862 | A321 | Hartsfield-Jackson Intl ( ATL ) | 11:19a EST |  | 01:22p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,JBU1310,JBU,BCS3,Jacksonville Intl ( JAX ),11:13a EST,,01:21p EST,JBU1310 | BCS3 | Jacksonville Intl ( JAX ) | 11:13a EST |  | 01:21p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,RPA5848,RPA,E75S,Norfolk Intl ( ORF ),11:58a EST,,01:20p EST,RPA5848 | E75S | Norfolk Intl ( ORF ) | 11:58a EST |  | 01:20p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,UAL1016,UAL,B39M,Newark Liberty Intl ( EWR ),12:29p EST,,01:19p EST,UAL1016 | B39M | Newark Liberty Intl ( EWR ) | 12:29p EST |  | 01:19p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,UAL558,UAL,A21N,Denver Intl ( DEN ),07:58a MST,,01:16p EST,UAL558 | A21N | Denver Intl ( DEN ) | 07:58a MST |  | 01:16p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,TAI444,TAI,A20N,El Salvador Intl / San Oscar Arnulfo Romero Y Galdamez ( SAL ),07:53a CST,,01:15p EST,TAI444 | A20N | El Salvador Intl / San Oscar Arnulfo Romero Y Galdamez ( SAL ) | 07:53a CST |  | 01:15p EST
+2026-11-30,3018,BOS,KBOS,Arrivals,JBU592,JBU,A321,Tampa Intl ( TPA ),10:44a EST,,01:14p EST,JBU592 | A321 | Tampa Intl ( TPA ) | 10:44a EST |  | 01:14p EST
+2026-11-30,3018,BOS,KBOS,Departures,DAL2283,DAL,B738,Raleigh-Durham Intl ( RDU ),01:32p EST,,03:08p EST,DAL2283 | B738 | Raleigh-Durham Intl ( RDU ) | 01:32p EST |  | 03:08p EST
+2026-11-30,3018,BOS,KBOS,Departures,JBU1983,JBU,BCS3,Raleigh-Durham Intl ( RDU ),01:31p EST,,03:09p EST,JBU1983 | BCS3 | Raleigh-Durham Intl ( RDU ) | 01:31p EST |  | 03:09p EST
+2026-11-30,3018,BOS,KBOS,Departures,KAP1001,KAP,C402,Augusta State ( AUG ),01:30p EST,,02:20p EST,KAP1001 | C402 | Augusta State ( AUG ) | 01:30p EST |  | 02:20p EST
+2026-11-30,3018,BOS,KBOS,Departures,JBU221,JBU,BCS3,President Donald J Trump Intl ( DJT ),01:30p EST,,04:16p EST,JBU221 | BCS3 | President Donald J Trump Intl ( DJT ) | 01:30p EST |  | 04:16p EST
+2026-11-30,3018,BOS,KBOS,Departures,JBU1007,JBU,BCS3,Nashville Intl ( BNA ),01:27p EST,,02:46p CST,JBU1007 | BCS3 | Nashville Intl ( BNA ) | 01:27p EST |  | 02:46p CST
+2026-11-30,3018,BOS,KBOS,Departures,RPA5603,RPA,E75S,Dane Co Rgnl ( MSN ),01:25p EST,,02:52p CST,RPA5603 | E75S | Dane Co Rgnl ( MSN ) | 01:25p EST |  | 02:52p CST
+2026-11-30,3018,BOS,KBOS,Departures,DAL2222,DAL,A321,Detroit Metro Wayne Co ( DTW ),01:24p EST,,02:58p EST,DAL2222 | A321 | Detroit Metro Wayne Co ( DTW ) | 01:24p EST |  | 02:58p EST
+2026-11-30,3018,BOS,KBOS,Departures,RPA5857,RPA,E75S,Reagan National ( DCA ),01:21p EST,,02:41p EST,RPA5857 | E75S | Reagan National ( DCA ) | 01:21p EST |  | 02:41p EST
+2026-11-30,3018,BOS,KBOS,Departures,SWA2460,SWA,B738,San Diego Intl ( SAN ),01:18p EST,,04:14p PST,SWA2460 | B738 | San Diego Intl ( SAN ) | 01:18p EST |  | 04:14p PST
+2026-11-30,3018,BOS,KBOS,Departures,AAL1057,AAL,A21N,Phoenix Sky Harbor Intl ( PHX ),01:17p EST,,04:43p MST,AAL1057 | A21N | Phoenix Sky Harbor Intl ( PHX ) | 01:17p EST |  | 04:43p MST
+2026-11-30,3018,BOS,KBOS,Departures,LXJ624,LXJ,E550,President Donald J Trump Intl ( KDJT ),01:15p EST,,04:13p EST,LXJ624 | E550 | President Donald J Trump Intl ( KDJT ) | 01:15p EST |  | 04:13p EST
+2026-11-30,3018,BOS,KBOS,Departures,KAP350,KAP,C402,Hancock County/Bar Harbor ( BHB ),01:13p EST,,02:14p EST,KAP350 | C402 | Hancock County/Bar Harbor ( BHB ) | 01:13p EST |  | 02:14p EST
+2026-11-30,3018,BOS,KBOS,Departures,RPA5748,RPA,E75S,LaGuardia ( LGA ),01:09p EST,,01:54p EST,RPA5748 | E75S | LaGuardia ( LGA ) | 01:09p EST |  | 01:54p EST
+2026-11-30,3018,BOS,KBOS,Departures,AAL2202,AAL,A319,LaGuardia ( LGA ),01:08p EST,,01:52p EST,AAL2202 | A319 | LaGuardia ( LGA ) | 01:08p EST |  | 01:52p EST
+2026-11-30,3018,BOS,KBOS,Departures,AAL978,AAL,A319,Philadelphia Intl ( PHL ),01:07p EST,,02:09p EST,AAL978 | A319 | Philadelphia Intl ( PHL ) | 01:07p EST |  | 02:09p EST
+2026-11-30,3018,BOS,KBOS,Departures,SWA958,SWA,B38M,St Louis Lambert Intl ( STL ),01:06p EST,,02:47p CST,SWA958 | B38M | St Louis Lambert Intl ( STL ) | 01:06p EST |  | 02:47p CST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,KOW205,KOW,CL30,Teterboro ( KTEB ),12:52p EST,,01:33p EST,KOW205 | CL30 | Teterboro ( KTEB ) | 12:52p EST |  | 01:33p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,JBU2066,JBU,A320,Southwest Florida Intl ( RSW ),11:07a EST,,01:34p EST,JBU2066 | A320 | Southwest Florida Intl ( RSW ) | 11:07a EST |  | 01:34p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,RPA5601,RPA,E75S,Cincinnati/Northern Kentucky International Airport ( CVG ),12:00p EST,,01:35p EST,RPA5601 | E75S | Cincinnati/Northern Kentucky International Airport ( CVG ) | 12:00p EST |  | 01:35p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,UAL1606,UAL,B738,Chicago O'Hare Intl ( ORD ),10:52a CST,,01:36p EST,UAL1606 | B738 | Chicago O'Hare Intl ( ORD ) | 10:52a CST |  | 01:36p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,RPA4389,RPA,E75L,John Glenn Columbus Intl Airport ( CMH ),12:09p EST,,01:37p EST,RPA4389 | E75L | John Glenn Columbus Intl Airport ( CMH ) | 12:09p EST |  | 01:37p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,ENY4133,ENY,E170,Syracuse Hancock Intl ( SYR ),12:58p EST,,01:38p EST,ENY4133 | E170 | Syracuse Hancock Intl ( SYR ) | 12:58p EST |  | 01:38p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,DAL125,DAL,A333,Humberto Delgado ( LIS ),11:35a WET,,01:39p EST,DAL125 | A333 | Humberto Delgado ( LIS ) | 11:35a WET |  | 01:39p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,JBU560,JBU,BCS3,Philadelphia Intl ( PHL ),12:56p EST,,01:40p EST,JBU560 | BCS3 | Philadelphia Intl ( PHL ) | 12:56p EST |  | 01:40p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,JTL1502,JTL,CL60,Westchester County ( KHPN ),01:10p EST,,01:41p EST,JTL1502 | CL60 | Westchester County ( KHPN ) | 01:10p EST |  | 01:41p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,DAL952,DAL,A321,Fort Lauderdale Intl ( FLL ),11:18a EST,,01:42p EST,DAL952 | A321 | Fort Lauderdale Intl ( FLL ) | 11:18a EST |  | 01:42p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,RPA4532,RPA,E75S,Frederick Douglass/Greater Rochester Intl ( ROC ),01:00p EST,,01:44p EST,RPA4532 | E75S | Frederick Douglass/Greater Rochester Intl ( ROC ) | 01:00p EST |  | 01:44p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,DAL2012,DAL,B739,Tampa Intl ( TPA ),11:30a EST,,01:45p EST,DAL2012 | B739 | Tampa Intl ( TPA ) | 11:30a EST |  | 01:45p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,JZA8692,JZA,E75S,Lester B Pearson Intl ( YYZ ),12:47p EST,,01:45p EST,JZA8692 | E75S | Lester B Pearson Intl ( YYZ ) | 12:47p EST |  | 01:45p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,DLH422,DLH,A343,Frankfurt/Main ( FRA ),11:33a CET,,01:46p EST,DLH422 | A343 | Frankfurt/Main ( FRA ) | 11:33a CET |  | 01:46p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,RPA5758,RPA,E75S,LaGuardia ( LGA ),01:11p EST,,01:47p EST,RPA5758 | E75S | LaGuardia ( LGA ) | 01:11p EST |  | 01:47p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,KAP763,KAP,C402,Hancock County/Bar Harbor ( BHB ),12:00p EST,,01:51p EST,KAP763 | C402 | Hancock County/Bar Harbor ( BHB ) | 12:00p EST |  | 01:51p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,JBU1940,JBU,A321,Sarasota/Bradenton Intl ( SRQ ),11:33a EST,,01:52p EST,JBU1940 | A321 | Sarasota/Bradenton Intl ( SRQ ) | 11:33a EST |  | 01:52p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,JBU312,JBU,BCS3,Chicago O'Hare Intl ( ORD ),11:08a CST,,01:52p EST,JBU312 | BCS3 | Chicago O'Hare Intl ( ORD ) | 11:08a CST |  | 01:52p EST
+2026-11-30,3018,BOS,KBOS,En Route/Scheduled to BOS,UAE237,UAE,B77W,Dubai Intl ( DXB ),09:42a +04,,01:53p EST,UAE237 | B77W | Dubai Intl ( DXB ) | 09:42a +04 |  | 01:53p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,KAP18,KAP,P212,Augusta State ( AUG ),01:29p EST,,02:21p EST,KAP18 | P212 | Augusta State ( AUG ) | 01:29p EST |  | 02:21p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,KAP5311,KAP,C402,Nantucket Meml ( ACK ),01:29p EST,,02:05p EST,KAP5311 | C402 | Nantucket Meml ( ACK ) | 01:29p EST |  | 02:05p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,KAP426,KAP,C402,Lebanon Muni ( LEB ),01:30p EST,,02:09p EST,KAP426 | C402 | Lebanon Muni ( LEB ) | 01:30p EST |  | 02:09p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,KAP32,KAP,P212,Augusta State ( AUG ),01:32p EST,,02:14p EST,KAP32 | P212 | Augusta State ( AUG ) | 01:32p EST |  | 02:14p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,JBU417,JBU,BCS3,John F Kennedy Intl ( JFK ),01:35p EST,,02:21p EST,JBU417 | BCS3 | John F Kennedy Intl ( JFK ) | 01:35p EST |  | 02:21p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,JBU551,JBU,A320,Orlando Intl ( MCO ),01:35p EST,,04:26p EST,JBU551 | A320 | Orlando Intl ( MCO ) | 01:35p EST |  | 04:26p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,KAP63,KAP,P212,Rutland/Southern Vermont Rgnl ( RUT ),01:37p EST,,02:41p EST,KAP63 | P212 | Rutland/Southern Vermont Rgnl ( RUT ) | 01:37p EST |  | 02:41p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,KAP480,KAP,P212,Rutland/Southern Vermont Rgnl ( RUT ),01:37p EST,,02:23p EST,KAP480 | P212 | Rutland/Southern Vermont Rgnl ( RUT ) | 01:37p EST |  | 02:23p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,VJA603,VJA,C56X,Charlotte/Douglas Intl ( KCLT ),01:40p EST,,03:54p EST,VJA603 | C56X | Charlotte/Douglas Intl ( KCLT ) | 01:40p EST |  | 03:54p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,UAL340,UAL,B39M,Houston Bush Int'ctl ( IAH ),01:40p EST,,04:41p CST,UAL340 | B39M | Houston Bush Int'ctl ( IAH ) | 01:40p EST |  | 04:41p CST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,AAL2773,AAL,B738,Charlotte/Douglas Intl ( CLT ),01:41p EST,,03:43p EST,AAL2773 | B738 | Charlotte/Douglas Intl ( CLT ) | 01:41p EST |  | 03:43p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,JBU1181,JBU,BCS3,Richmond Intl ( RIC ),01:42p EST,,03:15p EST,JBU1181 | BCS3 | Richmond Intl ( RIC ) | 01:42p EST |  | 03:15p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,RPA5627,RPA,E75S,Indianapolis Intl ( IND ),01:42p EST,,03:55p EST,RPA5627 | E75S | Indianapolis Intl ( IND ) | 01:42p EST |  | 03:55p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,KAP1271,KAP,C402,Barnstable Muni ( HYA ),01:45p EST,,02:06p EST,KAP1271 | C402 | Barnstable Muni ( HYA ) | 01:45p EST |  | 02:06p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,UAL375,UAL,B38M,Chicago O'Hare Intl ( ORD ),01:45p EST,,03:10p CST,UAL375 | B38M | Chicago O'Hare Intl ( ORD ) | 01:45p EST |  | 03:10p CST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,DAL2391,DAL,A321,Hartsfield-Jackson Intl ( ATL ),01:50p EST,,04:28p EST,DAL2391 | A321 | Hartsfield-Jackson Intl ( ATL ) | 01:50p EST |  | 04:28p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,KAP1879,KAP,P212,Lebanon Muni ( LEB ),01:51p EST,,02:40p EST,KAP1879 | P212 | Lebanon Muni ( LEB ) | 01:51p EST |  | 02:40p EST
+2026-11-30,3018,BOS,KBOS,Scheduled Departures,RPA5808,RPA,E75L,John F Kennedy Intl ( JFK ),01:53p EST,,03:01p EST,RPA5808 | E75L | John F Kennedy Intl ( JFK ) | 01:53p EST |  | 03:01p EST
+2026-11-30,3018,DFW,KDFW,Arrivals,AAL1091,AAL,A321,Charlotte/Douglas Intl ( CLT ),11:07a EST,,12:32p CST,AAL1091 | A321 | Charlotte/Douglas Intl ( CLT ) | 11:07a EST |  | 12:32p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,ASA400,ASA,B739,San Diego Intl ( SAN ),08:11a PST,,12:32p CST,ASA400 | B739 | San Diego Intl ( SAN ) | 08:11a PST |  | 12:32p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,GTI802,GTI,B744,Anchorage Intl ( ANC ),03:40a AKST,,12:32p CST,GTI802 | B744 | Anchorage Intl ( ANC ) | 03:40a AKST |  | 12:32p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,JIA5607,JIA,CRJ9,Birmingham-Shuttlesworth Intl ( BHM ),10:54a CST,,12:31p CST,JIA5607 | CRJ9 | Birmingham-Shuttlesworth Intl ( BHM ) | 10:54a CST |  | 12:31p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,UAL568,UAL,A320,Denver Intl ( DEN ),10:06a MST,,12:31p CST,UAL568 | A320 | Denver Intl ( DEN ) | 10:06a MST |  | 12:31p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,AAL2815,AAL,A321,Portland Intl ( PDX ),07:03a PST,,12:31p CST,AAL2815 | A321 | Portland Intl ( PDX ) | 07:03a PST |  | 12:31p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,ENY3831,ENY,E170,Manhattan Rgnl ( MHK ),11:21a CST,,12:29p CST,ENY3831 | E170 | Manhattan Rgnl ( MHK ) | 11:21a CST |  | 12:29p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,AAL2671,AAL,B738,Hartsfield-Jackson Intl ( ATL ),11:34a EST,,12:29p CST,AAL2671 | B738 | Hartsfield-Jackson Intl ( ATL ) | 11:34a EST |  | 12:29p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,FFT2135,FFT,A20N,Miami Intl ( MIA ),10:32a EST,,12:28p CST,FFT2135 | A20N | Miami Intl ( MIA ) | 10:32a EST |  | 12:28p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,AAL1583,AAL,A320,El Paso Intl ( ELP ),10:11a MST,,12:27p CST,AAL1583 | A320 | El Paso Intl ( ELP ) | 10:11a MST |  | 12:27p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,AAL3142,AAL,A320,Louis Armstrong New Orleans International Airport ( MSY ),10:59a CST,,12:27p CST,AAL3142 | A320 | Louis Armstrong New Orleans International Airport ( MSY ) | 10:59a CST |  | 12:27p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,AAL1108,AAL,B738,Detroit Metro Wayne Co ( DTW ),11:00a EST,,12:26p CST,AAL1108 | B738 | Detroit Metro Wayne Co ( DTW ) | 11:00a EST |  | 12:26p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,AAL2456,AAL,A319,San Antonio Intl ( SAT ),11:27a CST,,12:26p CST,AAL2456 | A319 | San Antonio Intl ( SAT ) | 11:27a CST |  | 12:26p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,AAL3061,AAL,B738,Fresno Yosemite Intl ( FAT ),08:01a PST,,12:25p CST,AAL3061 | B738 | Fresno Yosemite Intl ( FAT ) | 08:01a PST |  | 12:25p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,ENY3487,ENY,E170,Lubbock Smith Intl ( LBB ),11:00a CST,,12:25p CST,ENY3487 | E170 | Lubbock Smith Intl ( LBB ) | 11:00a CST |  | 12:25p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,AAL2432,AAL,B38M,Dallas-Fort Worth Intl ( DFW ),10:37a CST,,12:24p CST,AAL2432 | B38M | Dallas-Fort Worth Intl ( DFW ) | 10:37a CST |  | 12:24p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,AAL2617,AAL,B738,Washington Dulles Intl ( IAD ),10:19a EST,,12:24p CST,AAL2617 | B738 | Washington Dulles Intl ( IAD ) | 10:19a EST |  | 12:24p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,SKW4925,SKW,CRJ7,San Angelo Rgnl ( SJT ),11:38a CST,,12:23p CST,SKW4925 | CRJ7 | San Angelo Rgnl ( SJT ) | 11:38a CST |  | 12:23p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,AAL2897,AAL,B738,St Louis Lambert Intl ( STL ),10:56a CST,,12:21p CST,AAL2897 | B738 | St Louis Lambert Intl ( STL ) | 10:56a CST |  | 12:21p CST
+2026-11-30,3018,DFW,KDFW,Arrivals,AVA188,AVA,A20N,El Dorado Intl ( BOG ),08:11a -05,,12:20p CST,AVA188 | A20N | El Dorado Intl ( BOG ) | 08:11a -05 |  | 12:20p CST
+2026-11-30,3018,DFW,KDFW,Departures,ENY3468,ENY,E170,Abilene Rgnl ( ABI ),12:32p CST,,01:02p CST,ENY3468 | E170 | Abilene Rgnl ( ABI ) | 12:32p CST |  | 01:02p CST
+2026-11-30,3018,DFW,KDFW,Departures,AAL2693,AAL,A321,Raleigh-Durham Intl ( RDU ),12:31p CST,,03:41p EST,AAL2693 | A321 | Raleigh-Durham Intl ( RDU ) | 12:31p CST |  | 03:41p EST
+2026-11-30,3018,DFW,KDFW,Departures,AAL2836,AAL,B738,McGhee Tyson ( TYS ),12:30p CST,,03:03p EST,AAL2836 | B738 | McGhee Tyson ( TYS ) | 12:30p CST |  | 03:03p EST
+2026-11-30,3018,DFW,KDFW,Departures,DAL1065,DAL,BCS3,Boston Logan Intl ( BOS ),12:29p CST,,04:34p EST,DAL1065 | BCS3 | Boston Logan Intl ( BOS ) | 12:29p CST |  | 04:34p EST
+2026-11-30,3018,DFW,KDFW,Departures,UAL539,UAL,B737,Houston Bush Int'ctl ( IAH ),12:28p CST,,01:14p CST,UAL539 | B737 | Houston Bush Int'ctl ( IAH ) | 12:28p CST |  | 01:14p CST
+2026-11-30,3018,DFW,KDFW,Departures,AAL2926,AAL,A321,Tucson Intl ( TUS ),12:28p CST,,01:24p MST,AAL2926 | A321 | Tucson Intl ( TUS ) | 12:28p CST |  | 01:24p MST
+2026-11-30,3018,DFW,KDFW,Departures,AAL2611,AAL,A319,Northwest Arkansas Ntl ( XNA ),12:27p CST,,01:14p CST,AAL2611 | A319 | Northwest Arkansas Ntl ( XNA ) | 12:27p CST |  | 01:14p CST
+2026-11-30,3018,DFW,KDFW,Departures,ENY3551,ENY,E170,Wichita Eisenhower ( ICT ),12:27p CST,,01:20p CST,ENY3551 | E170 | Wichita Eisenhower ( ICT ) | 12:27p CST |  | 01:20p CST
+2026-11-30,3018,DFW,KDFW,Departures,JIA5581,JIA,CRJ9,Augusta Regional ( AGS ),12:27p CST,,03:14p EST,JIA5581 | CRJ9 | Augusta Regional ( AGS ) | 12:27p CST |  | 03:14p EST
+2026-11-30,3018,DFW,KDFW,Departures,AAL2839,AAL,B738,Fresno Yosemite Intl ( FAT ),12:26p CST,,01:39p PST,AAL2839 | B738 | Fresno Yosemite Intl ( FAT ) | 12:26p CST |  | 01:39p PST
+2026-11-30,3018,DFW,KDFW,Departures,FFT3986,FFT,A21N,Philadelphia Intl ( PHL ),12:25p CST,,03:55p EST,FFT3986 | A21N | Philadelphia Intl ( PHL ) | 12:25p CST |  | 03:55p EST
+2026-11-30,3018,DFW,KDFW,Departures,SKW6285,SKW,CRJ7,Lafayette Rgnl/Paul Fournet Fld ( LFT ),12:25p CST,,01:22p CST,SKW6285 | CRJ7 | Lafayette Rgnl/Paul Fournet Fld ( LFT ) | 12:25p CST |  | 01:22p CST
+2026-11-30,3018,DFW,KDFW,Departures,AAL1008,AAL,B738,Hartsfield-Jackson Intl ( ATL ),12:24p CST,,03:10p EST,AAL1008 | B738 | Hartsfield-Jackson Intl ( ATL ) | 12:24p CST |  | 03:10p EST
+2026-11-30,3018,DFW,KDFW,Departures,AAL1111,AAL,B38M,Lester B Pearson Intl ( YYZ ),12:23p CST,,03:49p EST,AAL1111 | B38M | Lester B Pearson Intl ( YYZ ) | 12:23p CST |  | 03:49p EST
+2026-11-30,3018,DFW,KDFW,Departures,AAL2078,AAL,A321,Sacramento Intl ( SMF ),12:22p CST,,01:54p PST,AAL2078 | A321 | Sacramento Intl ( SMF ) | 12:22p CST |  | 01:54p PST
+2026-11-30,3018,DFW,KDFW,Departures,JZA8812,JZA,E75S,Pierre Elliot Trudeau Intl ( YUL ),12:22p CST,,04:23p EST,JZA8812 | E75S | Pierre Elliot Trudeau Intl ( YUL ) | 12:22p CST |  | 04:23p EST
+2026-11-30,3018,DFW,KDFW,Departures,AAL2712,AAL,B738,St Louis Lambert Intl ( STL ),12:20p CST,,01:37p CST,AAL2712 | B738 | St Louis Lambert Intl ( STL ) | 12:20p CST |  | 01:37p CST
+2026-11-30,3018,DFW,KDFW,Departures,AAL2852,AAL,B738,Newark Liberty Intl ( EWR ),12:19p CST,,04:07p EST,AAL2852 | B738 | Newark Liberty Intl ( EWR ) | 12:19p CST |  | 04:07p EST
+2026-11-30,3018,DFW,KDFW,Departures,AAL3167,AAL,A321,San Antonio Intl ( SAT ),12:18p CST,,12:59p CST,AAL3167 | A321 | San Antonio Intl ( SAT ) | 12:18p CST |  | 12:59p CST
+2026-11-30,3018,DFW,KDFW,Departures,AAL468,AAL,A321,LaGuardia ( LGA ),12:17p CST,,04:09p EST,AAL468 | A321 | LaGuardia ( LGA ) | 12:17p CST |  | 04:09p EST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,AAL326,AAL,B38M,John Wayne ( SNA ),08:11a PST,,12:33p CST,AAL326 | B38M | John Wayne ( SNA ) | 08:11a PST |  | 12:33p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,AAL2904,AAL,A321,San Francisco Int'l ( SFO ),07:53a PST,,12:35p CST,AAL2904 | A321 | San Francisco Int'l ( SFO ) | 07:53a PST |  | 12:35p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,ENY3406,ENY,E170,Gral Mariano Escobedo Intl ( MTY ),11:23a CST,,12:35p CST,ENY3406 | E170 | Gral Mariano Escobedo Intl ( MTY ) | 11:23a CST |  | 12:35p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,AAL1568,AAL,B738,Cincinnati/Northern Kentucky International Airport ( CVG ),11:41a EST,,12:37p CST,AAL1568 | B738 | Cincinnati/Northern Kentucky International Airport ( CVG ) | 11:41a EST |  | 12:37p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,DAL414,DAL,A321,Hartsfield-Jackson Intl ( ATL ),11:42a EST,,12:38p CST,DAL414 | A321 | Hartsfield-Jackson Intl ( ATL ) | 11:42a EST |  | 12:38p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,ENY4012,ENY,E170,Wichita Eisenhower ( ICT ),11:46a CST,,12:38p CST,ENY4012 | E170 | Wichita Eisenhower ( ICT ) | 11:46a CST |  | 12:38p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,AAL2890,AAL,A321,Los Angeles Intl ( LAX ),08:13a PST,,12:39p CST,AAL2890 | A321 | Los Angeles Intl ( LAX ) | 08:13a PST |  | 12:39p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,ENY3715,ENY,E75L,Springfield ( SGF ),11:41a CST,,12:39p CST,ENY3715 | E75L | Springfield ( SGF ) | 11:41a CST |  | 12:39p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,DAL2970,DAL,A320,Minneapolis/St Paul Intl ( MSP ),10:40a CST,,12:40p CST,DAL2970 | A320 | Minneapolis/St Paul Intl ( MSP ) | 10:40a CST |  | 12:40p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,JIA5508,JIA,CRJ7,Baton Rouge Metro ( BTR ),11:38a CST,,12:40p CST,JIA5508 | CRJ7 | Baton Rouge Metro ( BTR ) | 11:38a CST |  | 12:40p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,SKW6244,SKW,CRJ7,Alexandria Intl ( AEX ),11:53a CST,,12:44p CST,SKW6244 | CRJ7 | Alexandria Intl ( AEX ) | 11:53a CST |  | 12:44p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,AAL1912,AAL,A319,Albuquerque Intl Sunport ( ABQ ),10:32a MST,,12:45p CST,AAL1912 | A319 | Albuquerque Intl Sunport ( ABQ ) | 10:32a MST |  | 12:45p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,AAL1534,AAL,A321,Ontario Intl ( ONT ),08:24a PST,,12:47p CST,AAL1534 | A321 | Ontario Intl ( ONT ) | 08:24a PST |  | 12:47p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,DAL856,DAL,B738,LaGuardia ( LGA ),10:21a EST,,12:47p CST,DAL856 | B738 | LaGuardia ( LGA ) | 10:21a EST |  | 12:47p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,AAL2321,AAL,B738,Tampa Intl ( TPA ),11:37a EST,,12:47p CST,AAL2321 | B738 | Tampa Intl ( TPA ) | 11:37a EST |  | 12:47p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,FFT3223,FFT,A20N,Minneapolis/St Paul Intl ( MSP ),10:47a CST,,12:48p CST,FFT3223 | A20N | Minneapolis/St Paul Intl ( MSP ) | 10:47a CST |  | 12:48p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,SKW6279,SKW,CRJ7,William P Hobby ( HOU ),12:01p CST,,12:48p CST,SKW6279 | CRJ7 | William P Hobby ( HOU ) | 12:01p CST |  | 12:48p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,AAL1546,AAL,A319,Albuquerque Intl Sunport ( ABQ ),10:38a MST,,12:49p CST,AAL1546 | A319 | Albuquerque Intl Sunport ( ABQ ) | 10:38a MST |  | 12:49p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,ENY6279,ENY,CRJ7,William P Hobby ( HOU ),11:45a CST,,12:50p CST,ENY6279 | CRJ7 | William P Hobby ( HOU ) | 11:45a CST |  | 12:50p CST
+2026-11-30,3018,DFW,KDFW,En Route/Scheduled to DFW,VTE164,VTE,CRJ2,Cape Girardeau Rgnl ( CGI ),10:30a CST,,12:50p CST,VTE164 | CRJ2 | Cape Girardeau Rgnl ( CGI ) | 10:30a CST |  | 12:50p CST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,N880NT,OTHER,E55P,Baton Rouge Metro ( KBTR ),12:00p CST,,01:05p CST,N880NT | E55P | Baton Rouge Metro ( KBTR ) | 12:00p CST |  | 01:05p CST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,AAL3066,AAL,A319,OKC Will Rogers Intl ( OKC ),12:21p CST,,01:05p CST,AAL3066 | A319 | OKC Will Rogers Intl ( OKC ) | 12:21p CST |  | 01:05p CST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,DAL961,DAL,A321,Hartsfield-Jackson Intl ( ATL ),12:24p CST,,03:17p EST,DAL961 | A321 | Hartsfield-Jackson Intl ( ATL ) | 12:24p CST |  | 03:17p EST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,ENY4095,ENY,E170,Billings Logan Intl ( BIL ),12:28p CST,,01:52p MST,ENY4095 | E170 | Billings Logan Intl ( BIL ) | 12:28p CST |  | 01:52p MST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,ENY3446,ENY,E170,Gen Francisco Javier Mina Intl ( TAM ),12:30p CST,,02:07p CST,ENY3446 | E170 | Gen Francisco Javier Mina Intl ( TAM ) | 12:30p CST |  | 02:07p CST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,ENY4058,ENY,E170,Austin-Bergstrom Intl ( AUS ),12:31p CST,,01:04p CST,ENY4058 | E170 | Austin-Bergstrom Intl ( AUS ) | 12:31p CST |  | 01:04p CST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,LYM3802,LYM,E145,Greenville Mid-Delta ( GLH ),12:31p CST,,01:26p CST,LYM3802 | E145 | Greenville Mid-Delta ( GLH ) | 12:31p CST |  | 01:26p CST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,ENY4041,ENY,E170,Blue Grass ( LEX ),12:31p CST,,03:07p EST,ENY4041 | E170 | Blue Grass ( LEX ) | 12:31p CST |  | 03:07p EST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,JIA5383,JIA,CRJ9,Huntsville Intl ( HSV ),12:32p CST,,01:57p CST,JIA5383 | CRJ9 | Huntsville Intl ( HSV ) | 12:32p CST |  | 01:57p CST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,ENY4030,ENY,E170,Midland Intl Air and Space Port ( MAF ),12:32p CST,,01:25p CST,ENY4030 | E170 | Midland Intl Air and Space Port ( MAF ) | 12:32p CST |  | 01:25p CST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,FFT1270,FFT,A20N,Hartsfield-Jackson Intl ( ATL ),12:33p CST,,03:15p EST,FFT1270 | A20N | Hartsfield-Jackson Intl ( ATL ) | 12:33p CST |  | 03:15p EST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,SKW4949,SKW,CRJ7,Provo Muni ( PVU ),12:33p CST,,01:22p MST,SKW4949 | CRJ7 | Provo Muni ( PVU ) | 12:33p CST |  | 01:22p MST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,AAL2008,AAL,B738,Palm Springs Intl ( PSP ),12:34p CST,,01:29p PST,AAL2008 | B738 | Palm Springs Intl ( PSP ) | 12:34p CST |  | 01:29p PST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,SKW6314,SKW,CRJ7,Lincoln ( LNK ),12:35p CST,,01:49p CST,SKW6314 | CRJ7 | Lincoln ( LNK ) | 12:35p CST |  | 01:49p CST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,ENY3461,ENY,E170,Lubbock Smith Intl ( LBB ),12:35p CST,,01:21p CST,ENY3461 | E170 | Lubbock Smith Intl ( LBB ) | 12:35p CST |  | 01:21p CST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,JIA5090,JIA,CRJ9,Springfield ( SGF ),12:36p CST,,01:43p CST,JIA5090 | CRJ9 | Springfield ( SGF ) | 12:36p CST |  | 01:43p CST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,AAL757,AAL,A321,Seattle-Tacoma Intl ( SEA ),12:36p CST,,02:33p PST,AAL757 | A321 | Seattle-Tacoma Intl ( SEA ) | 12:36p CST |  | 02:33p PST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,AAL411,AAL,B738,Intl Intercontinental De Queretaro ( QRO ),12:39p CST,,02:38p CST,AAL411 | B738 | Intl Intercontinental De Queretaro ( QRO ) | 12:39p CST |  | 02:38p CST
+2026-11-30,3018,DFW,KDFW,Scheduled Departures,AAL364,AAL,A321,Charlotte/Douglas Intl ( CLT ),12:39p CST,,03:53p EST,AAL364 | A321 | Charlotte/Douglas Intl ( CLT ) | 12:39p CST |  | 03:53p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,AAL1917,AAL,B738,OKC Will Rogers Intl ( OKC ),10:38a CST,,01:31p EST,AAL1917 | B738 | OKC Will Rogers Intl ( OKC ) | 10:38a CST |  | 01:31p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,AAL1203,AAL,B738,Buffalo Niagara Intl ( BUF ),11:59a EST,,01:28p EST,AAL1203 | B738 | Buffalo Niagara Intl ( BUF ) | 11:59a EST |  | 01:28p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,PDT5985,PDT,E145,Ferguson Field ( HTS ),12:27p EST,,01:28p EST,PDT5985 | E145 | Ferguson Field ( HTS ) | 12:27p EST |  | 01:28p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,RPA5711,RPA,E75S,John F Kennedy Intl ( JFK ),11:48a EST,,01:27p EST,RPA5711 | E75S | John F Kennedy Intl ( JFK ) | 11:48a EST |  | 01:27p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,AAL2037,AAL,B738,Muhammad Ali Intl ( SDF ),12:14p EST,,01:27p EST,AAL2037 | B738 | Muhammad Ali Intl ( SDF ) | 12:14p EST |  | 01:27p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,AAL2218,AAL,A319,Frederick Douglass/Greater Rochester Intl ( ROC ),11:40a EST,,01:27p EST,AAL2218 | A319 | Frederick Douglass/Greater Rochester Intl ( ROC ) | 11:40a EST |  | 01:27p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,JIA5486,JIA,CRJ9,Greenville/Spartanburg Intl ( GSP ),12:49p EST,,01:27p EST,JIA5486 | CRJ9 | Greenville/Spartanburg Intl ( GSP ) | 12:49p EST |  | 01:27p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,PDT5964,PDT,E145,Augusta Regional ( AGS ),12:56p EST,,01:25p EST,PDT5964 | E145 | Augusta Regional ( AGS ) | 12:56p EST |  | 01:25p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,JIA5241,JIA,CRJ9,Melbourne Orlando Intl ( MLB ),11:51a EST,,01:25p EST,JIA5241 | CRJ9 | Melbourne Orlando Intl ( MLB ) | 11:51a EST |  | 01:25p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,AAL2119,AAL,A320,Milwaukee Mitchell Intl Airport ( MKE ),10:48a CST,,01:23p EST,AAL2119 | A320 | Milwaukee Mitchell Intl Airport ( MKE ) | 10:48a CST |  | 01:23p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,JIA5434,JIA,CRJ9,Lehigh Valley Intl ( ABE ),11:53a EST,,01:23p EST,JIA5434 | CRJ9 | Lehigh Valley Intl ( ABE ) | 11:53a EST |  | 01:23p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,JIA5634,JIA,CRJ9,Frederick W Smith Intl/Memphis ( MEM ),10:58a CST,,01:22p EST,JIA5634 | CRJ9 | Frederick W Smith Intl/Memphis ( MEM ) | 10:58a CST |  | 01:22p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,JIA5422,JIA,CRJ9,John Glenn Columbus Intl Airport ( CMH ),12:18p EST,,01:21p EST,JIA5422 | CRJ9 | John Glenn Columbus Intl Airport ( CMH ) | 12:18p EST |  | 01:21p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,EJA497,EJA,E55P,Cuyahoga County ( KCGF ),12:00p EST,,01:21p EST,EJA497 | E55P | Cuyahoga County ( KCGF ) | 12:00p EST |  | 01:21p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,JIA5191,JIA,CRJ9,Cleveland-Hopkins Intl ( CLE ),12:03p EST,,01:20p EST,JIA5191 | CRJ9 | Cleveland-Hopkins Intl ( CLE ) | 12:03p EST |  | 01:20p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,JIA5389,JIA,CRJ9,South Bend Intl ( SBN ),11:58a EST,,01:19p EST,JIA5389 | CRJ9 | South Bend Intl ( SBN ) | 11:58a EST |  | 01:19p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,JIA5489,JIA,CRJ9,Daytona Beach Intl ( DAB ),12:02p EST,,01:19p EST,JIA5489 | CRJ9 | Daytona Beach Intl ( DAB ) | 12:02p EST |  | 01:19p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,JIA5161,JIA,CRJ9,Northwest Florida Beaches Intl ( ECP ),11:17a CST,,01:18p EST,JIA5161 | CRJ9 | Northwest Florida Beaches Intl ( ECP ) | 11:17a CST |  | 01:18p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,AAL812,AAL,A319,Reagan National ( DCA ),12:06p EST,,01:17p EST,AAL812 | A319 | Reagan National ( DCA ) | 12:06p EST |  | 01:17p EST
+2026-11-30,3018,CLT,KCLT,Arrivals,RPA3450,RPA,E75L,Chicago O'Hare Intl ( ORD ),10:40a CST,,01:17p EST,RPA3450 | E75L | Chicago O'Hare Intl ( ORD ) | 10:40a CST |  | 01:17p EST
+2026-11-30,3018,CLT,KCLT,Departures,PDT5833,PDT,E145,Tallahassee Intl ( TLH ),01:33p EST,,02:43p EST,PDT5833 | E145 | Tallahassee Intl ( TLH ) | 01:33p EST |  | 02:43p EST
+2026-11-30,3018,CLT,KCLT,Departures,AAL3135,AAL,A319,Lester B Pearson Intl ( YYZ ),01:32p EST,,02:59p EST,AAL3135 | A319 | Lester B Pearson Intl ( YYZ ) | 01:32p EST |  | 02:59p EST
+2026-11-30,3018,CLT,KCLT,Departures,AAL1158,AAL,A21N,Los Angeles Intl ( LAX ),01:30p EST,,03:32p PST,AAL1158 | A21N | Los Angeles Intl ( LAX ) | 01:30p EST |  | 03:32p PST
+2026-11-30,3018,CLT,KCLT,Departures,EJA285,EJA,E545,Tampa Intl ( KTPA ),01:29p EST,,02:51p EST,EJA285 | E545 | Tampa Intl ( KTPA ) | 01:29p EST |  | 02:51p EST
+2026-11-30,3018,CLT,KCLT,Departures,PDT5793,PDT,E145,Lynchburg Rgnl ( LYH ),01:28p EST,,02:18p EST,PDT5793 | E145 | Lynchburg Rgnl ( LYH ) | 01:28p EST |  | 02:18p EST
+2026-11-30,3018,CLT,KCLT,Departures,JIA5072,JIA,CRJ9,Richmond Intl ( RIC ),01:28p EST,,02:11p EST,JIA5072 | CRJ9 | Richmond Intl ( RIC ) | 01:28p EST |  | 02:11p EST
+2026-11-30,3018,CLT,KCLT,Departures,JIA5657,JIA,CRJ7,Cincinnati/Northern Kentucky International Airport ( CVG ),01:28p EST,,02:16p EST,JIA5657 | CRJ7 | Cincinnati/Northern Kentucky International Airport ( CVG ) | 01:28p EST |  | 02:16p EST
+2026-11-30,3018,CLT,KCLT,Departures,AAL673,AAL,B738,Chicago O'Hare Intl ( ORD ),01:26p EST,,02:00p CST,AAL673 | B738 | Chicago O'Hare Intl ( ORD ) | 01:26p EST |  | 02:00p CST
+2026-11-30,3018,CLT,KCLT,Departures,PDT5837,PDT,E145,Albert J Ellis ( OAJ ),01:26p EST,,01:58p EST,PDT5837 | E145 | Albert J Ellis ( OAJ ) | 01:26p EST |  | 01:58p EST
+2026-11-30,3018,CLT,KCLT,Departures,AAL373,AAL,A321,Phoenix Sky Harbor Intl ( PHX ),01:25p EST,,03:31p MST,AAL373 | A321 | Phoenix Sky Harbor Intl ( PHX ) | 01:25p EST |  | 03:31p MST
+2026-11-30,3018,CLT,KCLT,Departures,AAL2915,AAL,B738,Tampa Intl ( TPA ),01:24p EST,,02:45p EST,AAL2915 | B738 | Tampa Intl ( TPA ) | 01:24p EST |  | 02:45p EST
+2026-11-30,3018,CLT,KCLT,Departures,PDT5984,PDT,E145,Florence Rgnl ( FLO ),01:23p EST,,01:48p EST,PDT5984 | E145 | Florence Rgnl ( FLO ) | 01:23p EST |  | 01:48p EST
+2026-11-30,3018,CLT,KCLT,Departures,PDT6125,PDT,E145,Columbia Metro ( CAE ),01:22p EST,,01:45p EST,PDT6125 | E145 | Columbia Metro ( CAE ) | 01:22p EST |  | 01:45p EST
+2026-11-30,3018,CLT,KCLT,Departures,PDT6071,PDT,E145,Asheville Rgnl ( AVL ),01:22p EST,,01:43p EST,PDT6071 | E145 | Asheville Rgnl ( AVL ) | 01:22p EST |  | 01:43p EST
+2026-11-30,3018,CLT,KCLT,Departures,JIA5310,JIA,CRJ9,Cincinnati/Northern Kentucky International Airport ( CVG ),01:21p EST,,02:10p EST,JIA5310 | CRJ9 | Cincinnati/Northern Kentucky International Airport ( CVG ) | 01:21p EST |  | 02:10p EST
+2026-11-30,3018,CLT,KCLT,Departures,PDT6096,PDT,E145,Piedmont Triad Intl ( GSO ),01:20p EST,,01:43p EST,PDT6096 | E145 | Piedmont Triad Intl ( GSO ) | 01:20p EST |  | 01:43p EST
+2026-11-30,3018,CLT,KCLT,Departures,PDT6099,PDT,E145,Greenville/Spartanburg Intl ( GSP ),01:20p EST,,01:38p EST,PDT6099 | E145 | Greenville/Spartanburg Intl ( GSP ) | 01:20p EST |  | 01:38p EST
+2026-11-30,3018,CLT,KCLT,Departures,AAL1778,AAL,A321,Cancun Intl ( CUN ),01:18p EST,,03:56p EST,AAL1778 | A321 | Cancun Intl ( CUN ) | 01:18p EST |  | 03:56p EST
+2026-11-30,3018,CLT,KCLT,Departures,ENY3391,ENY,E170,Hilton Head ( HXD ),01:17p EST,,02:01p EST,ENY3391 | E170 | Hilton Head ( HXD ) | 01:17p EST |  | 02:01p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,AAL3235,AAL,B772,Miami Intl ( MIA ),12:08p EST,,01:33p EST,AAL3235 | B772 | Miami Intl ( MIA ) | 12:08p EST |  | 01:33p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,JIA5329,JIA,CRJ9,Myrtle Beach Intl ( MYR ),01:02p EST,,01:33p EST,JIA5329 | CRJ9 | Myrtle Beach Intl ( MYR ) | 01:02p EST |  | 01:33p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,PDT6092,PDT,E145,Fort Wayne Intl ( FWA ),12:24p EST,,01:34p EST,PDT6092 | E145 | Fort Wayne Intl ( FWA ) | 12:24p EST |  | 01:34p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,PDT5875,PDT,E145,Piedmont Triad Intl ( GSO ),01:12p EST,,01:34p EST,PDT5875 | E145 | Piedmont Triad Intl ( GSO ) | 01:12p EST |  | 01:34p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,RPA5630,RPA,E75S,Boston Logan Intl ( BOS ),11:26a EST,,01:35p EST,RPA5630 | E75S | Boston Logan Intl ( BOS ) | 11:26a EST |  | 01:35p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,PDT5962,PDT,E145,Jackson-Medgar Wiley Evers Intl ( JAN ),11:20a CST,,01:35p EST,PDT5962 | E145 | Jackson-Medgar Wiley Evers Intl ( JAN ) | 11:20a CST |  | 01:35p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,AAL1619,AAL,A319,Kansas City Intl ( MCI ),10:56a CST,,01:36p EST,AAL1619 | A319 | Kansas City Intl ( MCI ) | 10:56a CST |  | 01:36p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,AAL2180,AAL,B738,Albany Intl ( ALB ),11:48a EST,,01:37p EST,AAL2180 | B738 | Albany Intl ( ALB ) | 11:48a EST |  | 01:37p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,PDT5995,PDT,E145,Erie Intl/Tom Ridge Fld ( ERI ),12:12p EST,,01:38p EST,PDT5995 | E145 | Erie Intl/Tom Ridge Fld ( ERI ) | 12:12p EST |  | 01:38p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,JIA5356,JIA,CRJ9,General Downing - Peoria Intl ( PIA ),11:15a CST,,01:39p EST,JIA5356 | CRJ9 | General Downing - Peoria Intl ( PIA ) | 11:15a CST |  | 01:39p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,AAL2339,AAL,B738,Syracuse Hancock Intl ( SYR ),11:52a EST,,01:40p EST,AAL2339 | B738 | Syracuse Hancock Intl ( SYR ) | 11:52a EST |  | 01:40p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,JIA5262,JIA,CRJ7,Blue Grass ( LEX ),12:48p EST,,01:41p EST,JIA5262 | CRJ7 | Blue Grass ( LEX ) | 12:48p EST |  | 01:41p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,AAL2248,AAL,A321,Cancun Intl ( CUN ),11:37a EST,,01:41p EST,AAL2248 | A321 | Cancun Intl ( CUN ) | 11:37a EST |  | 01:41p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,JIA5020,JIA,CRJ9,Lester B Pearson Intl ( YYZ ),12:14p EST,,01:42p EST,JIA5020 | CRJ9 | Lester B Pearson Intl ( YYZ ) | 12:14p EST |  | 01:42p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,AAL2776,AAL,B738,Southwest Florida Intl ( RSW ),12:24p EST,,01:43p EST,AAL2776 | B738 | Southwest Florida Intl ( RSW ) | 12:24p EST |  | 01:43p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,AAL1556,AAL,B738,President Donald J Trump Intl ( DJT ),12:23p EST,,01:43p EST,AAL1556 | B738 | President Donald J Trump Intl ( DJT ) | 12:23p EST |  | 01:43p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,PDT6072,PDT,E145,Asheville Rgnl ( AVL ),01:22p EST,,01:45p EST,PDT6072 | E145 | Asheville Rgnl ( AVL ) | 01:22p EST |  | 01:45p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,AAL2688,AAL,B738,Raleigh-Durham Intl ( RDU ),01:20p EST,,01:47p EST,AAL2688 | B738 | Raleigh-Durham Intl ( RDU ) | 01:20p EST |  | 01:47p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,AAL568,AAL,A321,Dallas-Fort Worth Intl ( DFW ),11:02a CST,,01:51p EST,AAL568 | A321 | Dallas-Fort Worth Intl ( DFW ) | 11:02a CST |  | 01:51p EST
+2026-11-30,3018,CLT,KCLT,En Route/Scheduled to CLT,AAL2843,AAL,A320,LaGuardia ( LGA ),12:26p EST,,01:51p EST,AAL2843 | A320 | LaGuardia ( LGA ) | 12:26p EST |  | 01:51p EST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,N1190R,OTHER,HDJT,Gulfport-Biloxi Intl ( KGPT ),01:10p EST,,01:57p CST,N1190R | HDJT | Gulfport-Biloxi Intl ( KGPT ) | 01:10p EST |  | 01:57p CST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,PDT6115,PDT,E145,Jackson-Medgar Wiley Evers Intl ( JAN ),01:29p EST,,02:00p CST,PDT6115 | E145 | Jackson-Medgar Wiley Evers Intl ( JAN ) | 01:29p EST |  | 02:00p CST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,JIA9855,JIA,CRJ9,Intl Intercontinental De Queretaro ( QRO ),01:30p EST,,04:06p CST,JIA9855 | CRJ9 | Intl Intercontinental De Queretaro ( QRO ) | 01:30p EST |  | 04:06p CST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,JIA5676,JIA,CRJ9,Savannah/Hilton Head Intl ( SAV ),01:30p EST,,02:12p EST,JIA5676 | CRJ9 | Savannah/Hilton Head Intl ( SAV ) | 01:30p EST |  | 02:12p EST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,PDT5820,PDT,E145,Roanoke Rgnl ( ROA ),01:30p EST,,01:59p EST,PDT5820 | E145 | Roanoke Rgnl ( ROA ) | 01:30p EST |  | 01:59p EST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,PDT5987,PDT,E145,Gainesville Rgnl ( GNV ),01:31p EST,,02:36p EST,PDT5987 | E145 | Gainesville Rgnl ( GNV ) | 01:31p EST |  | 02:36p EST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,JIA5560,JIA,CRJ9,Charleston Intl/AFB ( CHS ),01:34p EST,,02:25p EST,JIA5560 | CRJ9 | Charleston Intl/AFB ( CHS ) | 01:34p EST |  | 02:25p EST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,JIA5135,JIA,CRJ9,Muhammad Ali Intl ( SDF ),01:36p EST,,02:39p EST,JIA5135 | CRJ9 | Muhammad Ali Intl ( SDF ) | 01:36p EST |  | 02:39p EST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,AAL2110,AAL,A319,Wilmington Intl ( ILM ),01:36p EST,,02:15p EST,AAL2110 | A319 | Wilmington Intl ( ILM ) | 01:36p EST |  | 02:15p EST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,DAL2684,DAL,B712,Detroit Metro Wayne Co ( DTW ),01:38p EST,,02:59p EST,DAL2684 | B712 | Detroit Metro Wayne Co ( DTW ) | 01:38p EST |  | 02:59p EST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,RPA5677,RPA,E75S,LaGuardia ( LGA ),01:38p EST,,02:55p EST,RPA5677 | E75S | LaGuardia ( LGA ) | 01:38p EST |  | 02:55p EST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,AAL1897,AAL,B738,Raleigh-Durham Intl ( RDU ),01:39p EST,,02:08p EST,AAL1897 | B738 | Raleigh-Durham Intl ( RDU ) | 01:39p EST |  | 02:08p EST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,FFT1384,FFT,A21N,Philadelphia Intl ( PHL ),01:40p EST,,02:43p EST,FFT1384 | A21N | Philadelphia Intl ( PHL ) | 01:40p EST |  | 02:43p EST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,AAL820,AAL,B738,Miami Intl ( MIA ),01:40p EST,,03:18p EST,AAL820 | B738 | Miami Intl ( MIA ) | 01:40p EST |  | 03:18p EST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,AAL3141,AAL,A320,Louis Armstrong New Orleans International Airport ( MSY ),01:41p EST,,02:29p CST,AAL3141 | A320 | Louis Armstrong New Orleans International Airport ( MSY ) | 01:41p EST |  | 02:29p CST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,RPA3454,RPA,E75L,Newark Liberty Intl ( EWR ),01:41p EST,,02:53p EST,RPA3454 | E75L | Newark Liberty Intl ( EWR ) | 01:41p EST |  | 02:53p EST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,AAL2735,AAL,A321,Denver Intl ( DEN ),01:42p EST,,02:59p MST,AAL2735 | A321 | Denver Intl ( DEN ) | 01:42p EST |  | 02:59p MST
+2026-11-30,3018,CLT,KCLT,Scheduled Departures,AAL2598,AAL,B738,Syracuse Hancock Intl ( SYR ),01:54p EST,,03:15p EST,AAL2598 | B738 | Syracuse Hancock Intl ( SYR ) | 01:54p EST |  | 03:15p EST
+2026-11-30,3018,SEA,KSEA,Arrivals,SKW3373,SKW,E75L,Roberts Fld/Redmond Muni ( RDM ),09:45a PST,,10:32a PST,SKW3373 | E75L | Roberts Fld/Redmond Muni ( RDM ) | 09:45a PST |  | 10:32a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,QXE2181,QXE,E75L,Spokane Intl ( GEG ),09:45a PST,,10:31a PST,QXE2181 | E75L | Spokane Intl ( GEG ) | 09:45a PST |  | 10:31a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,DAL2530,DAL,BCS3,San Diego Intl ( SAN ),07:41a PST,,10:31a PST,DAL2530 | BCS3 | San Diego Intl ( SAN ) | 07:41a PST |  | 10:31a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,QXE2027,QXE,E75L,Tri-Cities ( PSC ),09:49a PST,,10:30a PST,QXE2027 | E75L | Tri-Cities ( PSC ) | 09:49a PST |  | 10:30a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,SKW3749,SKW,E75L,Lewiston/Nez Perce County ( LWS ),09:26a PST,,10:29a PST,SKW3749 | E75L | Lewiston/Nez Perce County ( LWS ) | 09:26a PST |  | 10:29a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,ASA252,ASA,B739,Cleveland-Hopkins Intl ( CLE ),08:33a EST,,10:29a PST,ASA252 | B739 | Cleveland-Hopkins Intl ( CLE ) | 08:33a EST |  | 10:29a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,DAL699,DAL,A21N,John F Kennedy Intl ( JFK ),07:51a EST,,10:28a PST,DAL699 | A21N | John F Kennedy Intl ( JFK ) | 07:51a EST |  | 10:28a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,ASA281,ASA,B39M,Nashville Intl ( BNA ),07:46a CST,,10:27a PST,ASA281 | B39M | Nashville Intl ( BNA ) | 07:46a CST |  | 10:27a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,ASA332,ASA,B39M,Orlando Intl ( MCO ),07:29a EST,,10:27a PST,ASA332 | B39M | Orlando Intl ( MCO ) | 07:29a EST |  | 10:27a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,ASA326,ASA,B39M,Tampa Intl ( TPA ),07:54a EST,,10:26a PST,ASA326 | B39M | Tampa Intl ( TPA ) | 07:54a EST |  | 10:26a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,ASA370,ASA,B738,Philadelphia Intl ( PHL ),07:42a EST,,10:26a PST,ASA370 | B738 | Philadelphia Intl ( PHL ) | 07:42a EST |  | 10:26a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,QXE2408,QXE,E75L,Portland Intl ( PDX ),09:51a PST,,10:25a PST,QXE2408 | E75L | Portland Intl ( PDX ) | 09:51a PST |  | 10:25a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,ASA254,ASA,B739,Fairbanks Intl ( FAI ),05:54a AKST,,10:24a PST,ASA254 | B739 | Fairbanks Intl ( FAI ) | 05:54a AKST |  | 10:24a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,JAL68,JAL,B789,Narita Intl ( NRT ),06:59p JST,,10:22a PST,JAL68 | B789 | Narita Intl ( NRT ) | 06:59p JST |  | 10:22a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,ASA459,ASA,B739,Boston Logan Intl ( BOS ),07:24a EST,,10:22a PST,ASA459 | B739 | Boston Logan Intl ( BOS ) | 07:24a EST |  | 10:22a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,ASA518,ASA,B739,Cincinnati/Northern Kentucky International Airport ( CVG ),08:36a EST,,10:20a PST,ASA518 | B739 | Cincinnati/Northern Kentucky International Airport ( CVG ) | 08:36a EST |  | 10:20a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,DAL1090,DAL,A21N,Tampa Intl ( TPA ),07:33a EST,,10:20a PST,DAL1090 | A21N | Tampa Intl ( TPA ) | 07:33a EST |  | 10:20a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,SWA1788,SWA,B38M,Denver Intl ( DEN ),08:52a MST,,10:19a PST,SWA1788 | B38M | Denver Intl ( DEN ) | 08:52a MST |  | 10:19a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,SKW3953,SKW,E75L,Portland Intl ( PDX ),09:28a PST,,10:19a PST,SKW3953 | E75L | Portland Intl ( PDX ) | 09:28a PST |  | 10:19a PST
+2026-11-30,3018,SEA,KSEA,Arrivals,ASA645,ASA,B739,Phoenix Sky Harbor Intl ( PHX ),08:17a MST,,10:17a PST,ASA645 | B739 | Phoenix Sky Harbor Intl ( PHX ) | 08:17a MST |  | 10:17a PST
+2026-11-30,3018,SEA,KSEA,Departures,SKW4125,SKW,E75L,Sacramento Intl ( SMF ),10:33a PST,,11:59a PST,SKW4125 | E75L | Sacramento Intl ( SMF ) | 10:33a PST |  | 11:59a PST
+2026-11-30,3018,SEA,KSEA,Departures,DAL2769,DAL,B738,Los Angeles Intl ( LAX ),10:32a PST,,12:37p PST,DAL2769 | B738 | Los Angeles Intl ( LAX ) | 10:32a PST |  | 12:37p PST
+2026-11-30,3018,SEA,KSEA,Departures,JZA8803,JZA,CRJ9,Vancouver Intl ( YVR ),10:31a PST,,11:52a MST,JZA8803 | CRJ9 | Vancouver Intl ( YVR ) | 10:31a PST |  | 11:52a MST
+2026-11-30,3018,SEA,KSEA,Departures,SKW3742,SKW,E75L,Vancouver Intl ( YVR ),10:30a PST,,12:00p MST,SKW3742 | E75L | Vancouver Intl ( YVR ) | 10:30a PST |  | 12:00p MST
+2026-11-30,3018,SEA,KSEA,Departures,ASA568,ASA,B39M,Louis Armstrong New Orleans International Airport ( MSY ),10:29a PST,,04:27p CST,ASA568 | B39M | Louis Armstrong New Orleans International Airport ( MSY ) | 10:29a PST |  | 04:27p CST
+2026-11-30,3018,SEA,KSEA,Departures,QXE2262,QXE,E75L,Vancouver Intl ( YVR ),10:27a PST,,11:57a MST,QXE2262 | E75L | Vancouver Intl ( YVR ) | 10:27a PST |  | 11:57a MST
+2026-11-30,3018,SEA,KSEA,Departures,QXE2405,QXE,E75L,Glacier Park Intl ( GPI ),10:26a PST,,12:22p MST,QXE2405 | E75L | Glacier Park Intl ( GPI ) | 10:26a PST |  | 12:22p MST
+2026-11-30,3018,SEA,KSEA,Departures,ASA740,ASA,B39M,Salt Lake City Intl ( SLC ),10:23a PST,,12:54p MST,ASA740 | B39M | Salt Lake City Intl ( SLC ) | 10:23a PST |  | 12:54p MST
+2026-11-30,3018,SEA,KSEA,Departures,DAL661,DAL,BCS3,John Wayne ( SNA ),10:21a PST,,12:36p PST,DAL661 | BCS3 | John Wayne ( SNA ) | 10:21a PST |  | 12:36p PST
+2026-11-30,3018,SEA,KSEA,Departures,CKK231,CKK,B77L,John F Kennedy Intl ( JFK ),10:19a PST,,05:38p EST,CKK231 | B77L | John F Kennedy Intl ( JFK ) | 10:19a PST |  | 05:38p EST
+2026-11-30,3018,SEA,KSEA,Departures,DAL2533,DAL,BCS3,San Diego Intl ( SAN ),10:17a PST,,12:33p PST,DAL2533 | BCS3 | San Diego Intl ( SAN ) | 10:17a PST |  | 12:33p PST
+2026-11-30,3018,SEA,KSEA,Departures,ASA1642,ASA,B739,Fairbanks Intl ( FAI ),10:13a PST,,12:28p AKST,ASA1642 | B739 | Fairbanks Intl ( FAI ) | 10:13a PST |  | 12:28p AKST
+2026-11-30,3018,SEA,KSEA,Departures,ASA648,ASA,B739,Tucson Intl ( TUS ),10:12a PST,,01:37p MST,ASA648 | B739 | Tucson Intl ( TUS ) | 10:12a PST |  | 01:37p MST
+2026-11-30,3018,SEA,KSEA,Departures,UAL1372,UAL,A320,San Francisco Int'l ( SFO ),10:11a PST,,11:54a PST,UAL1372 | A320 | San Francisco Int'l ( SFO ) | 10:11a PST |  | 11:54a PST
+2026-11-30,3018,SEA,KSEA,Departures,ASA507,ASA,B737,Milwaukee Mitchell Intl Airport ( MKE ),10:10a PST,,03:23p CST,ASA507 | B737 | Milwaukee Mitchell Intl Airport ( MKE ) | 10:10a PST |  | 03:23p CST
+2026-11-30,3018,SEA,KSEA,Departures,SKW3130,SKW,E75L,Gowen Field ( BOI ),10:06a PST,,12:08p MST,SKW3130 | E75L | Gowen Field ( BOI ) | 10:06a PST |  | 12:08p MST
+2026-11-30,3018,SEA,KSEA,Departures,ASA496,ASA,B39M,Los Angeles Intl ( LAX ),10:05a PST,,12:10p PST,ASA496 | B39M | Los Angeles Intl ( LAX ) | 10:05a PST |  | 12:10p PST
+2026-11-30,3018,SEA,KSEA,Departures,DAL1914,DAL,B738,Los Cabos Intl ( SJD ),10:04a PST,,02:39p MST,DAL1914 | B738 | Los Cabos Intl ( SJD ) | 10:04a PST |  | 02:39p MST
+2026-11-30,3018,SEA,KSEA,Departures,SKW4023,SKW,E75L,Portland Intl ( PDX ),10:03a PST,,10:36a PST,SKW4023 | E75L | Portland Intl ( PDX ) | 10:03a PST |  | 10:36a PST
+2026-11-30,3018,SEA,KSEA,Departures,DAL1706,DAL,B739,Detroit Metro Wayne Co ( DTW ),10:02a PST,,04:43p EST,DAL1706 | B739 | Detroit Metro Wayne Co ( DTW ) | 10:02a PST |  | 04:43p EST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,DAL734,DAL,A21N,Detroit Metro Wayne Co ( DTW ),09:17a EST,,10:34a PST,DAL734 | A21N | Detroit Metro Wayne Co ( DTW ) | 09:17a EST |  | 10:34a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,ASA1317,ASA,B738,John Wayne ( SNA ),08:19a PST,,10:34a PST,ASA1317 | B738 | John Wayne ( SNA ) | 08:19a PST |  | 10:34a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,ASA372,ASA,B39M,Miami Intl ( MIA ),07:46a EST,,10:34a PST,ASA372 | B39M | Miami Intl ( MIA ) | 07:46a EST |  | 10:34a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,SKW3830,SKW,E75L,Spokane Intl ( GEG ),09:54a PST,,10:37a PST,SKW3830 | E75L | Spokane Intl ( GEG ) | 09:54a PST |  | 10:37a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,ASA1,ASA,B738,Reagan National ( DCA ),08:23a EST,,10:38a PST,ASA1 | B738 | Reagan National ( DCA ) | 08:23a EST |  | 10:38a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,DAL2374,DAL,BCS3,Phoenix Sky Harbor Intl ( PHX ),08:50a MST,,10:39a PST,DAL2374 | BCS3 | Phoenix Sky Harbor Intl ( PHX ) | 08:50a MST |  | 10:39a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,UAL1330,UAL,B739,Newark Liberty Intl ( EWR ),08:12a EST,,10:41a PST,UAL1330 | B739 | Newark Liberty Intl ( EWR ) | 08:12a EST |  | 10:41a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,DAL853,DAL,BCS3,Anchorage Intl ( ANC ),06:38a AKST,,10:43a PST,DAL853 | BCS3 | Anchorage Intl ( ANC ) | 06:38a AKST |  | 10:43a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,AAL2203,AAL,A21N,Philadelphia Intl ( PHL ),08:20a EST,,10:44a PST,AAL2203 | A21N | Philadelphia Intl ( PHL ) | 08:20a EST |  | 10:44a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,ASA1847,ASA,B39M,Los Angeles Intl ( LAX ),08:33a PST,,10:45a PST,ASA1847 | B39M | Los Angeles Intl ( LAX ) | 08:33a PST |  | 10:45a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,QXE2135,QXE,E75L,Spokane Intl ( GEG ),10:06a PST,,10:46a PST,QXE2135 | E75L | Spokane Intl ( GEG ) | 10:06a PST |  | 10:46a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,ENY4078,ENY,E170,Phoenix Sky Harbor Intl ( PHX ),09:12a MST,,10:47a PST,ENY4078 | E170 | Phoenix Sky Harbor Intl ( PHX ) | 09:12a MST |  | 10:47a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,ASA48,ASA,B738,Anchorage Intl ( ANC ),06:55a AKST,,10:49a PST,ASA48 | B738 | Anchorage Intl ( ANC ) | 06:55a AKST |  | 10:49a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,ASA224,ASA,B738,Austin-Bergstrom Intl ( AUS ),09:02a CST,,10:52a PST,ASA224 | B738 | Austin-Bergstrom Intl ( AUS ) | 09:02a CST |  | 10:52a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,CAL5381,CAL,B77L,Miami Intl ( MIA ),08:24a EST,,10:53a PST,CAL5381 | B77L | Miami Intl ( MIA ) | 08:24a EST |  | 10:53a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,AAL767,AAL,A321,Dallas-Fort Worth Intl ( DFW ),09:15a CST,,10:56a PST,AAL767 | A321 | Dallas-Fort Worth Intl ( DFW ) | 09:15a CST |  | 10:56a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,QXE2218,QXE,E75L,Reno/Tahoe Intl ( RNO ),09:33a PST,,10:58a PST,QXE2218 | E75L | Reno/Tahoe Intl ( RNO ) | 09:33a PST |  | 10:58a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,SKW3781,SKW,E75L,Rogue Valley Intl ( MFR ),10:08a PST,,11:00a PST,SKW3781 | E75L | Rogue Valley Intl ( MFR ) | 10:08a PST |  | 11:00a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,QXE2347,QXE,E75L,Gowen Field ( BOI ),10:59a MST,,11:01a PST,QXE2347 | E75L | Gowen Field ( BOI ) | 10:59a MST |  | 11:01a PST
+2026-11-30,3018,SEA,KSEA,En Route/Scheduled to SEA,SKW3115,SKW,E75L,Bozeman Yellowstone Intl ( BZN ),10:45a MST,,11:06a PST,SKW3115 | E75L | Bozeman Yellowstone Intl ( BZN ) | 10:45a MST |  | 11:06a PST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,ASA1329,ASA,B739,Los Cabos Intl ( SJD ),10:18a PST,,02:51p MST,ASA1329 | B739 | Los Cabos Intl ( SJD ) | 10:18a PST |  | 02:51p MST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,ASA293,ASA,B39M,Newark Liberty Intl ( EWR ),10:24a PST,,06:04p EST,ASA293 | B39M | Newark Liberty Intl ( EWR ) | 10:24a PST |  | 06:04p EST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,ASA245,ASA,B39M,Kahului ( OGG ),10:24a PST,,02:12p HST,ASA245 | B39M | Kahului ( OGG ) | 10:24a PST |  | 02:12p HST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,FFT2276,FFT,A21N,Ontario Intl ( ONT ),10:28a PST,,12:39p PST,FFT2276 | A21N | Ontario Intl ( ONT ) | 10:28a PST |  | 12:39p PST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,ASA1570,ASA,B39M,Los Angeles Intl ( LAX ),10:32a PST,,12:57p PST,ASA1570 | B39M | Los Angeles Intl ( LAX ) | 10:32a PST |  | 12:57p PST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,QXE2117,QXE,E75L,Wichita Eisenhower ( ICT ),10:33a PST,,03:36p CST,QXE2117 | E75L | Wichita Eisenhower ( ICT ) | 10:33a PST |  | 03:36p CST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,ASA535,ASA,B39M,Denver Intl ( DEN ),10:33a PST,,01:35p MST,ASA535 | B39M | Denver Intl ( DEN ) | 10:33a PST |  | 01:35p MST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,ASA550,ASA,B39M,Ellison Onizuka Kona Intl At Keahole ( KOA ),10:34a PST,,02:39p HST,ASA550 | B39M | Ellison Onizuka Kona Intl At Keahole ( KOA ) | 10:34a PST |  | 02:39p HST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,ASA712,ASA,B39M,Hollywood Burbank Airport ( BUR ),10:37a PST,,12:45p PST,ASA712 | B39M | Hollywood Burbank Airport ( BUR ) | 10:37a PST |  | 12:45p PST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,AAL1174,AAL,A21N,Philadelphia Intl ( PHL ),10:38a PST,,06:18p EST,AAL1174 | A21N | Philadelphia Intl ( PHL ) | 10:38a PST |  | 06:18p EST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,AAL707,AAL,A321,Dallas-Fort Worth Intl ( DFW ),10:43a PST,,04:10p CST,AAL707 | A321 | Dallas-Fort Worth Intl ( DFW ) | 10:43a PST |  | 04:10p CST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,DAL637,DAL,BCS3,Chicago O'Hare Intl ( ORD ),10:44a PST,,04:38p CST,DAL637 | BCS3 | Chicago O'Hare Intl ( ORD ) | 10:44a PST |  | 04:38p CST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,ASA403,ASA,B39M,Anchorage Intl ( ANC ),10:48a PST,,12:59p AKST,ASA403 | B39M | Anchorage Intl ( ANC ) | 10:48a PST |  | 12:59p AKST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,CPA833,CPA,A359,Hong Kong Intl ( HKG ),10:52a PST,,05:03p HKT,CPA833 | A359 | Hong Kong Intl ( HKG ) | 10:52a PST |  | 05:03p HKT
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,ASA313,ASA,B739,Detroit Metro Wayne Co ( DTW ),10:52a PST,,05:37p EST,ASA313 | B739 | Detroit Metro Wayne Co ( DTW ) | 10:52a PST |  | 05:37p EST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,DAL922,DAL,BCS3,Anchorage Intl ( ANC ),10:54a PST,,01:15p AKST,DAL922 | BCS3 | Anchorage Intl ( ANC ) | 10:54a PST |  | 01:15p AKST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,AAL2112,AAL,B738,Chicago O'Hare Intl ( ORD ),10:54a PST,,04:34p CST,AAL2112 | B738 | Chicago O'Hare Intl ( ORD ) | 10:54a PST |  | 04:34p CST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,SKW3992,SKW,E75L,Tri-Cities ( PSC ),10:57a PST,,11:29a PST,SKW3992 | E75L | Tri-Cities ( PSC ) | 10:57a PST |  | 11:29a PST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,DAL2905,DAL,B738,Harry Reid Intl ( LAS ),10:58a PST,,01:00p PST,DAL2905 | B738 | Harry Reid Intl ( LAS ) | 10:58a PST |  | 01:00p PST
+2026-11-30,3018,SEA,KSEA,Scheduled Departures,ASA92,ASA,B739,Harry Reid Intl ( LAS ),10:58a PST,,01:10p PST,ASA92 | B739 | Harry Reid Intl ( LAS ) | 10:58a PST |  | 01:10p PST
+2026-11-30,3018,MIA,KMIA,Arrivals,AAL1283,AAL,B738,Philadelphia Intl ( PHL ),10:59a EST,,01:33p EST,AAL1283 | B738 | Philadelphia Intl ( PHL ) | 10:59a EST |  | 01:33p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,AAL69,AAL,B772,Adolfo Suarez Madrid-Barajas ( MAD ),10:16a CET,,01:30p EST,AAL69 | B772 | Adolfo Suarez Madrid-Barajas ( MAD ) | 10:16a CET |  | 01:30p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,VOI790,VOI,A321,Benito Juarez Intl ( MEX ),09:54a CST,,01:28p EST,VOI790 | A321 | Benito Juarez Intl ( MEX ) | 09:54a CST |  | 01:28p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,AAL3105,AAL,A321,Austin-Bergstrom Intl ( AUS ),10:08a CST,,01:25p EST,AAL3105 | A321 | Austin-Bergstrom Intl ( AUS ) | 10:08a CST |  | 01:25p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,AJT710,AJT,B763,Tocumen Intl ( PTY ),10:56a EST,,01:22p EST,AJT710 | B763 | Tocumen Intl ( PTY ) | 10:56a EST |  | 01:22p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,AAL1033,AAL,B38M,Harry Reid Intl ( LAS ),06:08a PST,,01:20p EST,AAL1033 | B38M | Harry Reid Intl ( LAS ) | 06:08a PST |  | 01:20p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,ENY3699,ENY,E170,North Eleuthera ( ELH ),12:18p EST,,01:19p EST,ENY3699 | E170 | North Eleuthera ( ELH ) | 12:18p EST |  | 01:19p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,VIV730,VIV,A20N,Gral Mariano Escobedo Intl ( MTY ),09:29a CST,,01:13p EST,VIV730 | A20N | Gral Mariano Escobedo Intl ( MTY ) | 09:29a CST |  | 01:13p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,DAL793,DAL,A321,Minneapolis/St Paul Intl ( MSP ),08:54a CST,,01:11p EST,DAL793 | A321 | Minneapolis/St Paul Intl ( MSP ) | 08:54a CST |  | 01:11p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,AAL1102,AAL,B738,Cancun Intl ( CUN ),11:50a EST,,01:10p EST,AAL1102 | B738 | Cancun Intl ( CUN ) | 11:50a EST |  | 01:10p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,AAL3287,AAL,B738,Houston Bush Int'ctl ( IAH ),10:06a CST,,01:10p EST,AAL3287 | B738 | Houston Bush Int'ctl ( IAH ) | 10:06a CST |  | 01:10p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,AAL3038,AAL,B738,Orlando Intl ( MCO ),12:23p EST,,01:09p EST,AAL3038 | B738 | Orlando Intl ( MCO ) | 12:23p EST |  | 01:09p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,AAL305,AAL,A321,Dallas-Fort Worth Intl ( DFW ),09:37a CST,,01:08p EST,AAL305 | A321 | Dallas-Fort Worth Intl ( DFW ) | 09:37a CST |  | 01:08p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,AAL1197,AAL,B738,Lynden Pindling Intl ( NAS ),12:17p EST,,01:07p EST,AAL1197 | B738 | Lynden Pindling Intl ( NAS ) | 12:17p EST |  | 01:07p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,FFT1462,FFT,A20N,Houston Bush Int'ctl ( IAH ),09:44a CST,,01:05p EST,FFT1462 | A20N | Houston Bush Int'ctl ( IAH ) | 09:44a CST |  | 01:05p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,AAL1892,AAL,B38M,Philadelphia Intl ( PHL ),10:23a EST,,01:04p EST,AAL1892 | B38M | Philadelphia Intl ( PHL ) | 10:23a EST |  | 01:04p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,TAI396,TAI,A320,Augusto C. Sandino Intl ( MGA ),09:50a CST,,01:04p EST,TAI396 | A320 | Augusto C. Sandino Intl ( MGA ) | 09:50a CST |  | 01:04p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,AAL1893,AAL,A321,Luis Munoz Marin Intl ( SJU ),11:45a AST,,01:02p EST,AAL1893 | A321 | Luis Munoz Marin Intl ( SJU ) | 11:45a AST |  | 01:02p EST
+2026-11-30,3018,MIA,KMIA,Arrivals,ENY4153,ENY,E170,Birmingham-Shuttlesworth Intl ( BHM ),10:21a CST,,01:00p EST,ENY4153 | E170 | Birmingham-Shuttlesworth Intl ( BHM ) | 10:21a CST |  | 01:00p EST
+2026-11-30,3018,MIA,KMIA,Departures,N703QS,OTHER,CL35,North Eleuthera ( ELH / MYEH ),01:28p EST,,02:04p EST,N703QS | CL35 | North Eleuthera ( ELH / MYEH ) | 01:28p EST |  | 02:04p EST
+2026-11-30,3018,MIA,KMIA,Departures,AAL1774,AAL,B38M,La Aurora Intl ( GUA ),01:28p EST,,02:48p CST,AAL1774 | B38M | La Aurora Intl ( GUA ) | 01:28p EST |  | 02:48p CST
+2026-11-30,3018,MIA,KMIA,Departures,AVA127,AVA,A20N,El Dorado Intl ( BOG ),01:25p EST,,04:39p -05,AVA127 | A20N | El Dorado Intl ( BOG ) | 01:25p EST |  | 04:39p -05
+2026-11-30,3018,MIA,KMIA,Departures,ROU1645,ROU,A321,Lester B Pearson Intl ( YYZ ),01:24p EST,,04:02p EST,ROU1645 | A321 | Lester B Pearson Intl ( YYZ ) | 01:24p EST |  | 04:02p EST
+2026-11-30,3018,MIA,KMIA,Departures,AAL2757,AAL,B738,Chicago O'Hare Intl ( ORD ),01:23p EST,,03:16p CST,AAL2757 | B738 | Chicago O'Hare Intl ( ORD ) | 01:23p EST |  | 03:16p CST
+2026-11-30,3018,MIA,KMIA,Departures,GTI8715,GTI,B744,Muhammad Ali Intl ( SDF ),01:19p EST,,03:10p EST,GTI8715 | B744 | Muhammad Ali Intl ( SDF ) | 01:19p EST |  | 03:10p EST
+2026-11-30,3018,MIA,KMIA,Departures,AAL2173,AAL,B738,Rafael Nunez ( CTG ),01:17p EST,,03:35p -05,AAL2173 | B738 | Rafael Nunez ( CTG ) | 01:17p EST |  | 03:35p -05
+2026-11-30,3018,MIA,KMIA,Departures,ENY3530,ENY,E170,Cozumel Intl ( CZM ),01:16p EST,,02:42p EST,ENY3530 | E170 | Cozumel Intl ( CZM ) | 01:16p EST |  | 02:42p EST
+2026-11-30,3018,MIA,KMIA,Departures,DAL1510,DAL,A321,Hartsfield-Jackson Intl ( ATL ),01:15p EST,,02:34p EST,DAL1510 | A321 | Hartsfield-Jackson Intl ( ATL ) | 01:15p EST |  | 02:34p EST
+2026-11-30,3018,MIA,KMIA,Departures,ENY3668,ENY,E170,Terrance B. Lettsome Intl. ( EIS ),01:13p EST,,04:33p AST,ENY3668 | E170 | Terrance B. Lettsome Intl. ( EIS ) | 01:13p EST |  | 04:33p AST
+2026-11-30,3018,MIA,KMIA,Departures,EJA892,EJA,C700,Naples Muni ( KAPF ),01:12p EST,,01:40p EST,EJA892 | C700 | Naples Muni ( KAPF ) | 01:12p EST |  | 01:40p EST
+2026-11-30,3018,MIA,KMIA,Departures,AAL2515,AAL,B38M,Lynden Pindling Intl ( NAS ),01:11p EST,,01:41p EST,AAL2515 | B38M | Lynden Pindling Intl ( NAS ) | 01:11p EST |  | 01:41p EST
+2026-11-30,3018,MIA,KMIA,Departures,AAL2132,AAL,A319,Merida Intl ( MID ),01:10p EST,,01:54p CST,AAL2132 | A319 | Merida Intl ( MID ) | 01:10p EST |  | 01:54p CST
+2026-11-30,3018,MIA,KMIA,Departures,CMP481,CMP,B39M,Tocumen Intl ( PTY ),01:09p EST,,03:43p EST,CMP481 | B39M | Tocumen Intl ( PTY ) | 01:09p EST |  | 03:43p EST
+2026-11-30,3018,MIA,KMIA,Departures,AAL1028,AAL,A321,Oranjestad Reina Beatrix Intl ( AUA ),01:08p EST,,04:29p AST,AAL1028 | A321 | Oranjestad Reina Beatrix Intl ( AUA ) | 01:08p EST |  | 04:29p AST
+2026-11-30,3018,MIA,KMIA,Departures,UAL470,UAL,B739,Houston Bush Int'ctl ( IAH ),01:06p EST,,02:25p CST,UAL470 | B739 | Houston Bush Int'ctl ( IAH ) | 01:06p EST |  | 02:25p CST
+2026-11-30,3018,MIA,KMIA,Departures,ABX3100,ABX,B763,Cincinnati/Northern Kentucky International Airport ( CVG ),01:03p EST,,03:06p EST,ABX3100 | B763 | Cincinnati/Northern Kentucky International Airport ( CVG ) | 01:03p EST |  | 03:06p EST
+2026-11-30,3018,MIA,KMIA,Departures,AAL349,AAL,A319,Ramon Villeda Morales Intl ( SAP ),01:02p EST,,02:08p CST,AAL349 | A319 | Ramon Villeda Morales Intl ( SAP ) | 01:02p EST |  | 02:08p CST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,FFT3026,FFT,A20N,Cleveland-Hopkins Intl ( CLE ),11:01a EST,,01:34p EST,FFT3026 | A20N | Cleveland-Hopkins Intl ( CLE ) | 11:01a EST |  | 01:34p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,AAL2290,AAL,B738,Charlotte/Douglas Intl ( CLT ),11:53a EST,,01:34p EST,AAL2290 | B738 | Charlotte/Douglas Intl ( CLT ) | 11:53a EST |  | 01:34p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,ENY3365,ENY,E170,Grand Bahama Intl ( FPO ),01:11p EST,,01:36p EST,ENY3365 | E170 | Grand Bahama Intl ( FPO ) | 01:11p EST |  | 01:36p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,ENY4108,ENY,E170,South Bimini ( BIM ),01:15p EST,,01:37p EST,ENY4108 | E170 | South Bimini ( BIM ) | 01:15p EST |  | 01:37p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,VJA546,VJA,CL30,Lic Adolfo L Mateos Intl ( TLC / MMTO ),10:07a CST,,01:37p EST,VJA546 | CL30 | Lic Adolfo L Mateos Intl ( TLC / MMTO ) | 10:07a CST |  | 01:37p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,EJM305,EJM,C680,Philadelphia Intl ( KPHL ),11:07a EST,,01:42p EST,EJM305 | C680 | Philadelphia Intl ( KPHL ) | 11:07a EST |  | 01:42p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,POE543,POE,E295,Lester B Pearson Intl ( YYZ ),11:01a EST,,01:44p EST,POE543 | E295 | Lester B Pearson Intl ( YYZ ) | 11:01a EST |  | 01:44p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,SWA202,SWA,B737,William P Hobby ( HOU ),10:40a CST,,01:44p EST,SWA202 | B737 | William P Hobby ( HOU ) | 10:40a CST |  | 01:44p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,AAL909,AAL,A319,Louis Armstrong New Orleans International Airport ( MSY ),11:19a CST,,01:45p EST,AAL909 | A319 | Louis Armstrong New Orleans International Airport ( MSY ) | 11:19a CST |  | 01:45p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,AAL2706,AAL,A319,Jose Marti Intl ( HAV ),02:04p CDT,,01:45p EST,AAL2706 | A319 | Jose Marti Intl ( HAV ) | 02:04p CDT |  | 01:45p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,AAL2113,AAL,A21N,LaGuardia ( LGA ),11:14a EST,,01:48p EST,AAL2113 | A21N | LaGuardia ( LGA ) | 11:14a EST |  | 01:48p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,CMP334,CMP,B38M,Tocumen Intl ( PTY ),11:28a EST,,01:49p EST,CMP334 | B38M | Tocumen Intl ( PTY ) | 11:28a EST |  | 01:49p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,LPE2990,LPE,A320,Jorge Chavez Intl ( LIM ),08:39a -05,,01:56p EST,LPE2990 | A320 | Jorge Chavez Intl ( LIM ) | 08:39a -05 |  | 01:56p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,SWA4888,SWA,B737,St Louis Lambert Intl ( STL ),10:25a CST,,01:57p EST,SWA4888 | B737 | St Louis Lambert Intl ( STL ) | 10:25a CST |  | 01:57p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,DAL1538,DAL,B739,LaGuardia ( LGA ),11:23a EST,,01:58p EST,DAL1538 | B739 | LaGuardia ( LGA ) | 11:23a EST |  | 01:58p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,DAL1514,DAL,B738,John F Kennedy Intl ( JFK ),11:29a EST,,02:01p EST,DAL1514 | B738 | John F Kennedy Intl ( JFK ) | 11:29a EST |  | 02:01p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,UPS353,UPS,B763,La Aurora Intl ( GUA ),11:00a CST,,02:02p EST,UPS353 | B763 | La Aurora Intl ( GUA ) | 11:00a CST |  | 02:02p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,ENY3659,ENY,E170,St Louis Lambert Intl ( STL ),10:44a CST,,02:04p EST,ENY3659 | E170 | St Louis Lambert Intl ( STL ) | 10:44a CST |  | 02:04p EST
+2026-11-30,3018,MIA,KMIA,En Route/Scheduled to MIA,ENY4007,ENY,E170,Ian Fleming Intl ( OCJ ),12:41p EST,,02:04p EST,ENY4007 | E170 | Ian Fleming Intl ( OCJ ) | 12:41p EST |  | 02:04p EST
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,CSQ345,CSQ,SF34,Providenciales Intl ( PLS ),12:25p EST,,02:05p EST,CSQ345 | SF34 | Providenciales Intl ( PLS ) | 12:25p EST |  | 02:05p EST
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,AVA605,AVA,A20N,Alajuela/Juan Santamaria Intl ( SJO ),12:30p EST,,01:57p CST,AVA605 | A20N | Alajuela/Juan Santamaria Intl ( SJO ) | 12:30p EST |  | 01:57p CST
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,AVA397,AVA,A20N,Augusto C. Sandino Intl ( MGA ),12:55p EST,,02:11p CST,AVA397 | A20N | Augusto C. Sandino Intl ( MGA ) | 12:55p EST |  | 02:11p CST
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,TPA4085,TPA,A332,Silvio Pettirossi Intl ( ASU ),12:59p EST,,10:34p -03,TPA4085 | A332 | Silvio Pettirossi Intl ( ASU ) | 12:59p EST |  | 10:34p -03
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,N703QS,OTHER,CL35,Lynden Pindling Intl ( NAS / MYNN ),01:12p EST,,01:43p EST,N703QS | CL35 | Lynden Pindling Intl ( NAS / MYNN ) | 01:12p EST |  | 01:43p EST
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,BBQ512,BBQ,B734,Abel Santamaria Intl ( SNU / MUSC ),01:29p EST,,03:12p CDT,BBQ512 | B734 | Abel Santamaria Intl ( SNU / MUSC ) | 01:29p EST |  | 03:12p CDT
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,SWA3077,SWA,B38M,Denver Intl ( DEN ),01:34p EST,,03:25p MST,SWA3077 | B38M | Denver Intl ( DEN ) | 01:34p EST |  | 03:25p MST
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,AAL862,AAL,B738,Cibao Intl ( STI ),01:37p EST,,04:21p AST,AAL862 | B738 | Cibao Intl ( STI ) | 01:37p EST |  | 04:21p AST
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,COS8729,COS,B738,Albuquerque Intl Sunport ( KABQ ),01:40p EST,,03:30p MST,COS8729 | B738 | Albuquerque Intl Sunport ( KABQ ) | 01:40p EST |  | 03:30p MST
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,BBQ2201,BBQ,B734,Jose Marti Intl ( HAV / MUHA ),01:40p EST,,03:39p CDT,BBQ2201 | B734 | Jose Marti Intl ( HAV / MUHA ) | 01:40p EST |  | 03:39p CDT
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,LAE2525,LAE,B763,Guarulhos - Gov.a.f.montoro Intl ( GRU ),01:40p EST,,11:44p -03,LAE2525 | B763 | Guarulhos - Gov.a.f.montoro Intl ( GRU ) | 01:40p EST |  | 11:44p -03
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,DAL1468,DAL,B739,Detroit Metro Wayne Co ( DTW ),01:43p EST,,04:24p EST,DAL1468 | B739 | Detroit Metro Wayne Co ( DTW ) | 01:43p EST |  | 04:24p EST
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,AAL1769,AAL,B738,Norman Manley Intl ( KIN ),01:47p EST,,03:19p EST,AAL1769 | B738 | Norman Manley Intl ( KIN ) | 01:47p EST |  | 03:19p EST
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,AAL310,AAL,B738,Alajuela/Juan Santamaria Intl ( SJO ),01:48p EST,,03:24p CST,AAL310 | B738 | Alajuela/Juan Santamaria Intl ( SJO ) | 01:48p EST |  | 03:24p CST
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,ACA1207,ACA,BCS3,Pierre Elliot Trudeau Intl ( YUL ),01:48p EST,,04:48p EST,ACA1207 | BCS3 | Pierre Elliot Trudeau Intl ( YUL ) | 01:48p EST |  | 04:48p EST
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,AMX423,AMX,B39M,Benito Juarez Intl ( MEX ),01:53p EST,,04:01p CST,AMX423 | B39M | Benito Juarez Intl ( MEX ) | 01:53p EST |  | 04:01p CST
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,LCO1711,LCO,B763,Viracopos Intl ( VCP ),01:55p EST,,11:54p -03,LCO1711 | B763 | Viracopos Intl ( VCP ) | 01:55p EST |  | 11:54p -03
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,GTI8035,GTI,B748,Guarulhos - Gov.a.f.montoro Intl ( GRU ),01:55p EST,,11:22p -03,GTI8035 | B748 | Guarulhos - Gov.a.f.montoro Intl ( GRU ) | 01:55p EST |  | 11:22p -03
+2026-11-30,3018,MIA,KMIA,Scheduled Departures,DWI2101,DWI,B38M,Jose Francisco Pena Gomez Intl ( SDQ ),01:56p EST,,04:56p AST,DWI2101 | B38M | Jose Francisco Pena Gomez Intl ( SDQ ) | 01:56p EST |  | 04:56p AST
