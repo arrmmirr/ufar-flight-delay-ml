@@ -23,7 +23,7 @@ st.caption(
 col1, col2 = st.columns(2)
 with col1:
     hub_iata = st.selectbox("Hub Airport (IATA)", options=list(airports_df.index), index=0)
-    airline_code = st.selectbox("Airline ICAO Prefix", ["DAL", "UAL", "AAL", "JBU", "SWA", "EDV", "RPA", "BAW", "OTHER"])
+    airline_code = st.selectbox("Airline ICAO Prefix", ["AAL", "DAL", "UAL", "SWA", "JBU", "ASA", "SKW", "ENY", "EDV", "RPA", "NKS", "FFT", "BAW", "OTHER"])
     aircraft_type = st.selectbox("Aircraft Type", ["A21N", "B738", "CRJ9", "E75L", "A320", "B772", "BCS3", "OTHER"])
     board_type = st.selectbox("Flight Board Category", ["Arrivals", "Departures", "En Route/Scheduled", "Scheduled Departures"])
 
