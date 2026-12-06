@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arrmmirr/ufar-flight-delay-ml/blob/main/notebooks/03_colab_one_click_demo.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1KR5E5qmnkSyqXpYtvjKjDLgPozYirQVb)
 
 # ✈️ US Hub Flight Delay & Slow-Block Risk Predictor
 
