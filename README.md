@@ -1,20 +1,70 @@
-# US Hub Flight Delay Risk Prediction Pipeline
+# ✈️ US Hub Flight Delay & Slow-Block Risk Predictor
 
-End-to-end machine learning pipeline that scrapes live flight boards, hourly aviation METAR weather, and airport infrastructure metadata across 12 major US hubs (`JFK`, `ORD`, `DEN`, `ATL`, `LAX`, `SFO`, `EWR`, `BOS`, `DFW`, `CLT`, `SEA`, `MIA`) to predict flight delay / slow-block risk.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://flightdelayml.streamlit.app/)
 
-## Data Sources
-1. **FlightAware Live & Scheduled Airport Boards** (`flightaware.com/live/airport/{ICAO}`) — real-time arrivals, departures, en-route, and scheduled flights (`1,527` records across 12 hubs).
-2. **NOAA AviationWeather METAR Feed** (`aviationweather.gov/api/data/metar`) — hourly wind speed, gusts, temperature, dewpoint, and active precipitation flags joined by `(hub_icao, obs_day_hour)`.
-3. **Wikipedia Airport Infrastructure Infoboxes** — airport elevation (ft) and active runway count.
+An end-to-end machine learning pipeline that collects live aviation, meteorological, and airport infrastructure data across **12 major US airport hubs** to predict flight delay and slow-block risk in real time.
 
-## Model Benchmark Results (1,527 Flights, Stratified 80/20 Split)
-- **Winner:** Random Forest (`n_estimators=200, max_depth=8, min_samples_leaf=2, class_weight="balanced"`)
-- **CV ROC-AUC:** `0.6453` | **Test ROC-AUC:** `0.6610` | **Test PR-AUC:** `0.1764`
-- **Calibrated Alert Threshold (`0.5574`):** `83%` Test Accuracy, `0.26` Delayed F1 (`0.20` Precision / `0.36` Recall on `n=25` delayed test flights).
+🔗 **Live Interactive Web App:** [https://flightdelayml.streamlit.app/](https://flightdelayml.streamlit.app/)
 
-## Project Structure
-- `scripts/collect_data.py` — Append-safe multi-source data collector across 12 US hubs.
-- `notebooks/01_scraping_and_eda.ipynb` — Hourly weather merge, block-duration target engineering, and 4-panel EDA (`reports/figures/eda_summary.png`).
-- `notebooks/02_model_training_and_evaluation.ipynb` — Leak-free `ColumnTransformer` preprocessing, 5-fold stratified `GridSearchCV` across 5 classifiers, and CV threshold calibration (`reports/figures/model_comparison.png`).
-- `app.py` — Interactive Streamlit web interface for real-time delay risk inference.
-- `models/best_flight_delay_model.joblib` — Serialized winning Random Forest bundle with calibrated probability threshold.
+---
+
+## 📌 Project Overview
+
+Flight delays arise from the interaction between hub congestion, schedule timing, airline operations, and local weather conditions. Rather than relying on static pre-cleaned CSVs, this project implements a complete engineering lifecycle:
+
+1. **Multi-Source Data Ingestion (`scripts/collect_data.py`):** Automated, deduplicated web scraping combining three independent public sources across multiple collection waves:
+   * **FlightAware:** Live arrival, departure, en-route, and scheduled flight boards across 12 US hubs (`JFK`, `ORD`, `DEN`, `ATL`, `LAX`, `SFO`, `EWR`, `BOS`, `IAH`, `SEA`, `PHX`, `MIA`).
+   * **NOAA Aviation Weather (METAR):** Hourly surface observations (temperature, dewpoint, sustained wind speed, wind gusts, and active precipitation).
+   * **Wikipedia:** Physical airport infrastructure specifications (field elevation and runway counts).
+2. **Leak-Free Feature Engineering & EDA (`notebooks/01_scraping_and_eda.ipynb`):** Aligns each flight with its exact hourly weather observation, computes thermodynamic dewpoint spreads (`temp - dewpoint`), and constructs the binary disruption target (`is_delayed`).
+3. **Model Benchmarking & Threshold Calibration (`notebooks/02_model_training_and_evaluation.ipynb`):** Evaluates five classification algorithms using 5-fold stratified cross-validation and tunes the probability alert cutoff to handle minority-class delay imbalance.
+4. **Cloud Deployment (`app.py`):** Serves the trained `scikit-learn` preprocessing and Random Forest pipeline (`models/best_flight_delay_model.joblib`) through an interactive Streamlit interface.
+
+---
+
+## 📊 Dataset & Exploratory Analysis
+
+* **Total Unique Flights:** `4,350` deduplicated records across 12 major US hubs
+* **Hourly Weather Observations:** `589` matched METAR reports
+* **Key Engineered Features:** Hub elevation, runway count, local departure hour, international route flag, flight board category, sustained wind speed, wind gusts, temperature–dewpoint spread, and active precipitation
+
+![Exploratory Data Analysis Summary](reports/eda_summary.png)
+
+---
+
+## 🏆 Model Benchmarks & Calibration
+
+Five distinct classifier families were trained and evaluated on a stratified holdout test split:
+
+| Model | Test ROC-AUC | Notes |
+| :--- | :---: | :--- |
+| **Random Forest (Selected)** | **0.698** | Best generalization across mixed categorical hubs and weather features |
+| Gradient Boosting | — | Competitive tree ensemble baseline |
+| RBF SVM | — | Kernel margin classifier on scaled/encoded features |
+| L2 Logistic Regression | — | Linear baseline |
+| Decision Tree | — | Interpretable single-tree baseline |
+
+* **Calibrated Alert Threshold:** `0.571` (tuned to flag elevated disruption risk rather than relying on an uncalibrated `0.50` default cutoff).
+
+![Model Comparison](reports/model_comparison.png)
+
+---
+
+## 🗂️ Repository Structure
+
+```text
+ufar-flight-delay-ml/
+├── app.py                                      # Interactive Streamlit web application
+├── requirements.txt                            # Python dependencies for local & cloud deployment
+├── scripts/
+│   └── collect_data.py                         # Append-safe multi-source web scraper
+├── notebooks/
+│   ├── 01_scraping_and_eda.ipynb               # Hourly weather join, feature engineering & EDA
+│   └── 02_model_training_and_evaluation.ipynb  # 5-model benchmarking, tuning & serialization
+├── data/
+│   └── master_flight_dataset.csv               # Cleaned 4,350-row modeling dataset
+├── models/
+│   └── best_flight_delay_model.joblib          # Serialized preprocessing + Random Forest pipeline
+└── reports/
+    ├── eda_summary.png                         # 4-panel exploratory analysis visualization
+    └── model_comparison.png                    # Classifier ROC-AUC & performance comparison
