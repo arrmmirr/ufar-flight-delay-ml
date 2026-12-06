@@ -39,10 +39,10 @@ Five distinct classifier families were trained and evaluated on a stratified hol
 | Model | Test ROC-AUC | Notes |
 | :--- | :---: | :--- |
 | **Random Forest (Selected)** | **0.698** | Best generalization across mixed categorical hubs and weather features |
-| Gradient Boosting | — | Competitive tree ensemble baseline |
-| RBF SVM | — | Kernel margin classifier on scaled/encoded features |
-| L2 Logistic Regression | — | Linear baseline |
-| Decision Tree | — | Interpretable single-tree baseline |
+| Gradient Boosting | 0.682 | Competitive tree ensemble baseline |
+| RBF SVM | 0.692 | Kernel margin classifier on scaled/encoded features |
+| L2 Logistic Regression | 0.639 | Linear baseline |
+| Decision Tree | 0.674 | Interpretable single-tree baseline |
 
 * **Calibrated Alert Threshold:** `0.571` (tuned to flag elevated disruption risk rather than relying on an uncalibrated `0.50` default cutoff).
 
