@@ -28,7 +28,7 @@ Flight delays arise from the interaction between hub congestion, schedule timing
 * **Hourly Weather Observations:** `589` matched METAR reports
 * **Key Engineered Features:** Hub elevation, runway count, local departure hour, international route flag, flight board category, sustained wind speed, wind gusts, temperature–dewpoint spread, and active precipitation
 
-![Exploratory Data Analysis Summary](reports/eda_summary.png)
+![Exploratory Data Analysis Summary](reports/figures/eda_summary.png)
 
 ---
 
@@ -46,7 +46,7 @@ Five distinct classifier families were trained and evaluated on a stratified hol
 
 * **Calibrated Alert Threshold:** `0.571` (tuned to flag elevated disruption risk rather than relying on an uncalibrated `0.50` default cutoff).
 
-![Model Comparison](reports/model_comparison.png)
+![Model Comparison](reports/figures/model_comparison.png)
 
 ---
 
@@ -65,6 +65,6 @@ ufar-flight-delay-ml/
 │   └── master_flight_dataset.csv               # Cleaned 4,350-row modeling dataset
 ├── models/
 │   └── best_flight_delay_model.joblib          # Serialized preprocessing + Random Forest pipeline
-└── reports/
+└── reports/figures/
     ├── eda_summary.png                         # 4-panel exploratory analysis visualization
     └── model_comparison.png                    # Classifier ROC-AUC & performance comparison
