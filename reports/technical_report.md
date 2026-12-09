@@ -71,7 +71,7 @@ After deduplication and multi-source relational merging, the final modeling data
 | `gust_kt` | Numerical | Predictor | Peak surface wind gust speed in knots (defaults to `wind_kt` when no gust reported) |
 | `temp_c` | Numerical | Predictor | Ambient surface air temperature in degrees Celsius (`M` prefix parsed as negative) |
 | `dewpoint_c` | Numerical | Predictor | Surface dewpoint temperature in degrees Celsius |
-| `temp_dew_spread` | Numerical | Predictor | Engineered thermodynamic spread ($\text{temp\_c} - \text{dewpoint\_c}$); low spread signals fog/low-ceiling IFR conditions |
+| `temp_dew_spread` | Numerical | Predictor | Engineered thermodynamic spread (`temp_c - dewpoint_c`); low spread signals fog/low-ceiling IFR conditions |
 | `has_precip` | Binary ($0/1$) | Predictor | Engineered indicator for active rain, snow, drizzle, thunderstorm, or freezing precipitation in METAR |
 | `elevation_ft` | Numerical | Predictor | Hub airport field elevation above sea level in feet (ranges from $8\text{ ft}$ at MIA to $5,434\text{ ft}$ at DEN) |
 | `runway_count` | Numerical | Predictor | Number of physical runways parsed from airport infobox tables ($1$ to $7$) |
