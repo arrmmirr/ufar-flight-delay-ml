@@ -15,7 +15,7 @@ An end-to-end machine learning pipeline that collects live aviation, meteorologi
 Flight delays arise from the interaction between hub congestion, schedule timing, airline operations, and local weather conditions. Rather than relying on static pre-cleaned CSVs, this project implements a complete engineering lifecycle:
 
 1. **Multi-Source Data Ingestion (`scripts/collect_data.py`):** Automated, deduplicated web scraping combining three independent public sources across multiple collection waves:
-   * **FlightAware:** Live arrival, departure, en-route, and scheduled flight boards across 12 US hubs (`JFK`, `ORD`, `DEN`, `ATL`, `LAX`, `SFO`, `EWR`, `BOS`, `IAH`, `SEA`, `PHX`, `MIA`).
+   * **FlightAware:** Live arrival, departure, en-route, and scheduled flight boards across 12 US hubs (`JFK`, `ORD`, `DEN`, `ATL`, `LAX`, `SFO`, `EWR`, `BOS`, `DFW`, `CLT`, `SEA`, `MIA`).
    * **NOAA Aviation Weather (METAR):** Hourly surface observations (temperature, dewpoint, sustained wind speed, wind gusts, and active precipitation).
    * **Wikipedia:** Physical airport infrastructure specifications (field elevation and runway counts).
 2. **Leak-Free Feature Engineering & EDA (`notebooks/01_scraping_and_eda.ipynb`):** Aligns each flight with its exact hourly weather observation, computes thermodynamic dewpoint spreads (`temp - dewpoint`), and constructs the binary disruption target (`is_delayed`).
@@ -64,7 +64,7 @@ ufar-flight-delay-ml/
 │   ├── 01_scraping_and_eda.ipynb               # Hourly weather join, feature engineering & EDA
 │   └── 02_model_training_and_evaluation.ipynb  # 5-model benchmarking, tuning & serialization
 ├── data/
-│   └── master_flight_dataset.csv               # Cleaned 4,350-row modeling dataset
+│   └── processed/master_flight_dataset.csv               # Cleaned 4,350-row modeling dataset
 ├── models/
 │   └── best_flight_delay_model.joblib          # Serialized preprocessing + Random Forest pipeline
 └── reports/figures/
